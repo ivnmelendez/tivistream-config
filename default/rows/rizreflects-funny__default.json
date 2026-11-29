@@ -126,19 +126,6 @@
       "description": "La situación del cuarentón y puritano Cal Weaver es perfecta: tiene un buen trabajo, una bonita casa y unos hijos estupendos y está casado con el amor de su adolescencia. Sin embargo, cuando Cal se entera de que su esposa, Emily, le ha engañado y quiere divorciarse, su vida ‘perfecta’ se desmorona. Para colmo, en el ac"
     },
     {
-      "id": "tt1478338",
-      "type": "movie",
-      "title": "Bridesmaids",
-      "year": 2011,
-      "tmdb_id": 55721,
-      "alt_titles": [
-        "Damas en Guerra"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/6KRLhP1RI6PnILRncUYDcmScLFO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1pkpV7a02phSfAPeGVmpHaQd99J.jpg",
-      "description": "Annie es una treintañera soltera del Medio Oeste, con una vida sentimental más bien precaria, a la que Lilliam, su mejor amiga, le pide que sea su dama de honor. Mientras tanto, la otra amiga de Lillian hará todo lo posible por arrebatarle el papel a la inexperta Annie."
-    },
-    {
       "id": "tt1119646",
       "type": "movie",
       "title": "The Hangover",
@@ -152,22 +139,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/kZaaJQEi7n3mrBct1H3l2g45Ijb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iuRVt8tFiXDPGgzavhuSa3QHRxD.jpg",
       "description": "El novio y tres amigos organizan una despedida de soltero en Las Vegas. Como era de esperar, a la mañana siguiente tienen una resaca tan monumental que no pueden recordar nada de lo ocurrido la noche anterior. Lo más extraordinario es que el novio ha desaparecido y en la suite del hotel se encuentran un tigre y un bebé"
-    },
-    {
-      "id": "tt1723121",
-      "type": "movie",
-      "title": "We're the Millers",
-      "year": 2013,
-      "tmdb_id": 138832,
-      "alt_titles": [
-        "¿Quién *&$%! son los Miller?",
-        "¿Quién *&S%! son los Miller?",
-        "¿Donde estan los Miller?",
-        "We are the Millers"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/30kgV3DZGe79ZDCprdtCRFWyrcv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jxDo3i2f6Ab1XeTWjdNDkkZYEju.jpg",
-      "description": "El distribuidor de marihuana David aprende por las malas que ninguna buena acción queda sin castigo; él intenta ayudar a algunos jóvenes y es sorprendido por unos criminales, perdiendo su dinero y producto. David está endeudado con su proveedor y para solucionar el problema debe ir a México para recoger un cargamento d"
     },
     {
       "id": "tt0425112",
@@ -229,18 +200,20 @@
       "description": "Dos hermanos y agentes del FBI, Kevin y Marcus, han desempeñado y fracasado torpemente en casos que se les han asignado y su jefe enojado les advierte que la próxima vez que hagan mal cualquier misión serán despedidos. Ambos se disponen a esforzarse por tratar de no volver a fracasar y demostrar que son grandes agentes"
     },
     {
-      "id": "tt0088930",
+      "id": "tt1723121",
       "type": "movie",
-      "title": "Clue",
-      "year": 1985,
-      "tmdb_id": 15196,
+      "title": "We're the Millers",
+      "year": 2013,
+      "tmdb_id": 138832,
       "alt_titles": [
-        "¿Quién es el culpable?",
-        "Clue: The Movie"
+        "¿Quién *&$%! son los Miller?",
+        "¿Quién *&S%! son los Miller?",
+        "¿Donde estan los Miller?",
+        "We are the Millers"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/kC5uKt0b9dZwPuuH1P9nImYFhhZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rsclb1vtH6IkxmVBuCC37biEBT.jpg",
-      "description": "Un heterogéneo grupo de personas se reúne a cenar en una lujosa mansión y uno de los asistentes aparece muerto durante la velada. Ahora, deben averiguar quién de ellos ha sido el culpable. Una tarea complicada teniendo en cuenta que todos ellos tenían motivos suficientes para cometer el crimen. Película basada en el cé"
+      "poster": "https://image.tmdb.org/t/p/w500/30kgV3DZGe79ZDCprdtCRFWyrcv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jxDo3i2f6Ab1XeTWjdNDkkZYEju.jpg",
+      "description": "El distribuidor de marihuana David aprende por las malas que ninguna buena acción queda sin castigo; él intenta ayudar a algunos jóvenes y es sorprendido por unos criminales, perdiendo su dinero y producto. David está endeudado con su proveedor y para solucionar el problema debe ir a México para recoger un cargamento d"
     },
     {
       "id": "tt2005151",
@@ -271,6 +244,20 @@
       "description": "Allen Gamble y Terry Hoitz son dos policías de Nueva York que viven a la sombra de los héroes del cuerpo, los superagentes Christopher Danson y P.K. Highsmith. Pero cuando las cosas se tuerzan en la gran manzana, esta peculiar pareja tendrá que abandonar la comisaría y entrar en acción."
     },
     {
+      "id": "tt0088930",
+      "type": "movie",
+      "title": "Clue",
+      "year": 1985,
+      "tmdb_id": 15196,
+      "alt_titles": [
+        "¿Quién es el culpable?",
+        "Clue: The Movie"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/kC5uKt0b9dZwPuuH1P9nImYFhhZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rsclb1vtH6IkxmVBuCC37biEBT.jpg",
+      "description": "Un heterogéneo grupo de personas se reúne a cenar en una lujosa mansión y uno de los asistentes aparece muerto durante la velada. Ahora, deben averiguar quién de ellos ha sido el culpable. Una tarea complicada teniendo en cuenta que todos ellos tenían motivos suficientes para cometer el crimen. Película basada en el cé"
+    },
+    {
       "id": "tt1232829",
       "type": "movie",
       "title": "21 Jump Street",
@@ -286,6 +273,19 @@
       "description": "Dos policías novatos que eran enemigos en la preparatoria tienen una racha de mala suerte...hasta que les ordenan hacerse pasar por alumnos para atrapar a una red de narcotráfico dentro de su antigua escuela. Volviendo a su vida como adolescentes, pronto recaen en los hábitos de su juventud, poniendo en peligro el caso"
     },
     {
+      "id": "tt1478338",
+      "type": "movie",
+      "title": "Bridesmaids",
+      "year": 2011,
+      "tmdb_id": 55721,
+      "alt_titles": [
+        "Damas en Guerra"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/6KRLhP1RI6PnILRncUYDcmScLFO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1pkpV7a02phSfAPeGVmpHaQd99J.jpg",
+      "description": "Annie es una treintañera soltera del Medio Oeste, con una vida sentimental más bien precaria, a la que Lilliam, su mejor amiga, le pide que sea su dama de honor. Mientras tanto, la otra amiga de Lillian hará todo lo posible por arrebatarle el papel a la inexperta Annie."
+    },
+    {
       "id": "tt2704998",
       "type": "movie",
       "title": "Game Night",
@@ -297,6 +297,19 @@
       "poster": "https://image.tmdb.org/t/p/w500/cSrbnS7SItBFenF6jrKGhgFAiaq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aKPCZwkSZy2ASLo0QKeYmcoplfA.jpg",
       "description": "Un grupo de amigos que se reúne de forma periódica para pasar una noche de juegos, se encuentran tratando de resolver el misterio de un asesinato."
+    },
+    {
+      "id": "tt0478311",
+      "type": "movie",
+      "title": "Knocked Up",
+      "year": 2007,
+      "tmdb_id": 4964,
+      "alt_titles": [
+        "Ligeramente Embarazada"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/AqsB62u2UALTnAXGADCwSiWvjXG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8uNx4YtClqB9duM4n6jOx8vWvvl.jpg",
+      "description": "Allison Scott es una periodista de 24 años con una brillante carrera. Por desgracia, no todo sale como estaba previsto cuando, después de una noche de fiesta con el vago de Ben Stone, descubre que está embarazada. Ante la posibilidad de enfrentarse a la maternidad sola o de conocer mejor al padre, Allison decide dar un"
     },
     {
       "id": "tt0449059",
@@ -410,19 +423,6 @@
       "description": "Con trucos más propios de espías, Santa y sus elfos de elite logran repartir en una sola noche los millones de regalos a los niños del mundo. ¿Qué significa que un solo niño no haya recibido su obsequio? ¡Todo! Pero será tarea del hijo menor de Santa, Arthur, enmendar este error y cumplir con la promesa de Navidad. Con"
     },
     {
-      "id": "tt0104952",
-      "type": "movie",
-      "title": "My Cousin Vinny",
-      "year": 1992,
-      "tmdb_id": 10377,
-      "alt_titles": [
-        "Mi Primo Vinny"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/aPdPboSdGLCtwbHAlUOd0WxxQ7f.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uEoaOfvWibpvjBNxFoj4MxWn0OH.jpg",
-      "description": "Debido a una serie de fatales coincidencias, dos jóvenes neoyorkinos, que viajaban al sur del país, son tomados por asesinos. Como no pueden pagar los honorarios de un buen abogado, deciden llamar al primo de uno de ellos, que es un abogado sin experiencia. En estas circunstancias, se prevé que el resultado del juicio "
-    },
-    {
       "id": "tt0800039",
       "type": "movie",
       "title": "Forgetting Sarah Marshall",
@@ -437,17 +437,30 @@
       "description": "Peter Bretter es un músico desconocido que ha pasado seis años de su vida idolatrando a su novia, la estrella televisiva Sarah Marshall. Es el típico chico que le guarda el bolso mientras la fotografían los paparazzi y al que ella olvida mencionar en sus discursos de agradecimiento. Pero el mundo de Peter se derrumba c"
     },
     {
-      "id": "tt0478311",
+      "id": "tt2361509",
       "type": "movie",
-      "title": "Knocked Up",
-      "year": 2007,
-      "tmdb_id": 4964,
+      "title": "The Intern",
+      "year": 2015,
+      "tmdb_id": 257211,
       "alt_titles": [
-        "Ligeramente Embarazada"
+        "Pasante de Moda"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/AqsB62u2UALTnAXGADCwSiWvjXG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8uNx4YtClqB9duM4n6jOx8vWvvl.jpg",
-      "description": "Allison Scott es una periodista de 24 años con una brillante carrera. Por desgracia, no todo sale como estaba previsto cuando, después de una noche de fiesta con el vago de Ben Stone, descubre que está embarazada. Ante la posibilidad de enfrentarse a la maternidad sola o de conocer mejor al padre, Allison decide dar un"
+      "poster": "https://image.tmdb.org/t/p/w500/5vpyzEwoE0MSfF7kFaP6YE3E2rR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/i8Q2Ei2dPliMLgPWYhRTxIDzh7r.jpg",
+      "description": "En Pasante de moda, Ben Whittaker es un viudo de 70 años de edad que ha descubierto que la jubilación no es tan fabulosa como la cuentan. Al aprovechar una oportunidad para volver a la actividad, se convierte en practicante sénior en un sitio en línea de modas, fundado y manejado por Jules Ostin."
+    },
+    {
+      "id": "tt0104952",
+      "type": "movie",
+      "title": "My Cousin Vinny",
+      "year": 1992,
+      "tmdb_id": 10377,
+      "alt_titles": [
+        "Mi Primo Vinny"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/aPdPboSdGLCtwbHAlUOd0WxxQ7f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uEoaOfvWibpvjBNxFoj4MxWn0OH.jpg",
+      "description": "Debido a una serie de fatales coincidencias, dos jóvenes neoyorkinos, que viajaban al sur del país, son tomados por asesinos. Como no pueden pagar los honorarios de un buen abogado, deciden llamar al primo de uno de ellos, que es un abogado sin experiencia. En estas circunstancias, se prevé que el resultado del juicio "
     },
     {
       "id": "tt1637725",
@@ -472,20 +485,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/uklI1yO3vE7w1GzpmGOuJ8mAXBV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cheDSO3mYmsAFQlRM91o7MK6Wcc.jpg",
       "description": "Booksmart. Dos excelentes estudiantes y grandes amigas, en la víspera de su graduación de su instituto, de repente se dan cuenta de que podrían haberse esforzado algo menos en clase y haberse divertido más. Así que deciden hacer algo al respecto para compensar tanto estudio y tan poca diversión: recuperar los años perd"
-    },
-    {
-      "id": "tt0332379",
-      "type": "movie",
-      "title": "The School of Rock",
-      "year": 2003,
-      "tmdb_id": 1584,
-      "alt_titles": [
-        "Escuela de Rock",
-        "School of Rock"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/kdD0K41KJrjcSqXMOh9Z4RMTauE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k5MTAtE9CCi5TWA84qaFMYv3ajB.jpg",
-      "description": "Dewey Finn, un guitarrista con delirios de grandeza, es expulsado de su banda. La falta de recursos económicos lo obliga a buscar trabajo, cosa nada fácil, por lo que, finalmente, decide suplantar a un profesor sustituto en una escuela privada. A los alumnos de 5º grado intentará enseñarles el “rock & roll de alto volt"
     },
     {
       "id": "tt0398165",
@@ -545,19 +544,6 @@
       "description": "Viola Johnson está en un verdadero aprieto. Las complicaciones amenazan su plan para hacerse pasar por su hermano gemelo, Sebastian, y tomar su lugar en un nuevo internado. Se enamora de su apuesto compañero de cuarto, Duke, que adora a la bella Olivia, que se ha enamorado de Sebastian. Como si eso no fuera suficiente,"
     },
     {
-      "id": "tt2361509",
-      "type": "movie",
-      "title": "The Intern",
-      "year": 2015,
-      "tmdb_id": 257211,
-      "alt_titles": [
-        "Pasante de Moda"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/5vpyzEwoE0MSfF7kFaP6YE3E2rR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/i8Q2Ei2dPliMLgPWYhRTxIDzh7r.jpg",
-      "description": "En Pasante de moda, Ben Whittaker es un viudo de 70 años de edad que ha descubierto que la jubilación no es tan fabulosa como la cuentan. Al aprovechar una oportunidad para volver a la actividad, se convierte en practicante sénior en un sitio en línea de modas, fundado y manejado por Jules Ostin."
-    },
-    {
       "id": "tt5104604",
       "type": "movie",
       "title": "Isle of Dogs",
@@ -572,17 +558,31 @@
       "description": "Después de que todas las mascotas caninas de Megasaki City sean exiliadas a una isla que es un vertedero, un niño de 12 años emprende un viaje para buscar a su perro extraviado."
     },
     {
-      "id": "tt4686844",
+      "id": "tt1226229",
       "type": "movie",
-      "title": "The Death of Stalin",
-      "year": 2017,
-      "tmdb_id": 402897,
+      "title": "Get Him to the Greek",
+      "year": 2010,
+      "tmdb_id": 32823,
       "alt_titles": [
-        "La muerte de Stalin"
+        "Misión Rockstar"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/1f1zi3RFvzG1otZPsmTovnF9YKk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x2FqFdUxRekbNdow3vZdtDqL96z.jpg",
-      "description": "Moscú, 1953. Después de estar en el poder durante casi 30 años, el dictador soviético Josef Stalin se enferma y muere rápidamente. Ahora los miembros del Consejo de Ministros luchan por el poder."
+      "poster": "https://image.tmdb.org/t/p/w500/2pI3EsXCgERBrirQxpmJJeklRBl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/99XKAb7zFAKDogB0DYl87bA9Hi1.jpg",
+      "description": "Aaron Greenberg es un empleado de una compañía discográfica que dispone de dos días para arrastrar a la estrella del rock Aldous Snow, empeñada en no cooperar, para dar un concierto en Hollywood. Aldous es un músico brillante y un adicto al sexo. Harto del dinero y de que nadie le lleve la contraria, busca el significa"
+    },
+    {
+      "id": "tt3530002",
+      "type": "movie",
+      "title": "The Night Before",
+      "year": 2015,
+      "tmdb_id": 296100,
+      "alt_titles": [
+        "La noche anterior",
+        "X-Mas"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/rohl62VPf5Nb9iUCQIUD9o1AebL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eSZSS4TJ5W67OQp77AEx3T00DYn.jpg",
+      "description": "En la ciudad de Nueva York por su tradición anual de libertinaje de Nochebuena, tres mejores amigos de toda la vida se dispusieron a encontrar el Santo Grial de las fiestas navideñas, ya que su reunión anual podría estar llegando a su fin."
     }
   ]
 }
