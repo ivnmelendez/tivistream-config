@@ -17,17 +17,55 @@
       "description": "Comenzando en un tiempo relativamente pacífico, acompañamos a un grupo de personajes mientras enfrentan el resurgimiento del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta el majestuoso bosque de Lindon, la imponente isla de Númenor y los rincones más lejanos del mapa, estos "
     },
     {
-      "id": "tt0121955",
+      "id": "tt16358384",
       "type": "series",
-      "title": "South Park",
-      "year": 1997,
-      "tmdb_id": 2190,
+      "title": "Tulsa King",
+      "year": 2022,
+      "tmdb_id": 153312,
       "alt_titles": [
-        "South America"
+        "The Tulsa King"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg",
-      "description": "Cuatro niños (Stan, Kyle, Cartman y Kenny) irreverentes de primaria viven grandes y surrealistas desventuras en la tranquila y disfuncional pueblo South Park, Colorado."
+      "poster": "https://image.tmdb.org/t/p/w500/yzRnj5GMZEjiW9xTGkz8cVNyzH9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mNHRGO1gFpR2CYZdANe72kcKq7G.jpg",
+      "description": "Después de cumplir 25 años en prisión, Dwight Manfredi es exiliado por su jefe de la mafia para establecer una tienda en Oklahoma. Entonces, Dwight construye lentamente un nuevo imperio criminal en Tulsa."
+    },
+    {
+      "id": "tt33043892",
+      "type": "series",
+      "title": "Dexter: Resurrection",
+      "year": 2025,
+      "tmdb_id": 259909,
+      "alt_titles": [
+        "Dexter: Resurrección"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/lZyvtYfG6RMJm3B6sjfJvcTVtFw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "description": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar."
+    },
+    {
+      "id": "tt12324366",
+      "type": "series",
+      "title": "Percy Jackson and the Olympians",
+      "year": 2023,
+      "tmdb_id": 103540,
+      "alt_titles": [
+        "Percy Jackson y los dioses del Olimpo",
+        "Percy Jackson y los Olímpicos",
+        "PJO"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/skUMU2JH19gZCgM4384sgzMK4Vt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+      "description": "Percy Jackson está en una peligrosa misión. Evadiendo monstruos y superando dioses, debe cruzar el país para devolver el rayo maestro de Zeus y evitar una guerra. Con la ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo llevará a responderse cómo encajar en un mundo en el que se siente fuera de"
+    },
+    {
+      "id": "tt18224594",
+      "type": "series",
+      "title": "Blade Runner 2099",
+      "year": 2026,
+      "tmdb_id": 171802,
+      "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+      "description": "Cora, una fugitiva convertida en Blade Runner, se asocia con Olwen, una replicante moribunda, para cazar a un fugitivo en un Los Ángeles renacido. Juntos descubren una verdad que amenaza con destruir su frágil ciudad."
     },
     {
       "id": "tt31510819",
@@ -44,14 +82,17 @@
       "description": "El poder está en juego cuando dos familias criminales rivales se enfrentan y arriesgan sus imperios y sus vidas. En el fuego cruzado está Harry Da Souza, un astuto \"solucionador\" que sabe dónde están las lealtades cuando las fuerzas opuestas chocan."
     },
     {
-      "id": "tt18224594",
+      "id": "tt0121955",
       "type": "series",
-      "title": "Blade Runner 2099",
-      "year": 2026,
-      "tmdb_id": 171802,
-      "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-      "description": "Cora, una fugitiva convertida en Blade Runner, se asocia con Olwen, una replicante moribunda, para cazar a un fugitivo en un Los Ángeles renacido. Juntos descubren una verdad que amenaza con destruir su frágil ciudad."
+      "title": "South Park",
+      "year": 1997,
+      "tmdb_id": 2190,
+      "alt_titles": [
+        "South America"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg",
+      "description": "Cuatro niños (Stan, Kyle, Cartman y Kenny) irreverentes de primaria viven grandes y surrealistas desventuras en la tranquila y disfuncional pueblo South Park, Colorado."
     },
     {
       "id": "tt26598805",
@@ -68,44 +109,40 @@
       "description": "Cuando una víctima del asesino serial Jurek Walter aparece viva, el detective Jonah Lynn corre contra el tiempo para encontrar a una persona desaparecida, mientras su protegida, Saga Bauer, se infiltra para obtener respuestas del asesino."
     },
     {
-      "id": "tt31710249",
+      "id": "tt7441658",
       "type": "series",
-      "title": "Stick",
-      "year": 2025,
-      "tmdb_id": 248830,
+      "title": "Black Clover",
+      "year": 2017,
+      "tmdb_id": 73223,
       "alt_titles": [
-        "Stick: El swing perfecto",
-        "Rambler & the Birdie Machine"
+        "ブラッククローバー"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/wcXTqtk5xB7ppnAeCTaXOt0YBem.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-      "description": "Pryce Cahill estaba destinado al éxito cuando un colapso desvió su carrera. Ahora esforzándose por sobrevivir, apuesta todo para entrenar a Santi, un joven talentoso con un inmenso potencial, y así poder enderezar su vida."
+      "poster": "https://image.tmdb.org/t/p/w500/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+      "description": "Asta y Yuno son dos huérfanos que fueron criados juntos desde su nacimiento en una iglesia en las afueras del Reino de Clover. En un mundo donde todos tienen poder mágico, Asta nació sin ningún tipo de poder. A diferencia de él, Yuno nació como un prodigio con inmenso poder mágico y gran talento para controlarlo. La hi"
     },
     {
-      "id": "tt33043892",
+      "id": "tt31038430",
       "type": "series",
-      "title": "Dexter: Resurrection",
+      "title": "The Hunting Wives",
       "year": 2025,
-      "tmdb_id": 259909,
+      "tmdb_id": 244447,
       "alt_titles": [
-        "Dexter: Resurrección"
+        "Las Esposas Cazadoras"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/lZyvtYfG6RMJm3B6sjfJvcTVtFw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "description": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar."
+      "poster": "https://image.tmdb.org/t/p/w500/1HaPE9JjSjwQpXunsq5otOA8Hdj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+      "description": "Sophie O'Neil se traslada al profundo este de Texas y sucumbe a los encantos de Margo, una socialité de la zona. Su vida pronto se ve consumida por la obsesión, la seducción y el asesinato"
     },
     {
-      "id": "tt16358384",
+      "id": "tt6151526",
       "type": "series",
-      "title": "Tulsa King",
-      "year": 2022,
-      "tmdb_id": 153312,
-      "alt_titles": [
-        "The Tulsa King"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/yzRnj5GMZEjiW9xTGkz8cVNyzH9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mNHRGO1gFpR2CYZdANe72kcKq7G.jpg",
-      "description": "Después de cumplir 25 años en prisión, Dwight Manfredi es exiliado por su jefe de la mafia para establecer una tienda en Oklahoma. Entonces, Dwight construye lentamente un nuevo imperio criminal en Tulsa."
+      "title": "The Rainmaker",
+      "year": 2025,
+      "tmdb_id": 256711,
+      "poster": "https://image.tmdb.org/t/p/w500/pvQt3LEajjXmpVZwrlypPcYY0yz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8ZJYKoCmRCdaMDArewEwg3Uy8Bg.jpg",
+      "description": "La trama sigue a Rudy Baylor, un joven y recién graduado abogado que se enfrenta a un poderoso bufete para destapar una conspiración de negligencia médica tras la misteriosa muerte del hijo de su clienta."
     },
     {
       "id": "tt8014982",
@@ -134,14 +171,66 @@
       "description": "Una versión reiniciada de Visión se ha estado escondiendo de aquellos que pretenden usarlo como un arma. Mientras permanece oculto, consulta a las personalidades de IA integradas en su programación —incluyendo al infame Ultrón— para comprender su verdadero propósito."
     },
     {
-      "id": "tt0239195",
+      "id": "tt11041332",
       "type": "series",
-      "title": "Survivor",
-      "year": 2000,
-      "tmdb_id": 14658,
-      "poster": "https://image.tmdb.org/t/p/w500/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1oaj0RL4cM0WuUQJUuarpVWrhb0.jpg",
-      "description": "Un concurso de reality show donde dieciséis o más náufragos divididos entre dos o más \"Tribus\" son llevados a un lugar remoto aislado y se ven obligados a vivir de la tierra con escasos suministros durante aproximadamente 39 días. Los desafíos físicos frecuentes se utilizan para enfrentar a las tribus entre sí para obt"
+      "title": "Yellowjackets",
+      "year": 2021,
+      "tmdb_id": 117488,
+      "poster": "https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+      "description": "Tras un accidente aéreo, un equipo de fútbol femenino se convierten en las (des)afortunadas supervivientes de una remota zona salvaje del norte, intentando vencer a la muerte. Pero años después, las sobrevivientes lidian el peso de sus terribles desiciones."
+    },
+    {
+      "id": "tt36984433",
+      "type": "series",
+      "title": "S.W.A.T. Exiles",
+      "year": 2026,
+      "tmdb_id": 292742,
+      "alt_titles": [
+        "S.W.A.T. Exiles: Nueva generación",
+        "S W A T Exiles"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/769W69oQiOQR4LiTjezF312GmcF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mNIc5QqjBuXHeeyj6P4WSqTCBu9.jpg",
+      "description": "Tras el fracaso de una misión de alto perfil, Daniel \"Hondo\" Harrelson sale de su retiro forzoso para liderar una unidad experimental de SWAT de última oportunidad, compuesta por jóvenes reclutas impredecibles y sin experiencia. Hondo debe superar una brecha generacional, lidiar con personalidades contrapuestas y conve"
+    },
+    {
+      "id": "tt18332852",
+      "type": "series",
+      "title": "Outlander: Blood of My Blood",
+      "year": 2025,
+      "tmdb_id": 207484,
+      "alt_titles": [
+        "Outlander: Sangre de mi sangre"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/2vEp7mniHlKcK6LKJxCu4hOr56V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lCnOoI8eYo6sTbnoSI2qwt2ZzVb.jpg",
+      "description": "Es una serie precuela de \"Outlander\" que explora las historias de amor de los padres de Jamie y Claire. La serie se desarrolla en dos líneas temporales: la Escocia del siglo XVIII con los padres de Jamie, Ellen MacKenzie y Brian Fraser, y la Inglaterra de la Primera Guerra Mundial con los padres de Claire, Julia Morist"
+    },
+    {
+      "id": "tt26743760",
+      "type": "series",
+      "title": "The Apothecary Diaries",
+      "year": 2023,
+      "tmdb_id": 220542,
+      "alt_titles": [
+        "Los diarios de la boticaria",
+        "薬屋のひとりごと",
+        "Kusuriya no Hitorigoto"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/bxTW8dYEUZKmee3N9GY0h04039g.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+      "description": "Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un g"
+    },
+    {
+      "id": "tt36843594",
+      "type": "series",
+      "title": "DIG",
+      "year": 2026,
+      "tmdb_id": 290826,
+      "poster": "https://image.tmdb.org/t/p/w500/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/apHJDHRa0LMtZlcMvKK74InRMfc.jpg",
+      "description": "Sigue a cuatro mujeres que trabajan en una excavación arqueológica en Grecia. Cuando el equipo descubre un secreto enterrado hace mucho tiempo, con el potencial de reescribir la historia, se ven envueltas en una conspiración internacional de gran envergadura."
     },
     {
       "id": "tt32375763",
@@ -157,55 +246,19 @@
       "description": "Planificar un gran golpe lleva 12 meses y ejecutarlo 12 horas; si un ladrón no es capturado en un plazo de 12 días, ya no lo atraparán jamás. A través de tres líneas temporales trepidantes, un agente del FBI y un delincuente profesional se enfrentan en un juego mortal del gato y el ratón por toda Europa."
     },
     {
-      "id": "tt13875494",
+      "id": "tt1800864",
       "type": "series",
-      "title": "Tracker",
-      "year": 2024,
-      "tmdb_id": 211288,
+      "title": "Gold Rush",
+      "year": 2010,
+      "tmdb_id": 34634,
       "alt_titles": [
-        "Tracker: Buscador de recompensas",
-        "The Never Game"
+        "La fiebre del oro",
+        "La ruta del oro con Prker Schnabel",
+        "Gold Rush: Alaska"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/5PXqBrCQ0FdDDtFCVhUyLDSwZYF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
-      "description": "Colter Shaw es un lobo solitario dedicado a la supervivencia que recorre el país en busca de recompensas, usando sus expertas habilidades de rastreo para ayudar a ciudadanos particulares y a las fuerzas del orden a resolver todo tipo de misterios, al tiempo que lidia con su propia familia dividida."
-    },
-    {
-      "id": "tt36843594",
-      "type": "series",
-      "title": "DIG",
-      "year": 2026,
-      "tmdb_id": 290826,
-      "poster": "https://image.tmdb.org/t/p/w500/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/apHJDHRa0LMtZlcMvKK74InRMfc.jpg",
-      "description": "Sigue a cuatro mujeres que trabajan en una excavación arqueológica en Grecia. Cuando el equipo descubre un secreto enterrado hace mucho tiempo, con el potencial de reescribir la historia, se ven envueltas en una conspiración internacional de gran envergadura."
-    },
-    {
-      "id": "tt36849871",
-      "type": "series",
-      "title": "Marshals",
-      "year": 2026,
-      "tmdb_id": 290856,
-      "alt_titles": [
-        "Marshals: Una historia de Yellowstone",
-        "Y: Marshals"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/dlQIl9xzWcSb3d0Sn56x1bFbOJw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
-      "description": "Tras abandonar el rancho Yellowstone, Kayce Dutton se une a los Marshals Federales. Usa su habilidad como vaquero y agente SEAL para llevar justicia a Montana. Los Marshals son la última línea de defensa en la guerra contra la violencia regional."
-    },
-    {
-      "id": "tt0096697",
-      "type": "series",
-      "title": "The Simpsons",
-      "year": 1989,
-      "tmdb_id": 456,
-      "alt_titles": [
-        "Los Simpson"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/mpizUstxJmMbgMwc8MDEXQ6kXTP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
-      "description": "La familia Simpson (Homero, Marge, Bart, Lisa y Maggie), y un reparto virtual de miles, viven aventuras cotidianas en Springfield, una ciudad estadounidense promedio."
+      "poster": "https://image.tmdb.org/t/p/w500/Al6qqKb6F9lBafAZ0k8hIrZPQU8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ReSSC77upQRIZgvaJaPQPCbWaK.jpg",
+      "description": "Con la economía en recesión y viendo a pique sus negocios actuales, seis estadounidenses arriesgan todo y se aventuran a un área de Alaska supuestamente rico en oro."
     },
     {
       "id": "tt1196946",
@@ -222,32 +275,13 @@
       "description": "Patrick Jane es un hombre que trabaja como médium televisivo hasta que sufre un duro golpe cuando su mujer e hija son asesinadas. A partir de entonces, decide usar sus habilidades para ayudar a resolver casos de asesinato, trabajando como detective en el Departamento de Investigación de Crímenes de California. El agent"
     },
     {
-      "id": "tt27995113",
+      "id": "tt39980704",
       "type": "series",
-      "title": "Black Doves",
-      "year": 2024,
-      "tmdb_id": 225385,
-      "alt_titles": [
-        "Palomas negras"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/3f9jMEug9je89YMT1Pkx7twcgwV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
-      "description": "Cuando una espía con una doble vida se entera del asesinato de su amante, se une a un viejo amigo sicario para encontrar la verdad... y cobrar venganza."
-    },
-    {
-      "id": "tt12324366",
-      "type": "series",
-      "title": "Percy Jackson and the Olympians",
-      "year": 2023,
-      "tmdb_id": 103540,
-      "alt_titles": [
-        "Percy Jackson y los dioses del Olimpo",
-        "Percy Jackson y los Olímpicos",
-        "PJO"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/skUMU2JH19gZCgM4384sgzMK4Vt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-      "description": "Percy Jackson está en una peligrosa misión. Evadiendo monstruos y superando dioses, debe cruzar el país para devolver el rayo maestro de Zeus y evitar una guerra. Con la ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo llevará a responderse cómo encajar en un mundo en el que se siente fuera de"
+      "title": "YAGA",
+      "year": 2026,
+      "tmdb_id": 314360,
+      "poster": "https://image.tmdb.org/t/p/w500/kp8xgZ8SrikHQrPn2lC3hb50KD5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg"
     },
     {
       "id": "tt5875444",
@@ -261,6 +295,86 @@
       "poster": "https://image.tmdb.org/t/p/w500/jnbQWjyWxcCf6DaGQXC5AACHCYv.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
       "description": "Esta ingeniosa serie de espionaje sigue a un equipo disfuncional de agentes del MI5, y a su insoportable jefe, el famoso Jackson Lamb, mientras exploran el engañoso mundo del espionaje para defender a Inglaterra de perversos enemigos."
+    },
+    {
+      "id": "tt0096697",
+      "type": "series",
+      "title": "The Simpsons",
+      "year": 1989,
+      "tmdb_id": 456,
+      "alt_titles": [
+        "Los Simpson"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/mpizUstxJmMbgMwc8MDEXQ6kXTP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+      "description": "La familia Simpson (Homero, Marge, Bart, Lisa y Maggie), y un reparto virtual de miles, viven aventuras cotidianas en Springfield, una ciudad estadounidense promedio."
+    },
+    {
+      "id": "tt10986410",
+      "type": "series",
+      "title": "Ted Lasso",
+      "year": 2020,
+      "tmdb_id": 97546,
+      "alt_titles": [
+        "Ted Lasso: The Richmond Way"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/6YUzArR2TElmGMj1HmnnfVlgunL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4bG49jVR7NrCNQjahDUsDqvIwle.jpg",
+      "description": "Ted Lasso, un ingenuo entrenador de fútbol americano que decide probar suerte en un club de fútbol inglés aunque no tiene idea de ese deporte. Su inexperiencia despierta recelo y desdén entre jugadores y aficionados. Con un equipo y una ciudad que lo mira con sospecha, ¿Logrará tener éxito?"
+    },
+    {
+      "id": "tt31710249",
+      "type": "series",
+      "title": "Stick",
+      "year": 2025,
+      "tmdb_id": 248830,
+      "alt_titles": [
+        "Stick: El swing perfecto",
+        "Rambler & the Birdie Machine"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wcXTqtk5xB7ppnAeCTaXOt0YBem.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
+      "description": "Pryce Cahill estaba destinado al éxito cuando un colapso desvió su carrera. Ahora esforzándose por sobrevivir, apuesta todo para entrenar a Santi, un joven talentoso con un inmenso potencial, y así poder enderezar su vida."
+    },
+    {
+      "id": "tt27995113",
+      "type": "series",
+      "title": "Black Doves",
+      "year": 2024,
+      "tmdb_id": 225385,
+      "alt_titles": [
+        "Palomas negras"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/3f9jMEug9je89YMT1Pkx7twcgwV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
+      "description": "Cuando una espía con una doble vida se entera del asesinato de su amante, se une a un viejo amigo sicario para encontrar la verdad... y cobrar venganza."
+    },
+    {
+      "id": "tt2359704",
+      "type": "series",
+      "title": "JoJo's Bizarre Adventure",
+      "year": 2012,
+      "tmdb_id": 45790,
+      "alt_titles": [
+        "ジョジョの奇妙な冒険",
+        "STEEL BALL RUN JoJo's Bizarre Adventure"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
+      "description": "En la Gran Bretaña de finales del siglo XIX, el joven Jonathan Joestar conoce a su nuevo hermano adoptivo, Dio Brando, quien únicamente quiere usurparle el puesto de heredero de la familia Joestar a Jonathan. No obstante, su plan fracasa y decide usar una máscara de piedra de origen mesoamericano que lo convierte en un"
+    },
+    {
+      "id": "tt43613803",
+      "type": "series",
+      "title": "Fool Night",
+      "year": 2026,
+      "tmdb_id": 326247,
+      "alt_titles": [
+        "フールナイト"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+      "description": "En un futuro sin sol, en el que los humanos se convierten en plantas para fabricar oxígeno, un joven desesperado se somete al cambio y termina desenterrando una conspiración."
     },
     {
       "id": "tt0413573",
@@ -277,67 +391,45 @@
       "description": "La vida de Meredith Grey no es nada fácil. Intenta tomar las riendas de su vida, aunque su trabajo sea de esos que te hacen la vida imposible. Meredith es una cirujana interna de primer año en el Hospital Grace de Seattle, el programa de prácticas más duro de la Facultad de Medicina de Harvard. Y ella lo va a comprobar"
     },
     {
-      "id": "tt21906238",
+      "id": "tt13875494",
       "type": "series",
-      "title": "Rivals",
+      "title": "Tracker",
       "year": 2024,
-      "tmdb_id": 208921,
+      "tmdb_id": 211288,
       "alt_titles": [
-        "Rivales"
+        "Tracker: Buscador de recompensas",
+        "The Never Game"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/lqHG7Rd3X8JyfiiicNdZUiX2HFo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg",
-      "description": "Es 1986 y Gran Bretaña está en pleno auge. \"Rivales\" se adentra en el despiadado mundo de la televisión, donde los peinados son grandes y las ambiciones son aún más grandes. Los acuerdos se negocian en las salas de juntas y en los dormitorios. Nadie puede estar seguro de quién saldrá vencedor. Con todos preocupados sól"
+      "poster": "https://image.tmdb.org/t/p/w500/5PXqBrCQ0FdDDtFCVhUyLDSwZYF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
+      "description": "Colter Shaw es un lobo solitario dedicado a la supervivencia que recorre el país en busca de recompensas, usando sus expertas habilidades de rastreo para ayudar a ciudadanos particulares y a las fuerzas del orden a resolver todo tipo de misterios, al tiempo que lidia con su propia familia dividida."
     },
     {
-      "id": "tt10986410",
+      "id": "tt36849871",
       "type": "series",
-      "title": "Ted Lasso",
-      "year": 2020,
-      "tmdb_id": 97546,
-      "alt_titles": [
-        "Ted Lasso: The Richmond Way"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/6YUzArR2TElmGMj1HmnnfVlgunL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4bG49jVR7NrCNQjahDUsDqvIwle.jpg",
-      "description": "Ted Lasso, un ingenuo entrenador de fútbol americano que decide probar suerte en un club de fútbol inglés aunque no tiene idea de ese deporte. Su inexperiencia despierta recelo y desdén entre jugadores y aficionados. Con un equipo y una ciudad que lo mira con sospecha, ¿Logrará tener éxito?"
-    },
-    {
-      "id": "tt39325975",
-      "type": "series",
-      "title": "The Remarried Empress",
+      "title": "Marshals",
       "year": 2026,
-      "tmdb_id": 279246,
+      "tmdb_id": 290856,
       "alt_titles": [
-        "La emperatriz divorciada",
-        "재혼 황후"
+        "Marshals: Una historia de Yellowstone",
+        "Y: Marshals"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/7cS90VaWOqQhgmsT0FYXYmIMcRp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
-      "description": "Cuando el emperador Sovieshu se enamora de una esclava fugitiva y le pide el divorcio a su esposa, la querida emperatriz Navier, ella lo sorprende con una audaz petición: solo aceptará si le permiten casarse con Heinrey, el príncipe del Reino del Oeste."
+      "poster": "https://image.tmdb.org/t/p/w500/dlQIl9xzWcSb3d0Sn56x1bFbOJw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
+      "description": "Tras abandonar el rancho Yellowstone, Kayce Dutton se une a los Marshals Federales. Usa su habilidad como vaquero y agente SEAL para llevar justicia a Montana. Los Marshals son la última línea de defensa en la guerra contra la violencia regional."
     },
     {
-      "id": "tt0108778",
+      "id": "tt9813792",
       "type": "series",
-      "title": "Friends",
-      "year": 1994,
-      "tmdb_id": 1668,
-      "poster": "https://image.tmdb.org/t/p/w500/rkKCSlr8OH5tbKEdgwtzvEiemrl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
-      "description": "\"Friends\" narra las aventuras y desventuras de seis jóvenes de Nueva York. Rachel (Jennifer Aniston), Monica (Courteney Cox), Phoebe (Lisa Kudrow), Ross (David Schwimmer), Chandler (Matthew Perry) y Joey (Matt LeBlanc) forman una unida pandilla de amigos que viven en Manhattan y que suelen reunirse en sus apartamentos "
-    },
-    {
-      "id": "tt4406178",
-      "type": "series",
-      "title": "The Gilded Age",
+      "title": "FROM",
       "year": 2022,
-      "tmdb_id": 81723,
+      "tmdb_id": 124364,
       "alt_titles": [
-        "La edad dorada"
+        "Origen"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/x8nCPbHK5Rk8iVJReal4pi82qpV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-      "description": "1882. Al morir su padre, la joven Marian Brook se muda a Nueva York, una ciudad al borde de la modernidad, donde lo viejo y lo nuevo chocan."
+      "poster": "https://image.tmdb.org/t/p/w500/7H1rEGj8dAhYJKSCpud17m86Ca6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "description": "Desvela el misterio de un pueblo de pesadilla en el centro de América que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que sale"
     },
     {
       "id": "tt0898266",
@@ -353,17 +445,34 @@
       "description": "Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas."
     },
     {
-      "id": "tt31289994",
+      "id": "tt0108778",
       "type": "series",
-      "title": "The Lowdown",
-      "year": 2025,
-      "tmdb_id": 273247,
-      "alt_titles": [
-        "The Sensitive Kind"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/jgfHT7oLJtBDlRABiTTEp2AEret.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xz9YhlTE5gdr1mrQkY01vDvQF59.jpg",
-      "description": "La historia de un hombre que sabe demasiado. Un periodista ciudadano de Tulsa gestiona una librería de libros antiguos e investiga la corrupción local. Tras una muerte sospechosa, se enfrenta a oscuros poderes mientras intenta mantener el equilibrio con su vida familiar."
+      "title": "Friends",
+      "year": 1994,
+      "tmdb_id": 1668,
+      "poster": "https://image.tmdb.org/t/p/w500/rkKCSlr8OH5tbKEdgwtzvEiemrl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
+      "description": "\"Friends\" narra las aventuras y desventuras de seis jóvenes de Nueva York. Rachel (Jennifer Aniston), Monica (Courteney Cox), Phoebe (Lisa Kudrow), Ross (David Schwimmer), Chandler (Matthew Perry) y Joey (Matt LeBlanc) forman una unida pandilla de amigos que viven en Manhattan y que suelen reunirse en sus apartamentos "
+    },
+    {
+      "id": "tt0239195",
+      "type": "series",
+      "title": "Survivor",
+      "year": 2000,
+      "tmdb_id": 14658,
+      "poster": "https://image.tmdb.org/t/p/w500/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1oaj0RL4cM0WuUQJUuarpVWrhb0.jpg",
+      "description": "Un concurso de reality show donde dieciséis o más náufragos divididos entre dos o más \"Tribus\" son llevados a un lugar remoto aislado y se ven obligados a vivir de la tierra con escasos suministros durante aproximadamente 39 días. Los desafíos físicos frecuentes se utilizan para enfrentar a las tribus entre sí para obt"
+    },
+    {
+      "id": "tt11218290",
+      "type": "series",
+      "title": "Sweetpea",
+      "year": 2024,
+      "tmdb_id": 218347,
+      "poster": "https://image.tmdb.org/t/p/w500/mWTC2oovCWN4hzTNB88OZHwC8BX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
+      "description": "Rhiannon Lewis no causa mucha impresión – la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?"
     },
     {
       "id": "tt1442437",
@@ -380,19 +489,6 @@
       "description": "Narra el día a día de una gran familias compuesta por Jay Pritchett y su joven mujer Gloria Delgado, madre de Manny, y al mismo tiempo muestra la vida de las dos familias compuestas por sus hijos ya adultos: el abogado gay Mitchell, casado con Cameron Tucker y padres adoptivos de la pequeña Lily, y su hija Claire, casa"
     },
     {
-      "id": "tt9813792",
-      "type": "series",
-      "title": "FROM",
-      "year": 2022,
-      "tmdb_id": 124364,
-      "alt_titles": [
-        "Origen"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/7H1rEGj8dAhYJKSCpud17m86Ca6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "description": "Desvela el misterio de un pueblo de pesadilla en el centro de América que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que sale"
-    },
-    {
       "id": "tt14688458",
       "type": "series",
       "title": "Silo",
@@ -406,121 +502,17 @@
       "description": "En un futuro arruinado y tóxico, existe una comunidad en un enorme silo subterráneo cientos de pisos bajo tierra. Ahí, hombres y mujeres viven en una sociedad llena de reglas que creen que están hechas para protegerlos."
     },
     {
-      "id": "tt0285335",
+      "id": "tt4406178",
       "type": "series",
-      "title": "The Amazing Race",
-      "year": 2001,
-      "tmdb_id": 30957,
-      "alt_titles": [
-        "Amazing Race"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/x1jq0atcQg6UkaZpco0kFL6QHuM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mSkisNewxu55Ivar5EubhcIuoqn.jpg",
-      "description": "Varios equipos competirán alrededor del mundo en busca del gran premio."
-    },
-    {
-      "id": "tt0386676",
-      "type": "series",
-      "title": "The Office",
-      "year": 2005,
-      "tmdb_id": 2316,
-      "alt_titles": [
-        "La Oficina",
-        "The Office Superfan Episodes"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/mZMmfkTDiXgdKADBykhEFDp940V.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9vMzIrMIncPmtalcxh1MOrgcE6C.jpg",
-      "description": "La vida diaria de los empleados de una oficina de una compañía papelera localizada en Scranton, Pensilvania. Corrosivo retrato de los miembros de una empresa. Versión americana de una popular serie británica de la BBC del mismo título."
-    },
-    {
-      "id": "tt7441658",
-      "type": "series",
-      "title": "Black Clover",
-      "year": 2017,
-      "tmdb_id": 73223,
-      "alt_titles": [
-        "ブラッククローバー"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
-      "description": "Asta y Yuno son dos huérfanos que fueron criados juntos desde su nacimiento en una iglesia en las afueras del Reino de Clover. En un mundo donde todos tienen poder mágico, Asta nació sin ningún tipo de poder. A diferencia de él, Yuno nació como un prodigio con inmenso poder mágico y gran talento para controlarlo. La hi"
-    },
-    {
-      "id": "tt11041332",
-      "type": "series",
-      "title": "Yellowjackets",
-      "year": 2021,
-      "tmdb_id": 117488,
-      "poster": "https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-      "description": "Tras un accidente aéreo, un equipo de fútbol femenino se convierten en las (des)afortunadas supervivientes de una remota zona salvaje del norte, intentando vencer a la muerte. Pero años después, las sobrevivientes lidian el peso de sus terribles desiciones."
-    },
-    {
-      "id": "tt11743610",
-      "type": "series",
-      "title": "The Terminal List",
+      "title": "The Gilded Age",
       "year": 2022,
-      "tmdb_id": 120911,
+      "tmdb_id": 81723,
       "alt_titles": [
-        "La lista terminal",
-        "The Terminal List: True Believer"
+        "La edad dorada"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/90mQFRWXolU8wS2kCqYvO3LIbHX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2qS2LGqsAyT1NEDeIj24Hp2IR10.jpg",
-      "description": "El Teniente Comandante James Reece recurre a la venganza mientras investiga las misteriosas fuerzas detrás del asesinato de todo su pelotón. Libre de la estructura de mando militar, Reece aplica las lecciones aprendidas durante casi dos décadas de guerra para dar caza a los responsables."
-    },
-    {
-      "id": "tt31589662",
-      "type": "series",
-      "title": "Georgie & Mandy's First Marriage",
-      "year": 2024,
-      "tmdb_id": 243875,
-      "alt_titles": [
-        "Georgie y Mandy: Primer matrimonio",
-        "Georgie y Mandy - Su primer matrimonio",
-        "Georgie and Mandy's First Marriage"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/qNoHjzlQFktrHxuzscOZyw5Ww6B.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg",
-      "description": "Georgie y Mandy crían a su joven familia en Texas mientras enfrentan los desafíos de la edad adulta, la crianza de los hijos y el matrimonio."
-    },
-    {
-      "id": "tt0388629",
-      "type": "series",
-      "title": "One Piece",
-      "year": 1999,
-      "tmdb_id": 37854,
-      "alt_titles": [
-        "ワンピース"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/revXibqFO4JrwmLe34MKth1GVrd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
-      "description": "Esta historia se sitúa en el momento más álgido de la Gran Era de los Piratas, cuando el joven Monkey D. Luffy quiere llegar a ser el Rey de los Piratas y hacerse al fin con un legendario tesoro, el One Piece."
-    },
-    {
-      "id": "tt3455408",
-      "type": "series",
-      "title": "The Curse of Oak Island",
-      "year": 2014,
-      "tmdb_id": 60603,
-      "alt_titles": [
-        "La maldición de Oak Island"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/tD1WCbgbQM9JxZzTabdA5R5E2pi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3dGIUAlrWUvPDMP7mk6GFvkQcSb.jpg",
-      "description": "Dos hermanos buscan un legendario tesoro en una isla de la costa de Nueva Escocia."
-    },
-    {
-      "id": "tt39365612",
-      "type": "series",
-      "title": "Line of Fire",
-      "year": 2026,
-      "tmdb_id": 321958,
-      "alt_titles": [
-        "Protection"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/cXG4WDOPNog1kt6pkDqEDQCkJyz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wywNNHCRHJ129yTGTYBujnP4vRq.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/x8nCPbHK5Rk8iVJReal4pi82qpV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+      "description": "1882. Al morir su padre, la joven Marian Brook se muda a Nueva York, una ciudad al borde de la modernidad, donde lo viejo y lo nuevo chocan."
     }
   ]
 }
