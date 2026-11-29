@@ -1,528 +1,510 @@
 {
   "items": [
     {
-      "id": "tt10272386",
+      "id": "tt0268978",
       "type": "movie",
-      "title": "The Father",
-      "year": 2020,
-      "tmdb_id": 600354,
+      "title": "A Beautiful Mind",
+      "year": 2001,
+      "tmdb_id": 453,
       "alt_titles": [
-        "El Padre"
+        "Una Mente Brillante"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/oOYti9KmH3MP5R2rtXrRL06t8i0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/h3weAFgg06GqchI2xDfufBgSFTj.jpg",
-      "description": "Anthony es un ingeniero anciano de gran carácer que se niega a aceptar la ayuda de ninguna enfermera o asistenta que su hija le busca."
+      "poster": "https://image.tmdb.org/t/p/w500/pxKbpqPVjRQj87G8Pd6sQsbmf4S.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hCJFWTPghXCwwSpvPpAoIB8318Q.jpg",
+      "description": "En la Universidad de Princeton, John Nash se esfuerza por hacer una valiosa contribución y así dejar un legado al mundo de las matemáticas.  Después de la escuela de postgrado se enfoca en la enseñanza, lo que lo lleva a una relación romántica con su estudiante Alicia. Mientras tanto, el gobierno pide su ayuda para rom"
     },
     {
-      "id": "tt0079470",
+      "id": "tt5074352",
       "type": "movie",
-      "title": "Life of Brian",
-      "year": 1979,
-      "tmdb_id": 583,
+      "title": "Dangal",
+      "year": 2016,
+      "tmdb_id": 360814,
       "alt_titles": [
-        "La vida de Brian",
-        "Monty Python's Life of Brian"
+        "दंगल"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/b4JaQ2ZjPxblj3E3S9ga5ykTita.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lOrM3OQhHlzEkpF7Ih3GghecrA8.jpg",
-      "description": "Brian Cohen es un joven judío promedio, pero a través de una serie de eventos ridículos, gana una reputación como el Mesías. Cuando no está esquivando a sus seguidores o siendo regañado por su madre estridente, el desventurado Brian tiene que lidiar con el pomposo Poncio Pilato y los miembros obsesionados con las sigla"
+      "poster": "https://image.tmdb.org/t/p/w500/cJRPOLEexI7qp2DKtFfCh7YaaUG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l0fNAHLOFReQJsxCOmGWvJDnimn.jpg",
+      "description": "Dangal es una historia verdadera extraordinaria basada en la vida de Mahavir Singh y sus dos hijas, Geeta y Babita Phogat. La película traza el viaje inspirador de un padre que entrena a sus hijas para convertirse en luchadores de clase mundial."
     },
     {
-      "id": "tt0172495",
+      "id": "tt0052357",
       "type": "movie",
-      "title": "Gladiator",
-      "year": 2000,
-      "tmdb_id": 98,
+      "title": "Vertigo",
+      "year": 1958,
+      "tmdb_id": 426,
       "alt_titles": [
-        "Gladiador",
-        "Gladiator (El gladiador)",
-        "Gladiator - Extended Edition"
-      ]
-    },
-    {
-      "id": "tt1895587",
-      "type": "movie",
-      "title": "Spotlight",
-      "year": 2015,
-      "tmdb_id": 314365,
-      "alt_titles": [
-        "En Primera Plana"
+        "Vértigo",
+        "De entre los muertos (Vertigo)",
+        "Illicit Darkening"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/oejKAjGVxmm8cJLiKQMGe2A2A4g.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8FbbcmwmpGd7brfiC7f7lWFNGdi.jpg",
-      "description": "La verdadera historia de cómo el Boston Globe descubrió el escándalo masivo de abuso y encubrimiento infantil en la arquidiócesis católica local, sacudiendo a toda la Iglesia Católica hasta lo más profundo."
+      "poster": "https://image.tmdb.org/t/p/w500/r94qq1BK2VE3z9i5agO3llvvIp8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rtVwkTqllcmyY4TVOycgVBHppWf.jpg",
+      "description": "Scottie Fergusson es un detective de la policía de San Francisco que padece de vértigo. Cuando un compañero cae al vacío desde una cornisa mientras persiguen a un delincuente, Scottie decide retirarse. Gavin Elster, un viejo amigo del colegio, lo contrata para que vigile a su esposa Madeleine, una bella mujer que está "
     },
     {
-      "id": "tt1305806",
+      "id": "tt0434409",
       "type": "movie",
-      "title": "The Secret in Their Eyes",
-      "year": 2009,
-      "tmdb_id": 25376,
-      "alt_titles": [
-        "El secreto de sus ojos"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/5HshC8zHRk9JxGAuUHC8Q667c0l.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zaANf06OtqDJr5saqp5ymEkDPsi.jpg",
-      "description": "Un consejero legítimo jubilado escribe una novela que espera encontrar el cierre para uno de sus casos de homicidio no resueltos pasados y para su amor no intercambiado con su superior - ambos de los cuales todavía le frecuentan unas décadas más tarde."
-    },
-    {
-      "id": "tt0114369",
-      "type": "movie",
-      "title": "Se7en",
-      "year": 1995,
-      "tmdb_id": 807,
-      "alt_titles": [
-        "Se7en: Los Siete Pecados Capitales"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/4dSivge4jxozWgbD6GW2NkOYGaD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
-      "description": "Somerset es un solitario y veterano detective a punto de retirarse que se encuentra con Mills, un joven impulsivo. Ambos investigan un particular asesinato. Es este el primero de una serie de crímenes que aluden los siete pecados capitales."
-    },
-    {
-      "id": "tt0015324",
-      "type": "movie",
-      "title": "Sherlock Jr.",
-      "year": 1924,
-      "tmdb_id": 992,
-      "poster": "https://image.tmdb.org/t/p/w500/1G9r3rqtbFAQuyWKOZm4Y5J5s7Q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tSipsYTp565LkopntX1lZNLPYHP.jpg",
-      "description": "Un operador de cine (Buster Keaton) sueña que es el famoso detective Sherlock Holmes en la pantalla. Cine Mudo."
-    },
-    {
-      "id": "tt1028532",
-      "type": "movie",
-      "title": "Hachi: A Dog's Tale",
-      "year": 2009,
-      "tmdb_id": 28178,
-      "alt_titles": [
-        "Siempre a tu Lado: Hachiko",
-        "Siempre a tu lado",
-        "Hachi A Dog'stale"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/rLPMD8BOHjvvjjCX7BZQdqNWBm2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gOeSj4YzwxZb6FgcYPRK2hEzTdt.jpg",
-      "description": "Basada en una historia real. Un profesor de universidad adopta a un perro vagabundo en una estación del tren. Tras recabar información sobre el animal, el profesor descubre que el perro iba a los andenes a diario durante semanas para esperar el regreso de su amo, pero éste había muerto en un accidente en la ciudad. El "
-    },
-    {
-      "id": "tt0482571",
-      "type": "movie",
-      "title": "The Prestige",
+      "title": "V for Vendetta",
       "year": 2006,
-      "tmdb_id": 1124,
+      "tmdb_id": 752,
       "alt_titles": [
-        "El Gran Truco",
-        "El Truco Final (El Prestigio)",
-        "El Truco Final"
+        "V de Venganza",
+        "V de vendetta"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/6NHAZLR4AJhBAVU4qFzkucfyhVl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
-      "description": "Robert Angier es un ilusionista respetado que se obsesiona con uno de los trucos de su rival Alfred Borden. Para conseguir el truco hará todo lo posible, sin saber hasta qué punto cambiará su vida..."
+      "poster": "https://image.tmdb.org/t/p/w500/8pDM7gryUV0FqaniCXcw5KhH5SS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sFEYsEfzTx7hhjetlNrme8B5OUo.jpg",
+      "description": "Una tarde, tras el toque de queda, Evey es rescatada en plena calle por un misterioso enmascarado cuyo nombre es \"V\". El extraño personaje le explica cuáles son sus planes para recuperar la libertad."
     },
     {
-      "id": "tt0180093",
+      "id": "tt0080684",
       "type": "movie",
-      "title": "Requiem for a Dream",
-      "year": 2000,
-      "tmdb_id": 641,
+      "title": "The Empire Strikes Back",
+      "year": 1980,
+      "tmdb_id": 1891,
       "alt_titles": [
-        "Réquiem por un sueño"
+        "El Imperio contraataca"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/tz2xgFG1peQGcUUCywVwFMFvSYd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fAGYRJCujRBMw7TCuTp893eSG8e.jpg",
-      "description": "Las utopías inducidas por las drogas de cuatro personas de Coney Island se hacen añicos cuando sus adicciones se intensifican."
+      "poster": "https://image.tmdb.org/t/p/w500/zsZwahm4ktZPKX0B494CxqhbBhu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k9pshruhCpJAdH9RaGJO6jaWQ4X.jpg",
+      "description": "Tras un ataque sorpresa de las tropas imperiales a las bases camufladas de la alianza rebelde, Luke Skywalker, en compañía de R2D2, parte hacia el planeta Dagobah en busca de Yoda, el último maestro Jedi, para que le enseñe los secretos de la Fuerza. Mientras, Han Solo, la princesa Leia, Chewbacca, y C3PO esquivan a la"
     },
     {
-      "id": "tt0317705",
+      "id": "tt0070735",
       "type": "movie",
-      "title": "The Incredibles",
-      "year": 2004,
-      "tmdb_id": 9806,
+      "title": "The Sting",
+      "year": 1973,
+      "tmdb_id": 9277,
       "alt_titles": [
-        "Los increíbles",
-        "Los Increibles"
+        "El golpe"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/al1jusd4T7JPatZlj4BuYkDDOzr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
-      "description": "Una familia de superhéroes encubiertos, mientras intentan vivir la tranquila vida suburbana, se ven obligados a entrar en acción para salvar el mundo."
+      "poster": "https://image.tmdb.org/t/p/w500/cnCv2NhtymMwq5oWSzoz6tXcjQf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1r9lH3DaSWKGyvZaoo6BF5STOk5.jpg",
+      "description": "Chicago, años treinta. Johnny Hooker y Henry Gondorff son dos timadores que deciden vengar la muerte de un viejo y querido colega, asesinado por orden de un poderoso gángster llamado Doyle Lonnegan. Para ello urdirán un ingenioso y complicado plan con la ayuda de todos sus amigos y conocidos."
     },
     {
-      "id": "tt0108052",
+      "id": "tt0382932",
       "type": "movie",
-      "title": "Schindler's List",
-      "year": 1993,
-      "tmdb_id": 424,
+      "title": "Ratatouille",
+      "year": 2007,
+      "tmdb_id": 2062,
       "alt_titles": [
-        "La Lista de Schindler",
-        "Schindlers List"
+        "Ratatouille 3D"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/3Ho0pXsnMxpGJWqdOi0KDNdaTkT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
-      "description": "La emotiva y desgarradora historia real de Oskar Schindler, un empresario alemán que, durante el Holocausto, emplea a judíos en su fábrica para salvarlos del exterminio nazi, mostrando cómo un acto de compasión puede desafiar el horror y la barbarie."
+      "poster": "https://image.tmdb.org/t/p/w500/nGUelOVetiRpY2wTBMHTbrTIGYC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+      "description": "Remy, una simpática rata, sueña en convertirse en un chef que pueda crear sus obras culinarias a su gusto. Pero cuando termina en la alcantarilla debajo de uno de los mejores restaurantes de París, el Roedor Gourmet, se encuentra en el lugar ideal para hacer realidad su sueño."
     },
     {
-      "id": "tt0103639",
+      "id": "tt0120815",
       "type": "movie",
-      "title": "Aladdin",
-      "year": 1992,
-      "tmdb_id": 812,
-      "alt_titles": [
-        "Aladdino"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/qiEpw4qjwYw82Qzme56UZwWJOAG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nenJjvfe2Eq8uBMXFJnWj5mw4bi.jpg",
-      "description": "Un niño de la calle de buen corazón y un Gran Visir hambriento de poder compiten por una lámpara mágica que tiene el poder de hacer realidad sus deseos más profundos."
-    },
-    {
-      "id": "tt0095765",
-      "type": "movie",
-      "title": "Cinema Paradiso",
-      "year": 1988,
-      "tmdb_id": 11216,
-      "alt_titles": [
-        "Nuovo Cinema Paradiso"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/r3THaIn8doKSLUMA3qXQJPGyMnU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zoVeIgKzGJzpdG6Gwnr7iOYfIMU.jpg",
-      "description": "En los años previos a la llegada de la televisión (justo después del final de la Segunda Guerra Mundial), en un pequeño pueblo siciliano, el joven Toto vivía fascinado por el cine. Toto trata de entablar amistad con Alfredo, el proyeccionista del cine local, una persona muy irritable pero con un gran corazón. Todos est"
-    },
-    {
-      "id": "tt0133093",
-      "type": "movie",
-      "title": "The Matrix",
-      "year": 1999,
-      "tmdb_id": 603,
-      "alt_titles": [
-        "Matrix",
-        "The Matrix 1"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/iTeyYMmNqukMzJJyEz0LkD85dQU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
-      "description": "Un hacker informático aprende de misteriosos rebeldes la verdadera naturaleza de su realidad y su papel en la guerra contra sus controladores."
-    },
-    {
-      "id": "tt0046912",
-      "type": "movie",
-      "title": "Dial M for Murder",
-      "year": 1954,
-      "tmdb_id": 521,
-      "alt_titles": [
-        "La llamada fatal"
-      ]
-    },
-    {
-      "id": "tt0056172",
-      "type": "movie",
-      "title": "Lawrence of Arabia",
-      "year": 1962,
-      "tmdb_id": 947,
-      "alt_titles": [
-        "Lawrence de Arabia"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/UmgjvObk7ugIDLLcwJsqNF1TIC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eULrEMwgXnWmzdowUfegaw2YYgD.jpg",
-      "description": "El Cairo, 1917. Durante la Gran Guerra (1914-1918), T.E. Lawrence, un conflictivo y enigmático oficial británico, es enviado al desierto para participar en una campaña de apoyo a los árabes contra Turquía. Él y su amigo Sherif Alí pondrán en esta misión toda su alma. Los nativos adoran a Lawrence porque ha demostrado s"
-    },
-    {
-      "id": "tt0066921",
-      "type": "movie",
-      "title": "A Clockwork Orange",
-      "year": 1971,
-      "tmdb_id": 185,
-      "alt_titles": [
-        "La naranja mecánica",
-        "Stanley Kubrick's A Clockwork Orange"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/kfdGg7obsu5QJx6RmBk7ZMS95wA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3hwKS7e21hzEnXZaOs2FE6e97bc.jpg",
-      "description": "Gran Bretaña, en un futuro indeterminado. Alex (Malcolm McDowell) es un joven muy agresivo que tiene dos pasiones: la violencia desaforada y Beethoven. Es el jefe de la banda de los drugos, que dan rienda suelta a sus instintos más salvajes apaleando, violando y aterrorizando a la población. Cuando esa escalada de terr"
-    },
-    {
-      "id": "tt1205489",
-      "type": "movie",
-      "title": "Gran Torino",
-      "year": 2008,
-      "tmdb_id": 13223,
-      "poster": "https://image.tmdb.org/t/p/w500/7w54KRHdRokgXqxL59GKVau8e6l.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sO2coXOiWWZL0sr6RsWTS3tu0J9.jpg",
-      "description": "El veterano descontento de la Guerra de Corea Walt Kowalski se propone reformar a su vecino cuando Thao Lor, un adolescente hmong, intentó robar la posesión más preciada de Kowalski: un Gran Torino de 1972."
-    },
-    {
-      "id": "tt0405094",
-      "type": "movie",
-      "title": "The Lives of Others",
-      "year": 2006,
-      "tmdb_id": 582,
-      "alt_titles": [
-        "La vida de los otros",
-        "Das Leben der Anderen"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/huApj1ufTmVTDcKqi2SY3zmqcyJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g11nKgir3nIhlG2gIDWIvJeR4fz.jpg",
-      "description": "En 1984, en Berlín Oriental, un agente de la policía secreta, que vigilaba a un escritor y a su amante, se encuentra cada vez más absorto por sus vidas."
-    },
-    {
-      "id": "tt0060827",
-      "type": "movie",
-      "title": "Persona",
-      "year": 1966,
-      "tmdb_id": 797,
-      "poster": "https://image.tmdb.org/t/p/w500/pnJMAumh0gaZC02r9t5YmN9HR74.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/amr72SENYz7AM4Hq5WBXxFBJEY6.jpg",
-      "description": "Elisabeth (Liv Ullmann), una célebre actriz de teatro, es hospitalizada tras perder la voz durante una representación de \"Electra\". Después de ser sometida a una serie de pruebas, el diagnóstico es bueno. Sin embargo, como sigue sin hablar, debe permanecer en la clínica. Alma (Bibi Andersson), la enfermera encargada de"
-    },
-    {
-      "id": "tt0055031",
-      "type": "movie",
-      "title": "Judgment at Nuremberg",
-      "year": 1961,
-      "tmdb_id": 821,
-      "alt_titles": [
-        "El juicio de Nuremberg",
-        "¿Vencedores o vencidos?"
-      ]
-    },
-    {
-      "id": "tt0092005",
-      "type": "movie",
-      "title": "Stand by Me",
-      "year": 1986,
-      "tmdb_id": 235,
-      "alt_titles": [
-        "Cuenta Conmigo",
-        "The Body"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/9G8jBygNrPVGqxxcbzDbrjKnLbS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yjGllQUm28R4X9xD9T5xMszirgw.jpg",
-      "description": "En un pequeño pueblo de Oregón, cuatro adolescentes se lanzan a la aventura de buscar a un muchacho desaparecido. Jugando a ser héroes, el inteligente Cornie, el rudo y sentimental Chris, el extravagante Teddy y el miedoso Vern se adentran en un ambiente hostil en el que deberán valerse por sí mismos."
-    },
-    {
-      "id": "tt0468569",
-      "type": "movie",
-      "title": "The Dark Knight",
-      "year": 2008,
-      "tmdb_id": 155,
-      "alt_titles": [
-        "Batman: El caballero de la noche",
-        "Batman (El caballero oscuro) - 2. El caballero oscuro",
-        "Batman 2 - The Dark Knight"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/vLFCrzI3V4kbze877tP1H7TqppL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
-      "description": "Cuando la amenaza conocida como el Joker causa estragos y caos en la gente de Ciudad Gótica, Batman debe aceptar una de las mayores pruebas psicológicas y físicas de su capacidad para luchar contra la injusticia."
-    },
-    {
-      "id": "tt2024544",
-      "type": "movie",
-      "title": "12 Years a Slave",
-      "year": 2013,
-      "tmdb_id": 76203,
-      "alt_titles": [
-        "12 Años de Esclavitud"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/1OoCd3fmjPHt9iCR4QxNGGrDyI0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4Bb1kMIfrT2tYRZ9M6Jhqy6gkeF.jpg",
-      "description": "En los Estados Unidos de antes de la guerra, Solomon Northup, un hombre negro libre del norte del estado de Nueva York, es secuestrado y vendido como esclavo."
-    },
-    {
-      "id": "tt0107048",
-      "type": "movie",
-      "title": "Groundhog Day",
-      "year": 1993,
-      "tmdb_id": 137,
-      "alt_titles": [
-        "El día de la marmota",
-        "Hechizo del tiempo"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/x1PbnXSlG4e0VYAvqTYzgV9TLso.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4W6RYDNe4OByNryOCvJprrutm9h.jpg",
-      "description": "Un meteorólogo narcisista de televisión, junto con su atractiva pero distante productor y camarógrafo, es enviado a informar sobre el Día de la Marmota en la pequeña ciudad de Punxsutawney, donde se encuentra repitiendo el mismo día una y otra vez."
-    },
-    {
-      "id": "tt0266697",
-      "type": "movie",
-      "title": "Kill Bill: Vol. 1",
-      "year": 2003,
-      "tmdb_id": 24,
-      "poster": "https://image.tmdb.org/t/p/w500/gz8NfoPtbUsrUZ8uMr8vxWp55SL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iffzIhuLAO38Po6sh1s6ZEVwlNL.jpg",
-      "description": "Uma Thurman es una asesina que, el día de su boda, es atacada por los miembros de la banda de su jefe, Bill (David Carradine). Logra sobrevivir al ataque, aunque queda en coma. Cinco años después despierta con un trozo de metal en la cabeza y un gran deseo de venganza en su corazón."
-    },
-    {
-      "id": "tt0047296",
-      "type": "movie",
-      "title": "On the Waterfront",
-      "year": 1954,
-      "tmdb_id": 654,
-      "alt_titles": [
-        "Nido de ratas"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/eDse5sgw3UwRHO315cTEjkl4qLJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/j0qTehcyVVV1VEzrJ7YYtoFmWNw.jpg",
-      "description": "Johnny Friendly (Lee J Cobb), el jefe del sindicato portuario, utiliza métodos mafiosos para controlar y explotar a los estibadores de los muelles neoyorquinos. Terry Malloy (Marlon Brando), un boxeador fracasado que trabaja para él, se ha visto involuntariamente implicado en uno de sus crímenes. Cuando Malloy conoce a"
-    },
-    {
-      "id": "tt0058946",
-      "type": "movie",
-      "title": "The Battle of Algiers",
-      "year": 1966,
-      "tmdb_id": 17295,
-      "alt_titles": [
-        "La batalla de Argelia",
-        "La batalla de Argel"
-      ]
-    },
-    {
-      "id": "tt6751668",
-      "type": "movie",
-      "title": "Parasite",
-      "year": 2019,
-      "tmdb_id": 496243,
-      "alt_titles": [
-        "Parásitos",
-        "기생충"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/j4AOjNlhvudYDijiT0lxeHAsPkk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/TU9NIjwzjoKPwQHoHshkFcQUCG.jpg",
-      "description": "Tanto Gi Taek como su familia están sin trabajo. Cuando su hijo mayor, Gi Woo, empieza a recibir clases particulares en casa de Park, las dos familias, que tienen mucho en común pese a pertenecer a dos mundos totalmente distintos, comienzan una interrelación de resultados impresivibles."
-    },
-    {
-      "id": "tt0093058",
-      "type": "movie",
-      "title": "Full Metal Jacket",
-      "year": 1987,
-      "tmdb_id": 600,
-      "alt_titles": [
-        "Cara de guerra",
-        "Nacido para matar",
-        "Stanley Kubrick's Full Metal Jacket"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/bIGzF9jkdYLTE6T6l60aJxnCyX1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3k2TRmqMjgt7tcwkYwZQdctnty3.jpg",
-      "description": "Un grupo de reclutas se prepara en Parish Island, centro de entrenamiento de la marina Norteamericana. Allí está el sargento Hartmann, duro e implacable, cuya única misión en la vida es endurecer el cuerpo y el alma de los novatos, para que puedan defenderse del enemigo. Pero no todos los jóvenes soportan igual sus mét"
-    },
-    {
-      "id": "tt0086190",
-      "type": "movie",
-      "title": "Return of the Jedi",
-      "year": 1983,
-      "tmdb_id": 1892,
-      "alt_titles": [
-        "El regreso del Jedi",
-        "Star Wars: Episodo VI - El regreso del jedi",
-        "La guerra de las galaxias: El retorno del Jedi",
-        "ROTJ"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/rKMmXzdm7eRgmlwYo7iq3klT7wJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ziECpBRIyclmBNaFSWlvCfsKbMD.jpg",
-      "description": "Para ir a Tatooine y liberar a Han Solo, Luke Skywalker y la princesa Leia deben infiltrarse en la peligrosa guarida de Jabba the Hutt, el gángster más temido de la galaxia. Una vez reunidos, el equipo recluta a tribus de Ewoks para combatir a las fuerzas imperiales en los bosques de la luna de Endor. Mientras tanto, e"
-    },
-    {
-      "id": "tt0054215",
-      "type": "movie",
-      "title": "Psycho",
-      "year": 1960,
-      "tmdb_id": 539,
-      "alt_titles": [
-        "Psicosis",
-        "Psicosi",
-        "Psicosis de Alfred Hitchcock",
-        "Wimpy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/xFbnc2QPG5H5gYWsGbZT4q8Akya.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mufF1aYvwdpKerhq5R1YrVcbJLY.jpg",
-      "description": "Una joven secretaria, tras cometer un robo, se marcha de la ciudad y conduce durante horas, parando para descansar en un pequeño motel de carretera regentado por un joven llamado Norman. Todo parece normal y tranquilo en el apartado motel y en la casa de al lado en la que viven Norman y su madre pero, mientras está en "
-    },
-    {
-      "id": "tt0095016",
-      "type": "movie",
-      "title": "Die Hard",
-      "year": 1988,
-      "tmdb_id": 562,
-      "alt_titles": [
-        "Duro de matar",
-        "La jungla de cristal"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/2sWo0oNkEOnEHgu6xVBWlWkYNUA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
-      "description": "En lo alto de la ciudad de Los Ángeles, un grupo terrorista se ha apoderado de un edificio, tomando a un grupo de personas como rehenes. Sólo un hombre, el policía de Nueva York John McClane, ha conseguido escapar del acoso terrorista. Aunque está solo y fuera de servicio, McClane se enfrentará a los secuestradores. Él"
-    },
-    {
-      "id": "tt0245712",
-      "type": "movie",
-      "title": "Amores Perros",
-      "year": 2000,
-      "tmdb_id": 55,
-      "poster": "https://image.tmdb.org/t/p/w500/uoObXx53SjSLLtAavMSIe02zizs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iTkxwBriD9YKg4Q35qWEIlLXd6e.jpg",
-      "description": "El terrible accidente automovilístico enlanza la vida de tres personas de clases sociales distintas con algo en común con el amor, la perdida y los perros."
-    },
-    {
-      "id": "tt4729430",
-      "type": "movie",
-      "title": "Klaus",
-      "year": 2019,
-      "tmdb_id": 508965,
-      "alt_titles": [
-        "La leyenda de Klaus"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/wLjDdsdYTl6C88EMCTvvRK4VNHS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
-      "description": "Un cartero soñador hace un trato con un juguetero fantástico para llevar felicidad al pueblo más desdichado del mundo. ¡Jo, jo, jo! ¡Que no se enteren los aguafiestas!"
-    },
-    {
-      "id": "tt0071562",
-      "type": "movie",
-      "title": "The Godfather: Part II",
-      "year": 1974,
-      "tmdb_id": 240,
-      "alt_titles": [
-        "El Padrino II",
-        "The Godfather Part II",
-        "El Padrino, Parte 2",
-        "El padrí: 2a part"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/nitJxV5GfaOB44VVOpVx2fOxnuT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
-      "description": "Continuación de la historia de los Corleone por medio de dos historias paralelas: la elección de Michael como jefe de los negocios familiares y los orígenes del patriarca, Don Vito Corleone, primero en su Sicilia natal y posteriormente en Estados Unidos, donde, empezando desde abajo, llegó a ser un poderosísimo jefe de"
-    },
-    {
-      "id": "tt0118715",
-      "type": "movie",
-      "title": "The Big Lebowski",
+      "title": "Saving Private Ryan",
       "year": 1998,
-      "tmdb_id": 115,
-      "alt_titles": [
-        "El gran Lebowski: Identidad peligrosa"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/EJFkJD9BH400jfzKz3W5xLYHQa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lpTXHNKCozJgfUQZZJ1Xn3LKpIS.jpg",
-      "description": "El Nota es un hombre fracasado y en paro que un día es confundido con otra persona con su mismo nombre. Dos matones irrumpen en su apartamento y destrozan su alfombra creyendo que están ante Jeff Lebowski un millonario de Pasadena. El primer error de El Nota es visitar a su opulento tocayo con la esperanza de que le re"
+      "tmdb_id": 857
     },
     {
-      "id": "tt0114709",
+      "id": "tt0103064",
       "type": "movie",
-      "title": "Toy Story",
+      "title": "Terminator 2: Judgment Day",
+      "year": 1991,
+      "tmdb_id": 280,
+      "alt_titles": [
+        "Terminator 2: El juicio final",
+        "El exterminador 2",
+        "Terminator 2։ Judgment Day"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/bfdPTjdP2JGRAajIoi25Gh2Elmz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
+      "description": "Sarah Connor, la madre soltera del rebelde John Connor, está ingresada en un psiquiátrico. Algunos años antes, un viajero del tiempo le había revelado que su hijo sería el salvador de la humanidad en un futuro dominado por las máquinas. Se convirtió entonces en una especie de guerrera y educó a su hijo John en tácticas"
+    },
+    {
+      "id": "tt0055630",
+      "type": "movie",
+      "title": "Yojimbo",
+      "year": 1961,
+      "tmdb_id": 11878
+    },
+    {
+      "id": "tt4154796",
+      "type": "movie",
+      "title": "Avengers: Endgame",
+      "year": 2019,
+      "tmdb_id": 299534,
+      "alt_titles": [
+        "Avengers Endgame: Bonus",
+        "Vengadores Endgame: Encore",
+        "Marvel Studios' Avengers Endgame: Encore"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/uIPTS25whXkAAfRqptuPX4y4XiS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+      "description": "Después de los devastadores eventos de los Vengadores: Infinity War (2018), el universo está en ruinas. Con la ayuda de los aliados restantes, los Vengadores se reúnen una vez más para revertir las acciones de Thanos y restaurar el equilibrio del universo."
+    },
+    {
+      "id": "tt0110413",
+      "type": "movie",
+      "title": "Léon: The Professional",
+      "year": 1994,
+      "tmdb_id": 101,
+      "alt_titles": [
+        "El Perfecto Asesino",
+        "Léon"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/fQms76FyesT2PrLLOxy8iExL6e8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fj0hwDJEOOHllRim2BMt5L7tbjf.jpg",
+      "description": "Stan es un corrupto agente de la DEA cuya codicia le lleva a cometer asesinatos en las calles de Nueva York. El mortal juego del gato y el ratón empieza cuando se cruza en su camino un solitario hombre, llamado León. León es asesino a sueldo, un personaje indestructible e indocumentado, que sólo bebe leche y se ocupa d"
+    },
+    {
+      "id": "tt0118849",
+      "type": "movie",
+      "title": "Children of Heaven",
+      "year": 1997,
+      "tmdb_id": 21334,
+      "alt_titles": [
+        "Niños del paraíso",
+        "بچه‌های آسمان",
+        "Los niños del cielo",
+        "Los niños del paraíso"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/kI0CBKp2KVSD36xWJ6FSBXIbtgs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9W250lyDDC3P9AgW5ZKGRj7R2Pv.jpg",
+      "description": "El film narra la historia de Ali un niño de familia humilde que un día, de regreso a casa, pierde los zapatos recién reparados de su hermana Zahra y, consciente de que los limitados recursos económicos de su familia no permiten comprar un nuevo par, decide compartir los suyos con su hermana."
+    },
+    {
+      "id": "tt0046438",
+      "type": "movie",
+      "title": "Tokyo Story",
+      "year": 1953,
+      "tmdb_id": 18148,
+      "alt_titles": [
+        "Cuentos de Tokio",
+        "東京物語",
+        "Cuentos de Tokyo"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/36G6HwEN3K9BrPEC8icOIOdCUb4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jLq0ol1f0ZKXni9R9GsPBcyPrNN.jpg",
+      "description": "Una pareja de ancianos viaja a Tokio para visitar a sus hijos, pero ninguno de ellos tiene tiempo para atenderlos, por lo que deciden enviarlos a un balneario. Cuando regresan, la madre pasa una noche en la casa de una nuera, viuda de uno de sus hijos. A diferencia de sus cuñados, Noriko muestra afecto por sus suegros "
+    },
+    {
+      "id": "tt0075148",
+      "type": "movie",
+      "title": "Rocky",
+      "year": 1976,
+      "tmdb_id": 1366,
+      "poster": "https://image.tmdb.org/t/p/w500/pPUCBcsRyuMSoYLm1lUdpMEOknS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bacOuUnRBoAO1NjMfsAGX2EKRrS.jpg",
+      "description": "Cuando el campeón mundial de boxeo de peso pesado, Apollo Creed quiere darle a un luchador desconocido una oportunidad por el título como un truco publicitario, sus manejadores eligen a Rocky Balboa, un coleccionista sin educación para un prestamista de Filadelfia. Rocky se une con el entrenador Mickey Goldmill para ap"
+    },
+    {
+      "id": "tt0167261",
+      "type": "movie",
+      "title": "The Lord of the Rings: The Two Towers",
+      "year": 2002,
+      "tmdb_id": 121,
+      "alt_titles": [
+        "El señor de los anillos: Las dos torres",
+        "LOTR2 - The Two Towers"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/up6gIHZlfEQZkHIfQwcOOaGOzOt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
+      "description": "La Compañía del Anillo se ha disuelto. El portador del anillo Frodo y su fiel amigo Sam se dirigen hacia Mordor para destruir el Anillo Único y acabar con el poder de Sauron. Mientras, y tras la dura batalla contra los orcos donde cayó Boromir, el hombre Aragorn, el elfo Legolas y el enano Gimli intentan rescatar a los"
+    },
+    {
+      "id": "tt0056592",
+      "type": "movie",
+      "title": "To Kill a Mockingbird",
+      "year": 1962,
+      "tmdb_id": 595,
+      "alt_titles": [
+        "Matar A Un Ruiseñor"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/peGBdkn9aSFl6L0MeqepFJTU3PR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wYRpVySPCC7wA28p54yAaoMT478.jpg",
+      "description": "Adaptación de la novela homónima de Harper Lee. En la época de la Gran Depresión, en una población sureña, Atticus Finch es un abogado que defiende a un hombre negro acusado de haber violado a una mujer blanca. Aunque la inocencia del hombre resulta evidente, el veredicto del jurado es tan previsible que ningún abogado"
+    },
+    {
+      "id": "tt0059578",
+      "type": "movie",
+      "title": "For a Few Dollars More",
+      "year": 1965,
+      "tmdb_id": 938
+    },
+    {
+      "id": "tt0089881",
+      "type": "movie",
+      "title": "Ran",
+      "year": 1985,
+      "tmdb_id": 11645
+    },
+    {
+      "id": "tt8579674",
+      "type": "movie",
+      "title": "1917",
+      "year": 2019,
+      "tmdb_id": 530915,
+      "alt_titles": [
+        "One Nine One Seven"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/aeCHv2Cwmum1Wc8a4NiGogdDDoA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2lBOQK06tltt8SQaswgb8d657Mv.jpg",
+      "description": "En lo más crudo de la Primera Guerra Mundial, dos jóvenes soldados británicos, Schofield y Blake reciben una misión aparentemente imposible. En una carrera contrarreloj, deberán atravesar el territorio enemigo para entregar un mensaje que evitará un mortífero ataque contra cientos de soldados, entre ellos el propio her"
+    },
+    {
+      "id": "tt7286456",
+      "type": "movie",
+      "title": "Joker",
+      "year": 2019,
+      "tmdb_id": 475557,
+      "alt_titles": [
+        "Guasón"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/hKBFDwAcYMZWflc3Cj0lpbBxHue.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
+      "description": "Arthur Fleck es un hombre ignorado por la sociedad, cuya motivación en la vida es hacer reír. Pero una serie de trágicos acontecimientos le llevarán a ver el mundo de otra forma."
+    },
+    {
+      "id": "tt0083987",
+      "type": "movie",
+      "title": "Gandhi",
+      "year": 1982,
+      "tmdb_id": 783,
+      "poster": "https://image.tmdb.org/t/p/w500/xkB9dSy7WlQOsOinevVuebXiXvU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gum3tuO1zKHBdElSQPS08PJ1w67.jpg",
+      "description": "Después de defender los derechos de los ciudadanos negros en Sudáfrica, Mahatma Gandhi, considerando que también los hindúes son ciudadanos de segunda clase en su propia tierra, los incita a sublevarse contra el Imperio Británico mediante la doctrina de la no-violencia y la desobediencia civil, liderando el movimiento "
+    },
+    {
+      "id": "tt0088763",
+      "type": "movie",
+      "title": "Back to the Future",
+      "year": 1985,
+      "tmdb_id": 105,
+      "alt_titles": [
+        "Volver al Futuro",
+        "Regreso al futuro",
+        "Space Man From Pluto"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/acNRGwBz22E2m5OEWOhS8RiqiXM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+      "description": "El adolescente de los ochenta Marty McFly es enviado accidentalmente al pasado, a 1955, interrumpiendo sin darse cuenta el primer encuentro de sus padres y atrayendo el interés romántico de su madre. Marty debe reparar el daño a la historia reavivando el romance de sus padres y, con la ayuda de su excéntrico amigo inve"
+    },
+    {
+      "id": "tt1392190",
+      "type": "movie",
+      "title": "Mad Max: Fury Road",
+      "year": 2015,
+      "tmdb_id": 76341,
+      "alt_titles": [
+        "Mad Max: Furia na estrada",
+        "Mad Max 4"
+      ]
+    },
+    {
+      "id": "tt0047396",
+      "type": "movie",
+      "title": "Rear Window",
+      "year": 1954,
+      "tmdb_id": 567,
+      "alt_titles": [
+        "La Ventana Indiscreta"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/fH1MipE8PXGg0rlI5cUdzxKnyA2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5bN06p5OwRUEqcfrtNs5egV16yb.jpg",
+      "description": "Un reportero fotográfico se ve obligado a permanecer en reposo con una pierna escayolada. A pesar de la compañía de su novia y de su enfermera, procura escapar al tedio, observando desde la ventana de su apartamento con unos prismáticos lo que ocurre en las viviendas de enfrente. Debido a una serie de extrañas circunst"
+    },
+    {
+      "id": "tt6710474",
+      "type": "movie",
+      "title": "Everything Everywhere All at Once",
+      "year": 2022,
+      "tmdb_id": 545611,
+      "alt_titles": [
+        "Todo en todas partes al mismo tiempo"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/vbR5YirdyIQyLzWHALmdDAJshWC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+      "description": "Cuando una ruptura interdimensional altera la realidad, Evelyn Wang, una inmigrante china en Estados Unidos, se ve envuelta en una aventura salvaje en la que solo ella puede salvar el mundo."
+    },
+    {
+      "id": "tt0114814",
+      "type": "movie",
+      "title": "The Usual Suspects",
       "year": 1995,
-      "tmdb_id": 862,
-      "poster": "https://image.tmdb.org/t/p/w500/p05ZMpMiigegGLqS5XxnmyG15iH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
-      "description": "Un muñeco vaquero se siente profundamente amenazado y celoso cuando una nueva figura del hombre del espacio lo suplanta como juguete principal en el cuarto de un niño."
+      "tmdb_id": 629,
+      "alt_titles": [
+        "Sospechosos comunes",
+        "Sospechosos habituales"
+      ]
     },
     {
-      "id": "tt0053198",
+      "id": "tt2278388",
       "type": "movie",
-      "title": "The 400 Blows",
-      "year": 1959,
-      "tmdb_id": 147,
+      "title": "The Grand Budapest Hotel",
+      "year": 2014,
+      "tmdb_id": 120467,
       "alt_titles": [
-        "Los 400 golpes",
-        "Les Quatre Cents Coups",
-        "Els quatre-cents cops",
-        "The Four Hundred Blows"
+        "El Gran Hotel Budapest"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/1uqxcqhTNXZLyZoNKeqVkMVzuU4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9w0Kk8Sleb4tkCFEUcvibMzaa16.jpg",
-      "description": "Con sólo catorce años, Antoine Doinel se ve obligado no sólo a ser testigo de los problemas conyugales de sus padres, sino también a soportar las exigencias de un severo profesor. Un día, asustado porque no ha cumplido un castigo impuesto por el maestro, decide hacer novillos con su amigo René. Inesperadamente, ve a su"
+      "poster": "https://image.tmdb.org/t/p/w500/1wk0vpNCX5T40KsGQKjfoDAhmJw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jK65srQczOKTpW62wPxwwKztGgE.jpg",
+      "description": "Un escritor se encuentra con el dueño de un viejo hotel de clase alta, quien le cuenta de sus primeros años sirviendo como chico del vestíbulo en los gloriosos años del hotel bajo una excepcional conserjería."
+    },
+    {
+      "id": "tt0048473",
+      "type": "movie",
+      "title": "Pather Panchali",
+      "year": 1955,
+      "tmdb_id": 5801,
+      "alt_titles": [
+        "পথের পাঁচালী"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ashqMIq9OI9ibRsaRNckSOwGG59.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wadoNHCMPElgYuOqLxqDQqXpTMx.jpg"
+    },
+    {
+      "id": "tt0211915",
+      "type": "movie",
+      "title": "Amélie",
+      "year": 2001,
+      "tmdb_id": 194,
+      "alt_titles": [
+        "Le Fabuleux Destin d'Amélie Poulain",
+        "Amelie"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/pZS9o2VgCQHTxZE8OQUbovA17Ye.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+      "description": "La adorable pero terriblemente tímida Amélie Poulain descubre por casualidad su don para ayudar a los demás. Pronto, Amélie pasa sus días haciendo de celestina, ángel de la guarda y benefactora."
+    },
+    {
+      "id": "tt1345836",
+      "type": "movie",
+      "title": "The Dark Knight Rises",
+      "year": 2012,
+      "tmdb_id": 49026,
+      "alt_titles": [
+        "Batman (El caballero oscuro) - 3. El caballero oscuro - La leyenda renace",
+        "Batman 3 - The Dark Knight Rises"
+      ]
+    },
+    {
+      "id": "tt1130884",
+      "type": "movie",
+      "title": "Shutter Island",
+      "year": 2010,
+      "tmdb_id": 11324,
+      "alt_titles": [
+        "La Isla Siniestra",
+        "Ashecliffe"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/oemYX0Do8bxqVHtfCJA9c32Q5w5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lavdyiJWciCJvyLG37ZOs6HJijg.jpg",
+      "description": "En el verano de 1954, los agentes judiciales Teddy Daniels (DiCaprio) y Chuck Aule (Ruffalo) son destinados a una remota isla del puerto de Boston para investigar la desaparición de una peligrosa asesina (Mortimer) que estaba recluida en el hospital psiquiátrico Ashecliffe, un centro penitenciario para criminales pertu"
+    },
+    {
+      "id": "tt0073486",
+      "type": "movie",
+      "title": "One Flew Over the Cuckoo's Nest",
+      "year": 1975,
+      "tmdb_id": 510,
+      "alt_titles": [
+        "Atrapado sin Salida",
+        "Alguien Voló Sobre El Nido Del Cuco"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/aFb4y84cmDGotn2BwVEtqr4q8m5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5hll0hYssHbJiKxFcsQQLL7BhSP.jpg",
+      "description": "Randle McMurphy (Jack Nicholson), un violador de espíritu libre, que vive contracorriente, es recluido en un hospital psiquiátrico. La inflexible disciplina del centro acentúa su contagiosa tendencia al desorden, que acabará desencadenando una guerra entre los pacientes y el personal de la clínica con la fría y severa "
+    },
+    {
+      "id": "tt15097216",
+      "type": "movie",
+      "title": "Jai Bhim",
+      "year": 2021,
+      "tmdb_id": 855400,
+      "alt_titles": [
+        "ஜெய் பீம்"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ehybiOtBUtrMkmtB39zQEtq1Jie.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/40lmQ5vzKJhj5k7i0hvZuglneyj.jpg",
+      "description": "Una mujer embarazada busca desesperadamente a su marido. Una abogada del Tribunal Superior la ayuda a encontrar a su esposo y buscar justicia."
+    },
+    {
+      "id": "tt0027977",
+      "type": "movie",
+      "title": "Modern Times",
+      "year": 1936,
+      "tmdb_id": 3082,
+      "alt_titles": [
+        "Temps moderns",
+        "The Masses"
+      ]
+    },
+    {
+      "id": "tt0363163",
+      "type": "movie",
+      "title": "Downfall",
+      "year": 2004,
+      "tmdb_id": 613,
+      "alt_titles": [
+        "La Caída",
+        "Der Untergang"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/nfjB2gfp3eoCQeydHUd0SkJcTnk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cT80aGpjWZLn8rd7cLtsbktFMhf.jpg",
+      "description": "Berlín, abril de 1945. La guerra está sentenciada, pero en las calles de Berlín todavía se libra una encarnizada batalla. Adolf Hitler y sus fieles se han atrincherado en un búnker. Entre ellos se encuentra Traudl Junge, la secretaria personal del Führer. En el exterior, la situación se recrudece. A pesar de que Berlín"
+    },
+    {
+      "id": "tt0071853",
+      "type": "movie",
+      "title": "Monty Python and the Holy Grail",
+      "year": 1975,
+      "tmdb_id": 762,
+      "alt_titles": [
+        "Los caballeros de la mesa cuadrada y sus locos seguidores",
+        "Los caballeros de la mesa cuadrada"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/sbxnHlkHSeffxwzPhnfwd42ojqQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1KgXxv6tHXOnakqYvMPvFwYKWiw.jpg",
+      "description": "El Rey Arturo, acompañado por su escudero, recluta a sus Caballeros de la Mesa Redonda, incluidos Sir Bedevere the Wise, Sir Lancelot the Brave, Sir Robin the Not-So-Brave-As-Sir-Lancelot y Sir Galahad the Pure. En el camino, Arthur lucha contra el Caballero Negro que, a pesar de que le cortaron todas las extremidades,"
+    },
+    {
+      "id": "tt1950186",
+      "type": "movie",
+      "title": "Ford v Ferrari",
+      "year": 2019,
+      "tmdb_id": 359724,
+      "alt_titles": [
+        "Contra lo imposible",
+        "Contra lo imposible (Ford vs Ferrari)",
+        "FvF"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/sfBgckNg92G34uJ7Ob7wmg0zinb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2vq5GTJOahE03mNYZGxIynlHcWr.jpg",
+      "description": "Basada en la historia real del visionario diseñador americano de automóviles Carroll Shelby y el intrépido piloto británico Ken Miles. Juntos construyen un nuevo coche de carreras para Ford Motor Company y así enfrentar a Enzo Ferrari en las 24 Horas de Le Mans en Francia en 1966."
+    },
+    {
+      "id": "tt0046268",
+      "type": "movie",
+      "title": "The Wages of Fear",
+      "year": 1953,
+      "tmdb_id": 204,
+      "alt_titles": [
+        "El salario del miedo",
+        "Le Salaire de la peur",
+        "El salari de la por"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/lvKUfnwElQEKekHitpLi8CUD866.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pYj2esro7xK6uqt7Kjk3Jicjigr.jpg",
+      "description": "En una destartalada ciudad de Sudamérica, cuatro hombres reciben una paga por conducir camiones cargados de nitroglicerina hacia la selva, a través de un campo petrolífero. El peligroso viaje pone a prueba sus amistades y genera rivalidades."
+    },
+    {
+      "id": "tt0088247",
+      "type": "movie",
+      "title": "The Terminator",
+      "year": 1984,
+      "tmdb_id": 218,
+      "alt_titles": [
+        "Terminator: El exterminador"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/oBTrVSJ0KfJFmvH96AXWHYgDWM5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+      "description": "Los Ángeles, año 2029. Las máquinas dominan el mundo. Los rebeldes que luchan contra ellas tienen como líder a John Connor, un hombre que nació en los años ochenta. Para acabar con la rebelión, las máquinas deciden enviar al pasado a un robot -Terminator- cuya misión será eliminar a Sarah Connor, la madre de John, e im"
     }
   ]
 }
