@@ -30,6 +30,20 @@
       "description": "Centrada en la ciudad de Kōbe, Japón, narra la dura historia de dos hermanos, Seita y Setsuko, y de su lucha desesperada por sobrevivir durante los últimos meses de la Segunda Guerra Mundial."
     },
     {
+      "id": "tt0347149",
+      "type": "movie",
+      "title": "Howl's Moving Castle",
+      "year": 2004,
+      "tmdb_id": 4935,
+      "alt_titles": [
+        "El increíble castillo vagabundo",
+        "ハウルの動く城"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dq8l9NgP8thupFNgyPpwqEHFoJM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nv5wwZou159v5OC61i4ElR7OqyY.jpg",
+      "description": "Sophie es una joven de 18 años que trabaja sin descanso en la tienda de sombreros de la familia. En uno de sus frecuentes paseos conoce al enigmático mago Howl, lo que despierta la ira de la Bruja Calamidad, que odia a Howl con todas sus fuerzas. Cuando Sophie vuelve a la tienda, la Bruja se hace pasar por una clienta "
+    },
+    {
       "id": "tt32820897",
       "type": "movie",
       "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
@@ -44,20 +58,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/6N21gcFbhT4ocdTU4MGREAaM5Vz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
       "description": "Tanjirō Kamado es un chico que se unió a una organización dedicada a cazar demonios después de que su hermana menor, Nezuko, fuera convertida. Mientras los miembros de la organización y los Pilares participaban en un programa de entrenamiento grupal, como preparación para la inminente batalla contra los demonios, Muzan"
-    },
-    {
-      "id": "tt0347149",
-      "type": "movie",
-      "title": "Howl's Moving Castle",
-      "year": 2004,
-      "tmdb_id": 4935,
-      "alt_titles": [
-        "El increíble castillo vagabundo",
-        "ハウルの動く城"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/dq8l9NgP8thupFNgyPpwqEHFoJM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nv5wwZou159v5OC61i4ElR7OqyY.jpg",
-      "description": "Sophie es una joven de 18 años que trabaja sin descanso en la tienda de sombreros de la familia. En uno de sus frecuentes paseos conoce al enigmático mago Howl, lo que despierta la ira de la Bruja Calamidad, que odia a Howl con todas sus fuerzas. Cuando Sophie vuelve a la tienda, la Bruja se hace pasar por una clienta "
     },
     {
       "id": "tt33175825",
@@ -118,6 +118,21 @@
       "description": "Dos chicas jóvenes, Mei y Satsuki, se mudan a una nueva casa cerca del hospital en el que se encuentra su madre. En el patio junto a la casa ,existe un gran árbol que es el hogar de tres Totoros, dioses de la selva. Poco después, reciben noticias desde el hospital de que su madre no puede venir a casa como había promet"
     },
     {
+      "id": "tt5323662",
+      "type": "movie",
+      "title": "A Silent Voice: The Movie",
+      "year": 2016,
+      "tmdb_id": 378064,
+      "alt_titles": [
+        "Una Voz Silenciosa",
+        "映画 聲の形",
+        "A Silent Voice"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/hGQnljXpDGI429SC39LohaQBHhf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5lAMQMWpXMsirvtLLvW7cJgEPkU.jpg",
+      "description": "‘A Silent Voice’ es una película de anime nipón centrada en una pequeña llamada Nishimiya Shoko, una escolar con un serio problema de audición. Cuando Shoko decide mudarse de instituto, padecerá acoso escolar por la parte de sus compañeros de clase, en especial de una parte de Ishida Shouya."
+    },
+    {
       "id": "tt0156887",
       "type": "movie",
       "title": "Perfect Blue",
@@ -156,21 +171,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/mo4PUj0SWiX33uQMgxyzE2ZOPBK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jIpagj2Dud9g3ZVJFvaWikEWsYz.jpg",
       "description": "En el año 2029, las barreras de nuestro mundo han sido desglosadas por la red y por la cibernética, pero esto trae nueva vulnerabilidad a los humanos en forma de hacking cerebral. Cuando un hacker altamente deseado conocido como \"The Puppetmaster\" comienza a involucrarlos en la política, Sección 9, un grupo de policías"
-    },
-    {
-      "id": "tt5323662",
-      "type": "movie",
-      "title": "A Silent Voice: The Movie",
-      "year": 2016,
-      "tmdb_id": 378064,
-      "alt_titles": [
-        "Una Voz Silenciosa",
-        "映画 聲の形",
-        "A Silent Voice"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/hGQnljXpDGI429SC39LohaQBHhf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5lAMQMWpXMsirvtLLvW7cJgEPkU.jpg",
-      "description": "‘A Silent Voice’ es una película de anime nipón centrada en una pequeña llamada Nishimiya Shoko, una escolar con un serio problema de audición. Cuando Shoko decide mudarse de instituto, padecerá acoso escolar por la parte de sus compañeros de clase, en especial de una parte de Ishida Shouya."
     },
     {
       "id": "tt6587046",
@@ -273,21 +273,6 @@
       "description": "Sin saberlo, le abrió las puertas al caos. Ahora, Suzume, una chica de diecisiete años, trabaja codo a codo con un misterioso aliado para evitar que Japón sufra más calamidades."
     },
     {
-      "id": "tt2013293",
-      "type": "movie",
-      "title": "The Wind Rises",
-      "year": 2013,
-      "tmdb_id": 149870,
-      "alt_titles": [
-        "Se levanta el viento",
-        "風立ちぬ",
-        "El viento se levanta"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/XOgCeaGjIZziJ5uEc2kU1zh7YV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/938lqhAQaO3hmLg44VbUR7OqlMs.jpg",
-      "description": "Una mirada a la vida de Jirō Horikoshi, el hombre que diseñó los aviones de combate japoneses durante la Segunda Guerra Mundial."
-    },
-    {
       "id": "tt7236034",
       "type": "movie",
       "title": "I Want to Eat Your Pancreas",
@@ -303,32 +288,19 @@
       "description": "Un solitario y apático estudiante de secundaria encuentra por casualidad un diario en la sala de espera de un hospital. Titulado \"Conviviendo con la Muerte\", resulta ser el diario secreto de su alegre y popular compañera de clase, Sakura Yamauchi. En sus páginas, ella revela que padece una enfermedad pancreática termin"
     },
     {
-      "id": "tt7339826",
+      "id": "tt2013293",
       "type": "movie",
-      "title": "Maquia: When the Promised Flower Blooms",
-      "year": 2018,
-      "tmdb_id": 476292,
+      "title": "The Wind Rises",
+      "year": 2013,
+      "tmdb_id": 149870,
       "alt_titles": [
-        "Maquia, una historia de amor eterno",
-        "さよならの朝に約束の花をかざろう"
+        "Se levanta el viento",
+        "風立ちぬ",
+        "El viento se levanta"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/hUJvmSl8EOFAYgXO1VfwNoQPRLX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5nkKy7eEDsXqsxFLJy3GxZhE90J.jpg",
-      "description": "Maquia pertenece a un grupo de gente que deja de envejecer en la adolescencia. Aunque vive tranquila, se siente sola. Esa tranquilidad se rompe cuando un ejército les invade para buscar el secreto de la inmortalidad. Maquia escapa, pero pierde a sus amigos y su hogar. En el bosque conocerá a Ariel, un pequeño que ha pe"
-    },
-    {
-      "id": "tt0104652",
-      "type": "movie",
-      "title": "Porco Rosso",
-      "year": 1992,
-      "tmdb_id": 11621,
-      "alt_titles": [
-        "紅の豚",
-        "Crimson Pig"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/rYcnrZbIoOVnJ4DM94GxtmCi7Gr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ec4m0EvVlEtVl5aySdw6ab9uG0b.jpg",
-      "description": "Italia, años 30. Los piratas aéreos en biplanos aterroriza a los cruceros de lujo que navegan por el mar Adriático. El único piloto lo suficientemente valiente para detener está plaga es Porco Rosso, un antiguo as de la aviación que, de alguna manera, se convierte en un cerdo antropomórfico durante la Primera Guerra Mu"
+      "poster": "https://image.tmdb.org/t/p/w500/XOgCeaGjIZziJ5uEc2kU1zh7YV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/938lqhAQaO3hmLg44VbUR7OqlMs.jpg",
+      "description": "Una mirada a la vida de Jirō Horikoshi, el hombre que diseñó los aviones de combate japoneses durante la Segunda Guerra Mundial."
     },
     {
       "id": "tt1568921",
@@ -358,6 +330,20 @@
       "background": "https://image.tmdb.org/t/p/w1280/zVlDCh5ets2dBcpM1ic6zButigo.jpg"
     },
     {
+      "id": "tt9426210",
+      "type": "movie",
+      "title": "Weathering with You",
+      "year": 2019,
+      "tmdb_id": 568160,
+      "alt_titles": [
+        "El tiempo contigo",
+        "天気の子"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/18lF2eTWAO0tloyBW39fob5ALAW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jFK8BOPL6ZeWyjMVWX8ajsTTinp.jpg",
+      "description": "Un chico de instituto que ha huido a Tokio se hace amigo de una chica que parece ser capaz de manipular el tiempo."
+    },
+    {
       "id": "tt0169858",
       "type": "movie",
       "title": "Neon Genesis Evangelion: The End of Evangelion",
@@ -370,22 +356,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/9jbxvKB937BWeYAmMKZTqPxBLsk.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
       "description": "NERV se enfrenta al Decimoctavo Ángel, pero al final el destino del mundo depende de las elecciones de Shinji."
-    },
-    {
-      "id": "tt2576852",
-      "type": "movie",
-      "title": "The Tale of The Princess Kaguya",
-      "year": 2013,
-      "tmdb_id": 149871,
-      "alt_titles": [
-        "El cuento de la Princesa Kaguya",
-        "かぐや姫の物語",
-        "La leyenda de la Princesa Kaguya",
-        "The Tale of the Bamboo Cutter"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/rTTNlPioY38eWKHLbDBYAFEN3qw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lMaWlYThCSnsmW3usxWTpSuyZp1.jpg",
-      "description": "Basada en un cuento popular japonés anónimo del siglo IX, \"El cortador de bambú\". La historia comienza cuando una pareja de ancianos campesinos encuentra a una niña diminuta dentro de una planta de bambú, y deciden adoptarla como si fuera su hija. Pasan los años, y rápidamente se convierte en una hermosa mujer pretendi"
     },
     {
       "id": "tt0193253",
@@ -416,6 +386,22 @@
       "description": "Shizuku Tsukishima es una chica que le encanta leer. Su padre trabaja en una biblioteca, y ella a veces traduce canciones occidentales al jápones. Es entonces cuando se da cuenta de que, en las tarjetas de los libros de la biblioteca, Seiji Amasawa aparece antes que ella, y se empieza a imaginar como será el chico que "
     },
     {
+      "id": "tt2576852",
+      "type": "movie",
+      "title": "The Tale of The Princess Kaguya",
+      "year": 2013,
+      "tmdb_id": 149871,
+      "alt_titles": [
+        "El cuento de la Princesa Kaguya",
+        "かぐや姫の物語",
+        "La leyenda de la Princesa Kaguya",
+        "The Tale of the Bamboo Cutter"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/rTTNlPioY38eWKHLbDBYAFEN3qw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lMaWlYThCSnsmW3usxWTpSuyZp1.jpg",
+      "description": "Basada en un cuento popular japonés anónimo del siglo IX, \"El cortador de bambú\". La historia comienza cuando una pareja de ancianos campesinos encuentra a una niña diminuta dentro de una planta de bambú, y deciden adoptarla como si fuera su hija. Pasan los años, y rápidamente se convierte en una hermosa mujer pretendi"
+    },
+    {
       "id": "tt0388473",
       "type": "movie",
       "title": "Tokyo Godfathers",
@@ -442,6 +428,34 @@
       "poster": "https://image.tmdb.org/t/p/w500/uEt3l1c3KvT5jPkwntKN3PFYkTV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lwkwVTNdNeG0a1FT06wr1Ylm1OV.jpg",
       "description": "\"D\" ha sido contratado para localizar a Meier Link, un poderoso vampiro que ha secuestrado a una chica humana, Charlotte Elbourne. Las órdenes de \"D\" son claras, encontrar a Charlotte a cualquier precio y traerla de vuelta. Por primera vez \"D\" se enfrenta a serios competidores, los Hermanos Markus, también contratados "
+    },
+    {
+      "id": "tt0452039",
+      "type": "movie",
+      "title": "Mind Game",
+      "year": 2004,
+      "tmdb_id": 21712,
+      "alt_titles": [
+        "マインド・ゲーム",
+        "MindGame"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/f8CbqeFILuSOFC6KgtufdJZTw4j.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/19SRSM2ybfVpCBxBFLXwyD18WkM.jpg",
+      "description": "\"Mind Game\" es un surrealista cóctel audiovisual, catálogo de cuantas técnicas de animación existen a día de hoy (desde el \"stop motion\" hasta la infografía poligonal, pasando por la caricaturización extrema o la imagen real manipulada). El film narra la historia de Nishi, quien conoce en un tren a Myon, la mujer de su"
+    },
+    {
+      "id": "tt0104652",
+      "type": "movie",
+      "title": "Porco Rosso",
+      "year": 1992,
+      "tmdb_id": 11621,
+      "alt_titles": [
+        "紅の豚",
+        "Crimson Pig"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/rYcnrZbIoOVnJ4DM94GxtmCi7Gr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ec4m0EvVlEtVl5aySdw6ab9uG0b.jpg",
+      "description": "Italia, años 30. Los piratas aéreos en biplanos aterroriza a los cruceros de lujo que navegan por el mar Adriático. El único piloto lo suficientemente valiente para detener está plaga es Porco Rosso, un antiguo as de la aviación que, de alguna manera, se convierte en un cerdo antropomórfico durante la Primera Guerra Mu"
     },
     {
       "id": "tt14521412",
@@ -552,21 +566,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/zaw7PQ7GvTliBVmfg2o8OJfhWjU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/silcq0dj3Scf1LtpBjjVKXMQXS2.jpg",
       "description": "Batman, junto con varios de sus aliados y enemigos, se encuentra transportado de la moderna ciudad de Gotham a Japón de la era feudal, donde los villanos toman la forma de señores feudales que gobiernan las tierras divididas, con el Joker a la cabeza."
-    },
-    {
-      "id": "tt0347618",
-      "type": "movie",
-      "title": "The Cat Returns",
-      "year": 2002,
-      "tmdb_id": 15370,
-      "alt_titles": [
-        "El regreso del gato",
-        "猫の恩返し",
-        "Haru en el Reino de los Gatos"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/wzSRW9hP8biWjeUOAkHFHVjp0TE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uIF0sIkLTc7BHB0WZ6Cl0dDwd5z.jpg",
-      "description": "Esta es la historia de Haru, una joven cuya suerte cambiará un día al volver del instituto, cuando salvará a un gato de ser atropellado por un camión. Pero no es un gato común, es Lune, el Príncipe del Reino de los Gatos. En recompensa por su acción, Haru será invitada a pasar un tiempo en el Reino de los Gatos, aunque"
     }
   ]
 }
