@@ -14,6 +14,16 @@
       "description": "Treinta y cuatro días antes de ser enviada a prisión, la infame Elizabeth Holmes, fundadora de Silicon Valley, invita a un escéptico equipo de filmación a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo de una enigmática delincuente se convierte en un viaje alucinante de tres años hacia e"
     },
     {
+      "id": "tt27419420",
+      "type": "movie",
+      "title": "Street Fighter",
+      "year": 2026,
+      "tmdb_id": 1153576,
+      "poster": "https://image.tmdb.org/t/p/w500/j9Ukn1hRqSyv5qhHgDHd1s1Dhsg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zDE9hd1SG9695YncbZGjSf7Z9Jk.jpg",
+      "description": "En 1993, los distanciados luchadores Ryu y Ken Masters se ven obligados a volver a la acción cuando la misteriosa Chun-Li los recluta para el próximo Torneo Mundial de Guerreros."
+    },
+    {
       "id": "tt33764258",
       "type": "movie",
       "title": "The Odyssey",
@@ -26,6 +36,60 @@
       "poster": "https://image.tmdb.org/t/p/w500/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
       "description": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite."
+    },
+    {
+      "id": "tt7526136",
+      "type": "movie",
+      "title": "Heart of the Beast",
+      "year": 2026,
+      "tmdb_id": 1263337,
+      "alt_titles": [
+        "El corazón de la bestia",
+        "El corazon de la bestia"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/kVDHPDggier9ciMc8Xglinq1jWv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
+      "description": "Tras un terrible accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate, Odin, quedan varados en lo profundo de la naturaleza salvaje de Alaska. Juntos, se ven obligados a librar una brutal lucha por la supervivencia contra los elementos."
+    },
+    {
+      "id": "tt22084616",
+      "type": "movie",
+      "title": "Spider-Man: Brand New Day",
+      "year": 2026,
+      "tmdb_id": 969681,
+      "alt_titles": [
+        "Spider-Man: Un nuevo día",
+        "Spider-Man: (Brand New) Brand New Day"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "description": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado."
+    },
+    {
+      "id": "tt32213169",
+      "type": "movie",
+      "title": "Way of the Warrior Kid",
+      "year": 2026,
+      "tmdb_id": 1280115,
+      "alt_titles": [
+        "El camino del pequeño guerrero"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+      "description": "Jake es un SEAL herido que se vuelve el mentor de su tímido sobrino, Marc. Jake usa principios militares para enseñarle a Marc a ser un pequeño guerrero al entrar a la secundaria."
+    },
+    {
+      "id": "tt35538033",
+      "type": "movie",
+      "title": "Resident Evil",
+      "year": 2026,
+      "tmdb_id": 1423191,
+      "alt_titles": [
+        "Resident Evil: Noche cero"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ntmaNFJ7O60n45E1E6HZlXeSV5e.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+      "description": "Un desafortunado mensajero, encargado de entregar un paquete a un hospital remoto, se ve atrapado en medio de un brote y debe luchar contra hordas de criaturas mutantes para sobrevivir."
     },
     {
       "id": "tt6611324",
@@ -68,31 +132,29 @@
       "description": "Ambientada décadas antes de los eventos liderados por Katniss y Peeta, la historia sigue a Haymitch Abernathy, el enigmático ganador del 50° Torneo de Los juegos del hambre, en una versión más brutal y decisiva de la competencia. La película también mostrará la primera aparición televisiva de Caesar Flickerman, cuya co"
     },
     {
-      "id": "tt7526136",
+      "id": "tt36413910",
       "type": "movie",
-      "title": "Heart of the Beast",
+      "title": "The Mosquito Bowl",
       "year": 2026,
-      "tmdb_id": 1263337,
+      "tmdb_id": 1458300,
       "alt_titles": [
-        "El corazón de la bestia",
-        "El corazon de la bestia"
+        "Mosquito Bowl"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/kVDHPDggier9ciMc8Xglinq1jWv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
-      "description": "Tras un terrible accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate, Odin, quedan varados en lo profundo de la naturaleza salvaje de Alaska. Juntos, se ven obligados a librar una brutal lucha por la supervivencia contra los elementos."
+      "poster": "https://image.tmdb.org/t/p/w500/zbT4sxoCEeFWlQG4SC5X9Q8v6PC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k2djfMwL3LhpvZMfPN7IFX4DG5N.jpg"
     },
     {
-      "id": "tt32213169",
+      "id": "tt14413964",
       "type": "movie",
-      "title": "Way of the Warrior Kid",
+      "title": "Steps",
       "year": 2026,
-      "tmdb_id": 1280115,
+      "tmdb_id": 1595124,
       "alt_titles": [
-        "El camino del pequeño guerrero"
+        "Hermanastras"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
-      "description": "Jake es un SEAL herido que se vuelve el mentor de su tímido sobrino, Marc. Jake usa principios militares para enseñarle a Marc a ser un pequeño guerrero al entrar a la secundaria."
+      "poster": "https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+      "description": "Culpada de hacer travesuras mágicas en el Royal Ball, la hermanastra Lilith convierte a su hermana en una rana. Debe trabajar con Cenicienta y un troll para salvar el reino y demostrar que los villanos también merecen un final feliz."
     },
     {
       "id": "tt37510326",
@@ -109,33 +171,6 @@
       "description": "Explora las prácticas internas de Facebook, la difusión de información falsa, el impacto en la salud mental de los adolescentes y la conexión con los eventos del 6 de enero en el Capitolio."
     },
     {
-      "id": "tt22084616",
-      "type": "movie",
-      "title": "Spider-Man: Brand New Day",
-      "year": 2026,
-      "tmdb_id": 969681,
-      "alt_titles": [
-        "Spider-Man: Un nuevo día",
-        "Spider-Man: (Brand New) Brand New Day"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "description": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado."
-    },
-    {
-      "id": "tt35538033",
-      "type": "movie",
-      "title": "Resident Evil",
-      "year": 2026,
-      "tmdb_id": 1423191,
-      "alt_titles": [
-        "Resident Evil: Noche cero"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/ntmaNFJ7O60n45E1E6HZlXeSV5e.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-      "description": "Un desafortunado mensajero, encargado de entregar un paquete a un hospital remoto, se ve atrapado en medio de un brote y debe luchar contra hordas de criaturas mutantes para sobrevivir."
-    },
-    {
       "id": "tt39316936",
       "type": "movie",
       "title": "Clashing Through the Snow",
@@ -148,19 +183,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/1oljTBjhbuIzd6UDRAhVpvbxxnY.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/x6kwEsxxqLIoqpIrZOXRV0LORqm.jpg",
       "description": "Los editores rivales Ryan Mitchell y Hannah Hendricks quedan atrapados en una tormenta de nieve y deben compartir un auto alquilado para ir a Nueva York, donde los espera un contrato que salvará sus carreras. Se acumulan los percances en el camino y las desviaciones obligadas, mas el espíritu navideño derrite su feroz "
-    },
-    {
-      "id": "tt14413964",
-      "type": "movie",
-      "title": "Steps",
-      "year": 2026,
-      "tmdb_id": 1595124,
-      "alt_titles": [
-        "Hermanastras"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-      "description": "Culpada de hacer travesuras mágicas en el Royal Ball, la hermanastra Lilith convierte a su hermana en una rana. Debe trabajar con Cenicienta y un troll para salvar el reino y demostrar que los villanos también merecen un final feliz."
     },
     {
       "id": "tt9213874",
@@ -186,28 +208,17 @@
       "description": "Lo que en el pasado fueron los Estados Unidos, ahora es una nación llamada Panem: un fastuoso Capitolio ejerce un control riguroso sobre los doce distritos que lo rodean y que están aislados entre sí. Cada distrito se ve obligado a enviar anualmente un chico y una chica entre los doce y los dieciocho años para que part"
     },
     {
-      "id": "tt36413910",
+      "id": "tt0099785",
       "type": "movie",
-      "title": "The Mosquito Bowl",
-      "year": 2026,
-      "tmdb_id": 1458300,
+      "title": "Home Alone",
+      "year": 1990,
+      "tmdb_id": 771,
       "alt_titles": [
-        "Mosquito Bowl"
+        "Mi pobre angelito"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/zbT4sxoCEeFWlQG4SC5X9Q8v6PC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k2djfMwL3LhpvZMfPN7IFX4DG5N.jpg"
-    },
-    {
-      "id": "tt0068359",
-      "type": "movie",
-      "title": "A Charlie Brown Thanksgiving",
-      "year": 1973,
-      "tmdb_id": 13479,
-      "alt_titles": [
-        "El Día de Acción de Gracias de Charlie Brown"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/opVOb407K1kPTh1KrCy7VvnURw5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xCTW6uzOWasbTivZIeQc2AsEIWr.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/iruzQaa7OHmtb6qKbW278v6Ml4b.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+      "description": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de dos bribones que se proponen asaltar todas las casas cerradas de "
     },
     {
       "id": "tt1951264",
@@ -269,21 +280,6 @@
       "description": "Katniss Everdeen (Jennifer Lawrence) en el Distrito 13 tras, literalmente, destrozar los juegos para siempre. Bajo el liderazgo de la Presidenta Coin (Julianne Moore) y contando con las advertencias de los amigos en quien confía, Katniss expande sus alas al tiempo que lucha por salvar a Peeta (Josh Hutcherson) y a una "
     },
     {
-      "id": "tt0093748",
-      "type": "movie",
-      "title": "Planes, Trains and Automobiles",
-      "year": 1987,
-      "tmdb_id": 2609,
-      "alt_titles": [
-        "Nada en Común",
-        "Mejor solo que mal acompañado",
-        "Planes, Trains & Automobiles"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/4Gpwo0Jqjvl5PIbvcEjRsmabBoX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4f8JBqvWyPObKTrjvJnp9BeOUyY.jpg",
-      "description": "Neal Page, un ejecutivo quien viaja a New York por negocios, por aras del destino conoce a Del Griffith, un excéntrico y empático vendedor de cortinas quien le hace perder el viaje a Chicago donde está su hogar, Page se da cuenta que Griffith vive en un mundo gobernado por un tipo de reglas opuestas a su ordenado estil"
-    },
-    {
       "id": "tt36586020",
       "type": "movie",
       "title": "Other Mommy",
@@ -329,19 +325,6 @@
       "description": "Henry, el hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él."
     },
     {
-      "id": "tt0099785",
-      "type": "movie",
-      "title": "Home Alone",
-      "year": 1990,
-      "tmdb_id": 771,
-      "alt_titles": [
-        "Mi pobre angelito"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/iruzQaa7OHmtb6qKbW278v6Ml4b.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-      "description": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de dos bribones que se proponen asaltar todas las casas cerradas de "
-    },
-    {
       "id": "tt34206385",
       "type": "movie",
       "title": "Primetime",
@@ -355,49 +338,6 @@
       "description": "En 2006, el presentador Chris Hansen de NBC se propuso hacer historia en la televisión con el programa To Catch a Predator, convirtiendo una investigación encubierta de horario estelar en uno de los fenómenos culturales más controvertidos de la década."
     },
     {
-      "id": "tt14129116",
-      "type": "movie",
-      "title": "A Talent for Murder",
-      "year": 2026,
-      "tmdb_id": 1084409,
-      "alt_titles": [
-        "Maestros Del Crimen",
-        "Talento para matar"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/mstDPKNKgSGFvVFVdfzeMNkcyw2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
-      "description": "Un joven viaja de Nueva York a Suiza para intentar convencer a la aclamada autora de novelas de suspense Patricia Highsmith de que escriba una última entrega de su serie sobre Tom Ripley; sus esfuerzos, sin embargo, van tornándose poco a poco más siniestros."
-    },
-    {
-      "id": "tt4154796",
-      "type": "movie",
-      "title": "Avengers: Endgame",
-      "year": 2019,
-      "tmdb_id": 299534,
-      "alt_titles": [
-        "Avengers Endgame: Bonus",
-        "Vengadores Endgame: Encore",
-        "Marvel Studios' Avengers Endgame: Encore"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/uIPTS25whXkAAfRqptuPX4y4XiS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-      "description": "Después de los devastadores eventos de los Vengadores: Infinity War (2018), el universo está en ruinas. Con la ayuda de los aliados restantes, los Vengadores se reúnen una vez más para revertir las acciones de Thanos y restaurar el equilibrio del universo."
-    },
-    {
-      "id": "tt12042730",
-      "type": "movie",
-      "title": "Project Hail Mary",
-      "year": 2026,
-      "tmdb_id": 687163,
-      "alt_titles": [
-        "Proyecto Fin del Mundo",
-        "Projecto Fin del Mundo"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/cWpvRQcppLnXD0Kno4OZUzkA05R.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
-      "description": "El profesor de ciencias Ryland Grace despierta en una nave espacial a años luz de su hogar sin recordar quién es ni cómo llegó allí. A medida que recupera la memoria, comienza a descubrir su misión: resolver el enigma de la misteriosa sustancia que está causando la extinción del sol."
-    },
-    {
       "id": "tt32261958",
       "type": "movie",
       "title": "Verity",
@@ -409,6 +349,19 @@
       "poster": "https://image.tmdb.org/t/p/w500/5j1YUuamobLACkzlkzvWfNuzFNg.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
       "description": "La escritora en apuros Lowen Ashleigh está al borde de la ruina financiera cuando acepta la oferta de su vida: ha sido contratada para completar los libros restantes de una exitosa serie que la autora de thrillers superventas, Verity Crawford, no puede terminar tras un misterioso accidente. Al llegar a la lujosa mansió"
+    },
+    {
+      "id": "tt37267166",
+      "type": "movie",
+      "title": "The Hunchback, Soul of Paris",
+      "year": 2026,
+      "tmdb_id": 1480665,
+      "alt_titles": [
+        "Quasimodo, l'âme de Paris"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/yE4wXKB4KPB1Jpp3gDQz5zD1HCa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "description": "Sigue a un cantero jorobado que trabaja en Notre Dame en el París de 1830 y que es perseguido para experimentos médicos y por la policía, mientras intenta salvar a una bailarina de la que está enamorado en medio de una epidemia de cólera y la Revolución de Julio."
     },
     {
       "id": "tt21285562",
@@ -425,14 +378,42 @@
       "description": "Tras la devastación mundial causada por una pandemia, un hombre vive una existencia solitaria en un hangar de aviones en Colorado con su perro y un hosco pistolero con quien ha entablado amistad. Cuando escucha una misteriosa transmisión por radio mientras vuela su viejo Cessna, comienza una búsqueda para descubrir el "
     },
     {
-      "id": "tt24818230",
+      "id": "tt31349844",
       "type": "movie",
-      "title": "Madden",
+      "title": "Runner",
       "year": 2026,
-      "tmdb_id": 1131943,
-      "poster": "https://image.tmdb.org/t/p/w500/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
-      "description": "Inspirada en la vida del aclamado ícono, Madden presenta la trayectoria de John Madden, de ganar el Super Bowl con Al Davis y los Raiders a ser una voz reconocida en el fútbol americano y crear el videojuego Madden NFL. Celebra a una mente brillante, cuyo espíritu y personalidad únicos, junto con el ímpetu de su esposa"
+      "tmdb_id": 1377237,
+      "alt_titles": [
+        "Entrega al límite"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/gxrGVQdFmc3xxVn6UyY31ZjqM0s.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+      "description": "Hank es un mensajero encargado de transportar un órgano que puede salvarle la vida a un joven receptor. Pero la misión se vuelve una carrera contra el tiempo cuando un despiadado jefe del crimen hará lo que sea necesario para quedarse con él."
+    },
+    {
+      "id": "tt27050858",
+      "type": "movie",
+      "title": "Drishyam: The Conclusion",
+      "year": 2026,
+      "tmdb_id": 1269325,
+      "alt_titles": [
+        "दृश्यम: आखिरी हिस्सा"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/jJIFYMOA9oL9feydcl17AJXEt7a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/slSC0xYHynkHAwIdLPqfW9Blcow.jpg"
+    },
+    {
+      "id": "tt37287335",
+      "type": "movie",
+      "title": "Obsession",
+      "year": 2026,
+      "tmdb_id": 1339713,
+      "alt_titles": [
+        "Obsesión"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/rmCkNtzYR2xTOO3ZXmIqB5zgYdE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+      "description": "Tras romper el misterioso \"Sauce de un Deseo\" para conquistar el corazón de la chica que le gusta, un romántico empedernido consigue exactamente lo que pedía, pero pronto descubre que algunos deseos tienen un precio oscuro y siniestro."
     },
     {
       "id": "tt1756855",
@@ -476,85 +457,95 @@
       "description": "Cuando una milicia de hostiles no identificados coordina un golpe de Estado contra Estados Unidos, el presidente debe contraatacar empleando las capacidades ofensivas —altamente clasificadas— de su limusina blindada, apodada «La Bestia»."
     },
     {
-      "id": "tt37287335",
+      "id": "tt12042730",
       "type": "movie",
-      "title": "Obsession",
+      "title": "Project Hail Mary",
       "year": 2026,
-      "tmdb_id": 1339713,
+      "tmdb_id": 687163,
       "alt_titles": [
-        "Obsesión"
+        "Proyecto Fin del Mundo",
+        "Projecto Fin del Mundo"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/rmCkNtzYR2xTOO3ZXmIqB5zgYdE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-      "description": "Tras romper el misterioso \"Sauce de un Deseo\" para conquistar el corazón de la chica que le gusta, un romántico empedernido consigue exactamente lo que pedía, pero pronto descubre que algunos deseos tienen un precio oscuro y siniestro."
+      "poster": "https://image.tmdb.org/t/p/w500/cWpvRQcppLnXD0Kno4OZUzkA05R.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+      "description": "El profesor de ciencias Ryland Grace despierta en una nave espacial a años luz de su hogar sin recordar quién es ni cómo llegó allí. A medida que recupera la memoria, comienza a descubrir su misión: resolver el enigma de la misteriosa sustancia que está causando la extinción del sol."
     },
     {
-      "id": "tt10676052",
+      "id": "tt4154796",
       "type": "movie",
-      "title": "The Fantastic 4: First Steps",
-      "year": 2025,
-      "tmdb_id": 617126,
+      "title": "Avengers: Endgame",
+      "year": 2019,
+      "tmdb_id": 299534,
       "alt_titles": [
-        "Los 4 Fantásticos: Primeros pasos",
-        "Los cuatro Fantásticos de Marvel Studios",
-        "Blue Moon"
+        "Avengers Endgame: Bonus",
+        "Vengadores Endgame: Encore",
+        "Marvel Studios' Avengers Endgame: Encore"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/lESwYExnRVCDscOmdvklWxZgWUp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
-      "description": "Con un estruendoso trasfondo en un mundo retrofuturista inspirado en los años 60, la Primera Familia de Marvel enfrenta su desafío más intimidante hasta ahora. Obligados a equilibrar sus roles como héroes con la fuerza de su vínculo familiar, deben defender la Tierra de un voraz dios espacial llamado Galactus y su enig"
+      "poster": "https://image.tmdb.org/t/p/w500/uIPTS25whXkAAfRqptuPX4y4XiS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+      "description": "Después de los devastadores eventos de los Vengadores: Infinity War (2018), el universo está en ruinas. Con la ayuda de los aliados restantes, los Vengadores se reúnen una vez más para revertir las acciones de Thanos y restaurar el equilibrio del universo."
     },
     {
-      "id": "tt27419420",
+      "id": "tt1160419",
       "type": "movie",
-      "title": "Street Fighter",
+      "title": "Dune",
+      "year": 2021,
+      "tmdb_id": 438631,
+      "alt_titles": [
+        "Duna",
+        "Dune: Parte uno",
+        "Dune: Part One"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/1Op57Khovv3ANSWn3TvhMStBboV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+      "description": "Paul Atreides, un joven brillante y talentoso nacido en un gran destino más allá de su entendimiento, debe viajar al planeta más peligroso del universo para asegurar el futuro de su familia y de su pueblo."
+    },
+    {
+      "id": "tt0319343",
+      "type": "movie",
+      "title": "Elf",
+      "year": 2003,
+      "tmdb_id": 10719,
+      "alt_titles": [
+        "Elf, el duende",
+        "Enchanted"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/nIFkyvrwXk4LIEGaImb0h8HumpC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+      "description": "Cuando Buddy joven cae al saco de regalo de Santa durante la Nochebuena, ha transportado atrás al Polo Norte y ha levantado como un elfo que hace el juguete por los ayudantes de Santa. Pero ya que se convierte en la adultez, no puede sacudir el fastidio sintiendo que no pertenece. Buddy jura de visitar Manhattan y enco"
+    },
+    {
+      "id": "tt0104431",
+      "type": "movie",
+      "title": "Home Alone 2: Lost in New York",
+      "year": 1992,
+      "tmdb_id": 772,
+      "alt_titles": [
+        "Mi pobre angelito 2: Perdido en Nueva York",
+        "Home Alone II: Lost In New York"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/48Wa6L2QzY47nWqtRCgiqYlecc9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+      "description": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido."
+    },
+    {
+      "id": "tt34890576",
+      "type": "movie",
+      "title": "Clayface",
       "year": 2026,
-      "tmdb_id": 1153576,
-      "poster": "https://image.tmdb.org/t/p/w500/j9Ukn1hRqSyv5qhHgDHd1s1Dhsg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zDE9hd1SG9695YncbZGjSf7Z9Jk.jpg",
-      "description": "En 1993, los distanciados luchadores Ryu y Ken Masters se ven obligados a volver a la acción cuando la misteriosa Chun-Li los recluta para el próximo Torneo Mundial de Guerreros."
+      "tmdb_id": 1400940,
+      "poster": "https://image.tmdb.org/t/p/w500/avCm6vJzdIz9SCIZJ2CuBupGWDQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "description": "Para mantener su relevancia como actor de películas clase B, Matt Hagen se inyecta una sustancia solo para descubrir que puede remodelar su rostro y su forma."
     },
     {
-      "id": "tt13611778",
+      "id": "tt40311603",
       "type": "movie",
-      "title": "The Mongoose",
+      "title": "Ghosts: The Possession of Button House",
       "year": 2026,
-      "tmdb_id": 1294189,
-      "alt_titles": [
-        "La Mangosta"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/2UkYw2GCXif38KoX3vDFNZnVlbi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uAe2LEuZ2xg312FY7D8Ei4bl0aG.jpg",
-      "description": "Acusado de un delito que no cometió y sin nada que perder, un héroe de guerra llamado Ryan «Fang» Flanagan se enfrenta a las agresivas fuerzas del orden en una persecución en coche por todo el país, con la ayuda de sus compañeros de armas y de un público comprensivo que anima su huida."
-    },
-    {
-      "id": "tt15239678",
-      "type": "movie",
-      "title": "Dune: Part Two",
-      "year": 2024,
-      "tmdb_id": 693134,
-      "alt_titles": [
-        "Duna: Parte dos",
-        "Duna 2",
-        "Duna: Parte 2",
-        "Dune Part Two"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/6o5cJjA4srfvU52UKWaqPUuPPgl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
-      "description": "Sigue la mítica jornada de Paul Atreides mientras se une con Chani y los Fremen en su camino hacia la venganza contra los conspiradores que destruyeron a su familia. Enfrentado a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por prevenir un terrible futuro que solo él puede "
-    },
-    {
-      "id": "tt4154756",
-      "type": "movie",
-      "title": "Avengers: Infinity War",
-      "year": 2018,
-      "tmdb_id": 299536,
-      "alt_titles": [
-        "Vengadores: Infinity War",
-        "Avengers 3"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/G7GOAKUjxIjMUVKBhXOviohEB0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
-      "description": "Los Vengadores y sus aliados deben estar dispuestos a sacrificarlo todo para intentar derrotar al poderoso Thanos antes de que su ataque de devastación y ruina ponga fin al universo."
+      "tmdb_id": 1643567,
+      "poster": "https://image.tmdb.org/t/p/w500/vdRbC8masrQDyhFHLOGECEMllPV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg"
     }
   ]
 }
