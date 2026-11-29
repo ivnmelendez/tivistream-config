@@ -1,6 +1,25 @@
 {
   "items": [
     {
+      "id": "tt35568188",
+      "type": "movie",
+      "title": "Les K d'Or",
+      "year": 2026,
+      "tmdb_id": 1295722,
+      "poster": "https://image.tmdb.org/t/p/w500/zUfJUgBqc5enC4EXQOKrIdkYjba.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1kFyvXG0WEfFfsJh7SL6ZMnksy6.jpg"
+    },
+    {
+      "id": "tt27419420",
+      "type": "movie",
+      "title": "Street Fighter",
+      "year": 2026,
+      "tmdb_id": 1153576,
+      "poster": "https://image.tmdb.org/t/p/w500/j9Ukn1hRqSyv5qhHgDHd1s1Dhsg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zDE9hd1SG9695YncbZGjSf7Z9Jk.jpg",
+      "description": "En 1993, los distanciados luchadores Ryu y Ken Masters se ven obligados a volver a la acción cuando la misteriosa Chun-Li los recluta para el próximo Torneo Mundial de Guerreros."
+    },
+    {
       "id": "tt36413910",
       "type": "movie",
       "title": "The Mosquito Bowl",
@@ -24,6 +43,19 @@
       "poster": "https://image.tmdb.org/t/p/w500/rdukIaIVFRrjy51jIdd5PTKwhKv.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
       "description": "Una pescadora vive en la periferia de un pueblo costero; es soltera, apestosa y objeto de burlas constantes. Un día, harta de sus estirados y estrechos vecinos, encarga un marido de mimbre para ella."
+    },
+    {
+      "id": "tt32213169",
+      "type": "movie",
+      "title": "Way of the Warrior Kid",
+      "year": 2026,
+      "tmdb_id": 1280115,
+      "alt_titles": [
+        "El camino del pequeño guerrero"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+      "description": "Jake es un SEAL herido que se vuelve el mentor de su tímido sobrino, Marc. Jake usa principios militares para enseñarle a Marc a ser un pequeño guerrero al entrar a la secundaria."
     },
     {
       "id": "tt37510326",
@@ -223,6 +255,15 @@
       "poster": "https://image.tmdb.org/t/p/w500/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
       "description": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite."
+    },
+    {
+      "id": "tt29870331",
+      "type": "movie",
+      "title": "Appofeniacs",
+      "year": 2026,
+      "tmdb_id": 1401433,
+      "poster": "https://image.tmdb.org/t/p/w500/6uKZM73i8HnR3wmrGWzxHtjmvYb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1SlHgHdWLvGowW91Uy4tfWfrbFf.jpg"
     },
     {
       "id": "tt20564678",
@@ -441,54 +482,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/4mdyjojUihFbw76GBl6ZO8E8bCh.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6vGH7JZFLzFawpwCcnNweF8j3KD.jpg",
       "description": "Yui Katakura (Ko Shibasaki) tiene 40 años, está soltera y vive entregada a una afición muy particular: ahorrar. Poco a poco, ha ido reuniendo un buen colchón para disfrutar de una jubilación tranquila. Pero todos sus planes se desmoronan cuando, tras un chequeo gratuito, le diagnostican cáncer y le dan un año de vida. "
-    },
-    {
-      "id": "tt13611778",
-      "type": "movie",
-      "title": "The Mongoose",
-      "year": 2026,
-      "tmdb_id": 1294189,
-      "alt_titles": [
-        "La Mangosta"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/2UkYw2GCXif38KoX3vDFNZnVlbi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uAe2LEuZ2xg312FY7D8Ei4bl0aG.jpg",
-      "description": "Acusado de un delito que no cometió y sin nada que perder, un héroe de guerra llamado Ryan «Fang» Flanagan se enfrenta a las agresivas fuerzas del orden en una persecución en coche por todo el país, con la ayuda de sus compañeros de armas y de un público comprensivo que anima su huida."
-    },
-    {
-      "id": "tt38515310",
-      "type": "movie",
-      "title": "A Dog's Perfect Christmas",
-      "year": 2026,
-      "tmdb_id": 1570488,
-      "alt_titles": [
-        "La razón de estar contigo: Una Navidad perfecta"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/eixA3LDfxqMKpz2L8uIM1kTIJ8g.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
-      "description": "Cuando una emergencia médica sacude a la familia Goss, su sabio perro Winstead decide hacer todo lo posible para mantener a sus humanos unidos antes de la Nochebuena."
-    },
-    {
-      "id": "tt27739255",
-      "type": "movie",
-      "title": "Charlie Harper",
-      "year": 2026,
-      "tmdb_id": 1126097,
-      "poster": "https://image.tmdb.org/t/p/w500/9Nf8Pluoi1JrT6S0qDsDMndFnlz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wNj3vgm13CyKb04xIq7NQ8zTY1e.jpg"
-    },
-    {
-      "id": "tt29714073",
-      "type": "movie",
-      "title": "Bad Apples",
-      "year": 2026,
-      "tmdb_id": 1198654,
-      "alt_titles": [
-        "La manzana podrida"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/kFQaT7NuZvLx7hFmPhigaTedOOB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dNCK3daKbOi6IHSsM9O2Nwyd91Y.jpg",
-      "description": "Maria, una maestra de primaria que se esfuerza por motivar a una clase de niños de diez años, se ve obstaculizada por un alumno rebelde y caótico. Con su carrera en juego y el comportamiento del niño volviéndose incontrolable, toma una serie de malas decisiones que la llevan a llevarse accidentalmente a esta \"manzana p"
     }
   ]
 }
