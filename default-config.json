@@ -27,6 +27,11 @@
         "titleEn": "Trending Movies"
       },
       {
+        "list": "because_you_watched_movie",
+        "source": "because_you_watched_movie",
+        "title": "Porque viste (Película)"
+      },
+      {
         "file": "default/rows/snoak-trakt-s-trending-shows__default.json",
         "limit": 40,
         "list": "snoak/trakt-s-trending-shows",
@@ -41,6 +46,11 @@
         "sort": "default",
         "title": "Películas Anime en Tendencia",
         "titleEn": "Trending Anime Movies"
+      },
+      {
+        "list": "because_you_watched_series",
+        "source": "because_you_watched_series",
+        "title": "Porque viste (Serie)"
       },
       {
         "file": "default/rows/snoak-trending-anime-shows__default.json",
