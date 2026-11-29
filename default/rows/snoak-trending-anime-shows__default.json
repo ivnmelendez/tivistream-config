@@ -55,22 +55,6 @@
       "description": "En una realidad distópica repleta de corrupción e implantes cibernéticos, un joven talentoso e impulsivo intenta convertirse en un mercenario."
     },
     {
-      "id": "tt12343534",
-      "type": "series",
-      "title": "JUJUTSU KAISEN",
-      "year": 2020,
-      "tmdb_id": 95479,
-      "alt_titles": [
-        "呪術廻戦",
-        "Guerra de magia",
-        "Jujutsu Kaisen: Guerra de hechiceros",
-        "JUJUTSU KAISEN Season 3: The Culling Game Part 1"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/zKFkzRn1UyE11Jv9CJjVmvmQFvR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg",
-      "description": "La vida de Itadori cambia para siempre cuando, para salvar a un compañero de clase, se come el dedo de Ryomen Sukuna y absorbe una poderosa maldición."
-    },
-    {
       "id": "tt5607616",
       "type": "series",
       "title": "Re:ZERO -Starting Life in Another World-",
@@ -85,6 +69,22 @@
       "poster": "https://image.tmdb.org/t/p/w500/2FvWqbgJDG2IWGgUxhROYQxE98p.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7ZruEnSnHD6Jx5mF0hBt1E306Vt.jpg",
       "description": "Natsuki Subaru, un estudiante de secundaria ordinario, está en camino a casa desde la tienda de conveniencia cuando se encuentra transportado a otro mundo. Como está perdido y confundido en un mundo nuevo en el que ni siquiera sabe de izquierda a derecha, la única persona que le alcanzó fue una hermosa niña con cabello"
+    },
+    {
+      "id": "tt12343534",
+      "type": "series",
+      "title": "JUJUTSU KAISEN",
+      "year": 2020,
+      "tmdb_id": 95479,
+      "alt_titles": [
+        "呪術廻戦",
+        "Guerra de magia",
+        "Jujutsu Kaisen: Guerra de hechiceros",
+        "JUJUTSU KAISEN Season 3: The Culling Game Part 1"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zKFkzRn1UyE11Jv9CJjVmvmQFvR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gmECX1DvFgdUPjtio2zaL8BPYPu.jpg",
+      "description": "La vida de Itadori cambia para siempre cuando, para salvar a un compañero de clase, se come el dedo de Ryomen Sukuna y absorbe una poderosa maldición."
     },
     {
       "id": "tt2359704",
@@ -171,6 +171,20 @@
       "description": "La imprudente indiferencia de Edward y Alphonse Elric por las leyes fundamentales de la alquimia le arrancaron la mitad de las extremidades a Ed y dejaron el alma de Al pegada a una fría armadura. Para restaurar lo que se perdió, los hermanos recorren una tierra devastada por la guerra para la Piedra Filosofal, una rel"
     },
     {
+      "id": "tt13196080",
+      "type": "series",
+      "title": "Tokyo Revengers",
+      "year": 2021,
+      "tmdb_id": 105009,
+      "alt_titles": [
+        "東京リベンジャーズ",
+        "Tokyo Revengers: War of the Three Titans Arc"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/kzDHRAkFjeed0lJpjE1eKJDcowS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
+      "description": "Takemichi es un desempleado de 26 años que descubre que la chica con la que salió en secundaria, la que fue su única novia, ha muerto. Tras eso sufre un accidente del cual, al despertar, descubre que se ha transportado a sus años de secundaria. Con ello Takemichi jura que cambiará el futuro y salvará a la chica, y para"
+    },
+    {
       "id": "tt26743760",
       "type": "series",
       "title": "The Apothecary Diaries",
@@ -198,20 +212,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/1RXEvHmis1oKTAWtKOrzJqenpb6.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3zmB6PLnjf7rNNC2lnvinQtlJMx.jpg",
       "description": "Satoko Kirigaya lo tiene todo lo que una noble podría desear, excepto tiempo. Con la vida a punto de expirar, está decidida a casarse bien y enorgullecer a su padre. Pero cuando un despiadado asesino la secuestra, le hace una propuesta desesperada: «Cásate conmigo y lo tendremos todo». Shinpei Goto acepta, solo para ob"
-    },
-    {
-      "id": "tt13196080",
-      "type": "series",
-      "title": "Tokyo Revengers",
-      "year": 2021,
-      "tmdb_id": 105009,
-      "alt_titles": [
-        "東京リベンジャーズ",
-        "Tokyo Revengers: War of the Three Titans Arc"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/kzDHRAkFjeed0lJpjE1eKJDcowS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
-      "description": "Takemichi es un desempleado de 26 años que descubre que la chica con la que salió en secundaria, la que fue su única novia, ha muerto. Tras eso sufre un accidente del cual, al despertar, descubre que se ha transportado a sus años de secundaria. Con ello Takemichi jura que cambiará el futuro y salvará a la chica, y para"
     },
     {
       "id": "tt0988824",
@@ -313,20 +313,6 @@
       "description": "Edición «mejorada» de Dragon Ball Super que incluye una gran cantidad de escenas nuevas y redibujadas, una narrativa reconstruida y un apartado visual actualizado para ofrecer una representación más fiel e inmersiva del manga original de Akira Toriyama."
     },
     {
-      "id": "tt0318871",
-      "type": "series",
-      "title": "Berserk",
-      "year": 1997,
-      "tmdb_id": 35935,
-      "alt_titles": [
-        "剣風伝奇ベルセルク",
-        "Berserk (1997)"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/qsxalXLXwGqjlxG6PXfVeXYIMeu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/99Y64VK0KwyRWfaW6VdpDfPKNMo.jpg",
-      "description": "Gatsu es un guerrero cuya vida no ha sido fácil: nació de una madre muerta, y al ser adoptado por el inflexible Gambino fue obligado a trabajar como mercenario para sobrevivir.\n\nSin embargo, tras su ingreso en la Cuadrilla del Halcón, una banda de mercenarios invencibles dirigidos por el misterioso Griffit, Gatsu parec"
-    },
-    {
       "id": "tt13293588",
       "type": "series",
       "title": "Mushoku Tensei: Jobless Reincarnation",
@@ -370,6 +356,20 @@
       "poster": "https://image.tmdb.org/t/p/w500/oOkvQ1anSMvdYbUGGf7NAnfwHUt.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5F0HVEgkgP99fEWDjPyikGt9jQi.jpg",
       "description": "Narra la historia de un ninja adolescente hiperactivo, impredecible y ruidoso llamado Naruto Uzumaki, quien aspira a convertirse afanosamente en Hokage, el máximo grado ninja en su aldea, con el propósito de ser reconocido como alguien importante dentro de la misma."
+    },
+    {
+      "id": "tt0318871",
+      "type": "series",
+      "title": "Berserk",
+      "year": 1997,
+      "tmdb_id": 35935,
+      "alt_titles": [
+        "剣風伝奇ベルセルク",
+        "Berserk (1997)"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/qsxalXLXwGqjlxG6PXfVeXYIMeu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/99Y64VK0KwyRWfaW6VdpDfPKNMo.jpg",
+      "description": "Gatsu es un guerrero cuya vida no ha sido fácil: nació de una madre muerta, y al ser adoptado por el inflexible Gambino fue obligado a trabajar como mercenario para sobrevivir.\n\nSin embargo, tras su ingreso en la Cuadrilla del Halcón, una banda de mercenarios invencibles dirigidos por el misterioso Griffit, Gatsu parec"
     },
     {
       "id": "tt1910272",
@@ -440,20 +440,6 @@
       "description": "Denji es un adolescente que vive con un demonio motosierra llamado Pochita. Para pagar la deuda que le dejó su padre tras su muerte, ha tenido que ganarse el pan como puede matando demonios y vendiendo sus cadáverse a la mafia, aunque su vida siempre ha sido miserable.\n\nCuando una traición provoca la muerte de Denji, P"
     },
     {
-      "id": "tt4508902",
-      "type": "series",
-      "title": "One-Punch Man",
-      "year": 2015,
-      "tmdb_id": 63926,
-      "alt_titles": [
-        "One Punch Man",
-        "ワンパンマン"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/a8BknzvFVK5EZ83rKg1a83iwaj0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s0w8JbuNNxL1YgaHeDWih12C3jG.jpg",
-      "description": "Saitama se hizo héroe por pura afición y, después de tres años de entrenamiento intenso, alcanzó un nivel de fuerza capaz de derrotar a cualquier enemigo de un solo golpe. Ahora, la vida emocionante que esperaba tener se ha convertido en un completo aburrimiento. Pero, ¿habrá alguien que esté a su nivel entre todos los"
-    },
-    {
       "id": "tt0112159",
       "type": "series",
       "title": "Neon Genesis Evangelion",
@@ -466,6 +452,20 @@
       "poster": "https://image.tmdb.org/t/p/w500/8t5BmqgaYQQckYXF4Q9M1cVnqXt.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2NNKYsWXoO9w8fMctWX7utqyh95.jpg",
       "description": "La historia da lugar en un mundo futurista en el que una organización paramilitar llamada NERV protege a la humanidad de los ataques de seres de origen y naturaleza desconocidos, los «ángeles», utilizando para ello mechas humanoides llamados «EVA». A medida que avanza la trama, esta se vuelve paulatinamente más confusa"
+    },
+    {
+      "id": "tt4508902",
+      "type": "series",
+      "title": "One-Punch Man",
+      "year": 2015,
+      "tmdb_id": 63926,
+      "alt_titles": [
+        "One Punch Man",
+        "ワンパンマン"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/a8BknzvFVK5EZ83rKg1a83iwaj0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s0w8JbuNNxL1YgaHeDWih12C3jG.jpg",
+      "description": "Saitama se hizo héroe por pura afición y, después de tres años de entrenamiento intenso, alcanzó un nivel de fuerza capaz de derrotar a cualquier enemigo de un solo golpe. Ahora, la vida emocionante que esperaba tener se ha convertido en un completo aburrimiento. Pero, ¿habrá alguien que esté a su nivel entre todos los"
     },
     {
       "id": "tt5897304",
@@ -493,34 +493,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/wQy1dCYgdSwoY78aKFTWFT1xADX.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uNTrRKIOyKYISthoeizghtXPEOK.jpg",
       "description": "Dos adolescentes deciden probar si los fantasmas o los álienes existen y terminan enfrentando aterradoras amenazas paranormales, recibiendo superpoderes y, tal vez, enamorándose."
-    },
-    {
-      "id": "tt9054364",
-      "type": "series",
-      "title": "That Time I Got Reincarnated as a Slime",
-      "year": 2018,
-      "tmdb_id": 82684,
-      "alt_titles": [
-        "転生したらスライムだった件",
-        "Aquella vez que me convertí en Slime",
-        "That Time I Got Reincarnated as a Slime: Visions of Coleus"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/9YcNx1dnNkZ3PZzrMqc52WjCEcw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eJOy7YWAHgOS3V477sdTsq4v9jp.jpg",
-      "description": "Satoru Mikami es un hombre de 37 años que tiene un trabajo que no le gusta, sin salida y que no es feliz con la vida que lleva, pero cuando muere a manos de un ladrón y piensa que es su fin, se despierta descubriendo que se ha reencarnado en un mundo de magia y espada… ¡pero como un slime! Ahora tendrá que acostumbrars"
-    },
-    {
-      "id": "tt13706018",
-      "type": "series",
-      "title": "SPY x FAMILY",
-      "year": 2022,
-      "tmdb_id": 120089,
-      "alt_titles": [
-        "SPY×FAMILY"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/vaIREdPGZOnW9Jrs86mheVVlIQQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lysUnU6V0VfcthDbviuVlIqgHOR.jpg",
-      "description": "Un espía, una asesina y una telépata se juntan, fingen ser una familia, cada cual por sus razones, y esconden sus verdaderas identidades el uno del otro."
     },
     {
       "id": "tt39123061",
@@ -564,6 +536,35 @@
       "poster": "https://image.tmdb.org/t/p/w500/htNohqrYEwuz4fCa9ATVF90s58S.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wJi7fRmHw0wRMldUY28sSzXpp4G.jpg",
       "description": "En el año 2022, miles de jugadores quedan atrapados dentro de Sword Art Online, el primer VRMMORPG de inmersión total. Lo que parecía un sueño se convierte en una pesadilla cuando el creador del juego revela que morir en el mundo virtual significa morir en el mundo real. Kirito, un hábil jugador solitario, decide lucha"
+    },
+    {
+      "id": "tt43650242",
+      "type": "series",
+      "title": "Even the Student Council Has Its Holes!",
+      "year": 2026,
+      "tmdb_id": 283938,
+      "alt_titles": [
+        "Even the Student Council Has Its Holes",
+        "生徒会にも穴はある！",
+        "There Is Also a Hole in the Student Organization"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/n7C1Y1GnZ23IKVblNwiYVrymA4N.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kuYMjcQ6BeLTBYUR1l1T8W8ZMcf.jpg",
+      "description": "En la prestigiosa Academia Fujinasu, un instituto privado a las afueras de la ciudad, Ume Mizunoe, una joven entusiasta de la literatura, acepta formar parte del consejo estudiantil para no tener que repetir curso. Sin embargo, los miembros del consejo estudiantil resultan ser un grupo de individuos muy extraños."
+    },
+    {
+      "id": "tt3741634",
+      "type": "series",
+      "title": "Tokyo Ghoul",
+      "year": 2014,
+      "tmdb_id": 61374,
+      "alt_titles": [
+        "東京喰種トーキョーグール",
+        "Tokyo Ghoul:re 2nd Season"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wdjQBMBf9su8eiDxDMnXPFNvZls.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jnwRlthXIgJB75Mt9GEl93Dczki.jpg",
+      "description": "Ken Kaneki es un estudiante universitario del ratón de biblioteca que resuelve a una muchacha nombra a Rize en un café que él frecuenta. Tienen la misma edad y tienen los mismos intereses, por lo que rápidamente se acercan. Poco sabe Kaneki que Rize es un ghoul - una especie de monstruo que vive cazando y devorando car"
     }
   ]
 }
