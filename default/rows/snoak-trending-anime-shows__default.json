@@ -30,6 +30,37 @@
       "age_rating_us": "TV-14"
     },
     {
+      "id": "tt43613803",
+      "type": "series",
+      "title": "Fool Night",
+      "year": 2026,
+      "tmdb_id": 326247,
+      "alt_titles": [
+        "フールナイト"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png",
+      "description": "En un futuro sin sol, en el que los humanos se convierten en plantas para fabricar oxígeno, un joven desesperado se somete al cambio y termina desenterrando una conspiración.",
+      "description_en": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Misterio"
+      ],
+      "genres_en": [
+        "Animation",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Mystery"
+      ],
+      "runtime": "25 min",
+      "rating": 8.7,
+      "age_rating": "C",
+      "age_rating_us": "TV-MA"
+    },
+    {
       "id": "tt2560140",
       "type": "series",
       "title": "Attack on Titan",
@@ -809,6 +840,34 @@
       "age_rating_us": "TV-MA"
     },
     {
+      "id": "tt43691353",
+      "type": "series",
+      "title": "Overgeared",
+      "year": 2026,
+      "tmdb_id": 324502,
+      "alt_titles": [
+        "テムパル～アイテムの力～",
+        "Overgeared ~The Power of Items~"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/fmAQ2lOtLAoEU2p6wQ12wXbIgLM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ki2DwqPbI2LcWeOQrq7dtaDIHFB.png",
+      "description": "Olvídate de la rutina con SATISFY, el juego de realidad virtual donde ganas fama y dinero reales. A Grid jamás le sonríe la suerte, ni dentro ni fuera del juego, pero todo da un vuelco cuando una ardua misión lo convierte en el heredero de un herrero legendario. Sus estadísticas vuelven a cero, sí, pero ahora sube de n",
+      "description_en": "Escape everyday life in SATISFY, a VR game where players earn real-world fame and fortune. One player, Grid, can't seem to catch a break in the game or in real life. That all changes when a challenging quest leads him to becoming the heir to a legendary blacksmith. His stats are reset to zero, but he's leveling up and ",
+      "genres": [
+        "Animación",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "genres_en": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "runtime": "24 min",
+      "rating": 7.9
+    },
+    {
       "id": "tt1910272",
       "type": "series",
       "title": "Steins;Gate",
@@ -838,34 +897,6 @@
       "rating": 8.5,
       "age_rating": "B-15",
       "age_rating_us": "TV-14"
-    },
-    {
-      "id": "tt43691353",
-      "type": "series",
-      "title": "Overgeared",
-      "year": 2026,
-      "tmdb_id": 324502,
-      "alt_titles": [
-        "テムパル～アイテムの力～",
-        "Overgeared ~The Power of Items~"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/fmAQ2lOtLAoEU2p6wQ12wXbIgLM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/ki2DwqPbI2LcWeOQrq7dtaDIHFB.png",
-      "description": "Olvídate de la rutina con SATISFY, el juego de realidad virtual donde ganas fama y dinero reales. A Grid jamás le sonríe la suerte, ni dentro ni fuera del juego, pero todo da un vuelco cuando una ardua misión lo convierte en el heredero de un herrero legendario. Sus estadísticas vuelven a cero, sí, pero ahora sube de n",
-      "description_en": "Escape everyday life in SATISFY, a VR game where players earn real-world fame and fortune. One player, Grid, can't seem to catch a break in the game or in real life. That all changes when a challenging quest leads him to becoming the heir to a legendary blacksmith. His stats are reset to zero, but he's leveling up and ",
-      "genres": [
-        "Animación",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "genres_en": [
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
-      ],
-      "runtime": "24 min",
-      "rating": 7.9
     },
     {
       "id": "tt0213338",
@@ -1197,37 +1228,6 @@
       ],
       "runtime": "24 min",
       "rating": 8.8
-    },
-    {
-      "id": "tt3741634",
-      "type": "series",
-      "title": "Tokyo Ghoul",
-      "year": 2014,
-      "tmdb_id": 61374,
-      "alt_titles": [
-        "東京喰種トーキョーグール",
-        "Tokyo Ghoul:re 2nd Season"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/wdjQBMBf9su8eiDxDMnXPFNvZls.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jnwRlthXIgJB75Mt9GEl93Dczki.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/d8EC9cW7179NfGKj9rUn7lWrt5P.png",
-      "logo_en": "https://image.tmdb.org/t/p/w500/9u3baMv9AZ9znK9ecPjQQVoyEl8.png",
-      "description": "Ken Kaneki es un estudiante universitario del ratón de biblioteca que resuelve a una muchacha nombra a Rize en un café que él frecuenta. Tienen la misma edad y tienen los mismos intereses, por lo que rápidamente se acercan. Poco sabe Kaneki que Rize es un ghoul - una especie de monstruo que vive cazando y devorando car",
-      "description_en": "Ken Kaneki, a bookworm college student, meets Rize, a girl his own age with whom he shares many interests.",
-      "genres": [
-        "Animación",
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "genres_en": [
-        "Animation",
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "runtime": "24 min",
-      "rating": 8.2,
-      "age_rating": "C",
-      "age_rating_us": "TV-MA"
     }
   ]
 }
