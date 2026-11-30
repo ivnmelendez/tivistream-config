@@ -19,8 +19,9 @@
         "Sci-Fi & Fantasy",
         "Drama"
       ],
+      "runtime": "62 min",
       "rating": 5.9,
-      "age_rating": "TV-14"
+      "age_rating_us": "TV-14"
     },
     {
       "id": "tt36843594",
@@ -39,8 +40,9 @@
       "genres_en": [
         "Comedy"
       ],
+      "runtime": "31 min",
       "rating": 6.0,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt33004920",
@@ -62,6 +64,7 @@
         "Documentary",
         "Drama"
       ],
+      "runtime": "51 min",
       "rating": 5.6
     },
     {
@@ -88,8 +91,9 @@
         "Crime",
         "Mystery"
       ],
+      "runtime": "57 min",
       "rating": 7.7,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt36786185",
@@ -114,6 +118,7 @@
         "Crime",
         "Drama"
       ],
+      "runtime": "58 min",
       "rating": 6.5,
       "age_rating": "C",
       "age_rating_us": "TV-MA"
@@ -141,8 +146,9 @@
         "Crime",
         "Drama"
       ],
+      "runtime": "60 min",
       "rating": 6.7,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt41559886",
@@ -164,8 +170,9 @@
         "Drama",
         "Crime"
       ],
+      "runtime": "40 min",
       "rating": 7.2,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt36329495",
@@ -185,6 +192,7 @@
         "Comedy",
         "Crime"
       ],
+      "runtime": "46 min",
       "rating": 7.7
     },
     {
@@ -212,6 +220,7 @@
         "Mystery",
         "Drama"
       ],
+      "runtime": "43 min",
       "rating": 6.3
     },
     {
@@ -235,6 +244,7 @@
         "Crime",
         "Mystery"
       ],
+      "runtime": "56 min",
       "rating": 7.8
     },
     {
@@ -261,6 +271,7 @@
         "Crime",
         "Drama"
       ],
+      "runtime": "48 min",
       "rating": 6.3,
       "age_rating": "C",
       "age_rating_us": "TV-MA"
@@ -288,8 +299,9 @@
         "Comedy",
         "Documentary"
       ],
+      "runtime": "30 min",
       "rating": 7.5,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt8014982",
@@ -314,6 +326,7 @@
         "Mystery",
         "Drama"
       ],
+      "runtime": "57 min",
       "rating": 8.0,
       "age_rating": "C",
       "age_rating_us": "TV-MA"
@@ -340,6 +353,7 @@
         "Comedy",
         "Crime"
       ],
+      "runtime": "53 min",
       "rating": 7.8
     },
     {
@@ -364,8 +378,9 @@
         "Drama",
         "Crime"
       ],
+      "runtime": "64 min",
       "rating": 7.2,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt39943756",
@@ -384,8 +399,9 @@
       "genres_en": [
         "Drama"
       ],
+      "runtime": "42 min",
       "rating": 7.6,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt36982492",
@@ -407,6 +423,7 @@
       "genres_en": [
         "Drama"
       ],
+      "runtime": "54 min",
       "rating": 8.6
     },
     {
@@ -430,6 +447,7 @@
       "genres_en": [
         "Drama"
       ],
+      "runtime": "52 min",
       "rating": 7.5
     },
     {
@@ -448,8 +466,9 @@
       "genres_en": [
         "Documentary"
       ],
+      "runtime": "36 min",
       "rating": 7.4,
-      "age_rating": "TV-14"
+      "age_rating_us": "TV-14"
     },
     {
       "id": "tt39325975",
@@ -475,6 +494,7 @@
         "Drama",
         "Sci-Fi & Fantasy"
       ],
+      "runtime": "58 min",
       "rating": 8.7,
       "age_rating": "B",
       "age_rating_us": "TV-14"
@@ -500,6 +520,7 @@
         "Western",
         "Sci-Fi & Fantasy"
       ],
+      "runtime": "35 min",
       "rating": 7.9,
       "age_rating": "C",
       "age_rating_us": "TV-MA"
@@ -529,6 +550,7 @@
         "Mystery",
         "Drama"
       ],
+      "runtime": "36 min",
       "rating": 7.5,
       "age_rating": "C",
       "age_rating_us": "TV-MA"
@@ -551,6 +573,7 @@
       "genres_en": [
         "Drama"
       ],
+      "runtime": "52 min",
       "rating": 5.5
     },
     {
@@ -577,8 +600,9 @@
         "Drama",
         "Mystery"
       ],
+      "runtime": "48 min",
       "rating": 4.9,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt26598805",
@@ -606,6 +630,7 @@
         "Drama",
         "Mystery"
       ],
+      "runtime": "46 min",
       "rating": 7.6,
       "age_rating": "B-15",
       "age_rating_us": "TV-MA"
@@ -633,7 +658,7 @@
       ],
       "runtime": "60 min",
       "rating": 8.4,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt45854934",
@@ -659,7 +684,7 @@
       ],
       "runtime": "45 min",
       "rating": 6.8,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt44941753",
@@ -708,8 +733,9 @@
       "genres_en": [
         "Comedy"
       ],
+      "runtime": "17 min",
       "rating": 7.2,
-      "age_rating": "TV-14"
+      "age_rating_us": "TV-14"
     },
     {
       "id": "tt36119015",
@@ -727,6 +753,7 @@
       "genres_en": [
         "Drama"
       ],
+      "runtime": "51 min",
       "rating": 5.3
     },
     {
@@ -745,8 +772,9 @@
       "genres_en": [
         "Comedy"
       ],
+      "runtime": "22 min",
       "rating": 5.6,
-      "age_rating": "TV-PG"
+      "age_rating_us": "TV-PG"
     },
     {
       "id": "tt39980704",
@@ -768,8 +796,9 @@
         "Sci-Fi & Fantasy",
         "Mystery"
       ],
+      "runtime": "32 min",
       "rating": 6.8,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt41266040",
@@ -812,8 +841,9 @@
         "Comedy",
         "Drama"
       ],
+      "runtime": "33 min",
       "rating": 6.2,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt38337376",
@@ -839,8 +869,9 @@
         "Comedy",
         "Drama"
       ],
+      "runtime": "57 min",
       "rating": 7.8,
-      "age_rating": "TV-14"
+      "age_rating_us": "TV-14"
     },
     {
       "id": "tt35926686",
@@ -860,6 +891,7 @@
         "Comedy",
         "Drama"
       ],
+      "runtime": "24 min",
       "rating": 6.2
     },
     {
@@ -880,6 +912,7 @@
         "Documentary",
         "Crime"
       ],
+      "runtime": "58 min",
       "rating": 7.0
     },
     {
@@ -907,8 +940,9 @@
         "Drama",
         "Mystery"
       ],
+      "runtime": "28 min",
       "rating": 7.3,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt45246384",
@@ -937,8 +971,9 @@
         "Drama",
         "Crime"
       ],
+      "runtime": "62 min",
       "rating": 8.8,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt37180305",
@@ -960,8 +995,9 @@
       "genres_en": [
         "Drama"
       ],
+      "runtime": "34 min",
       "rating": 7.5,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     }
   ]
 }
