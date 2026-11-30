@@ -9,9 +9,16 @@
       "alt_titles": [
         "Puedes verlo todo"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/lxv8IU6AU5FcqXimC3izkbRip7D.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
-      "description": "Treinta y cuatro días antes de ser enviada a prisión, la infame Elizabeth Holmes, fundadora de Silicon Valley, invita a un escéptico equipo de filmación a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo de una enigmática delincuente se convierte en un viaje alucinante de tres años hacia e"
+      "poster": "https://image.tmdb.org/t/p/w500/rIrr6Elak31uAw1UlxVC5iiY9jn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/7bKJSBOtSeq9pTyRgH0Di01nXK9.png",
+      "description": "Treinta y cuatro días antes de ser enviada a prisión, la infame Elizabeth Holmes, fundadora de Silicon Valley, invita a un escéptico equipo de filmación a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo de una enigmática delincuente se convierte en un viaje alucinante de tres años hacia e",
+      "genres": [
+        "Documental"
+      ],
+      "runtime": "175 min",
+      "rating": 8.5,
+      "age_rating": "B-15"
     },
     {
       "id": "tt27419420",
@@ -21,7 +28,15 @@
       "tmdb_id": 1153576,
       "poster": "https://image.tmdb.org/t/p/w500/j9Ukn1hRqSyv5qhHgDHd1s1Dhsg.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zDE9hd1SG9695YncbZGjSf7Z9Jk.jpg",
-      "description": "En 1993, los distanciados luchadores Ryu y Ken Masters se ven obligados a volver a la acción cuando la misteriosa Chun-Li los recluta para el próximo Torneo Mundial de Guerreros."
+      "logo": "https://image.tmdb.org/t/p/w500/qoyIWgvedhBFmoRFSoCPIFF3as8.png",
+      "description": "En 1993, los distanciados luchadores Ryu y Ken Masters se ven obligados a volver a la acción cuando la misteriosa Chun-Li los recluta para el próximo Torneo Mundial de Guerreros.",
+      "genres": [
+        "Acción",
+        "Fantasía"
+      ],
+      "runtime": "120 min",
+      "rating": 6.4,
+      "age_rating": "B"
     },
     {
       "id": "tt33764258",
@@ -35,7 +50,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
-      "description": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite."
+      "logo": "https://image.tmdb.org/t/p/w500/is9LO2rtFM2T43XOYw2HGQ2ECo2.png",
+      "description": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite.",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Fantasía"
+      ],
+      "runtime": "173 min",
+      "rating": 8.0,
+      "age_rating": "B"
     },
     {
       "id": "tt7526136",
@@ -49,7 +73,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/kVDHPDggier9ciMc8Xglinq1jWv.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
-      "description": "Tras un terrible accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate, Odin, quedan varados en lo profundo de la naturaleza salvaje de Alaska. Juntos, se ven obligados a librar una brutal lucha por la supervivencia contra los elementos."
+      "logo": "https://image.tmdb.org/t/p/w500/uy3RZNEMpNK0T0oNn1s6JgOFntZ.png",
+      "description": "Tras un terrible accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate, Odin, quedan varados en lo profundo de la naturaleza salvaje de Alaska. Juntos, se ven obligados a librar una brutal lucha por la supervivencia contra los elementos.",
+      "genres": [
+        "Aventura",
+        "Suspense"
+      ],
+      "runtime": "101 min",
+      "rating": 7.9,
+      "age_rating": "B"
     },
     {
       "id": "tt22084616",
@@ -62,8 +94,17 @@
         "Spider-Man: (Brand New) Brand New Day"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "description": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado."
+      "background": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fyaOQR7bgacK0BQNgEBDeIHdKhE.png",
+      "description": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "runtime": "145 min",
+      "rating": 8.5,
+      "age_rating": "B"
     },
     {
       "id": "tt32213169",
@@ -74,9 +115,16 @@
       "alt_titles": [
         "El camino del pequeño guerrero"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/90ZboGgICWBdAojHVXyVuMypeko.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
-      "description": "Jake es un SEAL herido que se vuelve el mentor de su tímido sobrino, Marc. Jake usa principios militares para enseñarle a Marc a ser un pequeño guerrero al entrar a la secundaria."
+      "logo": "https://image.tmdb.org/t/p/w500/yunrtP5iXD3PAHbkusldyu28Sjq.png",
+      "description": "Jake es un SEAL herido que se vuelve el mentor de su tímido sobrino, Marc. Jake usa principios militares para enseñarle a Marc a ser un pequeño guerrero al entrar a la secundaria.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "107 min",
+      "rating": 8.0,
+      "age_rating": "B"
     },
     {
       "id": "tt35538033",
@@ -88,8 +136,17 @@
         "Resident Evil: Noche cero"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/ntmaNFJ7O60n45E1E6HZlXeSV5e.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-      "description": "Un desafortunado mensajero, encargado de entregar un paquete a un hospital remoto, se ve atrapado en medio de un brote y debe luchar contra hordas de criaturas mutantes para sobrevivir."
+      "background": "https://image.tmdb.org/t/p/w1280/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/m9WqiXJWy1gARXt7RIeS3l8eRpp.png",
+      "description": "Un desafortunado mensajero, encargado de entregar un paquete a un hospital remoto, se ve atrapado en medio de un brote y debe luchar contra hordas de criaturas mutantes para sobrevivir.",
+      "genres": [
+        "Terror",
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "runtime": "94 min",
+      "rating": 7.5,
+      "age_rating": "B-15"
     },
     {
       "id": "tt6611324",
@@ -98,11 +155,19 @@
       "year": 2026,
       "tmdb_id": 1551025,
       "alt_titles": [
-        "Como proteger a una estrella"
+        "Cómo proteger a una estrella"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/wQUXEPumBrVJR3Fe9h0xnwcnyFp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-      "description": "En esta comedia romántica llena de acción, una guardaespaldas (Leighton Meester) se enamora del famoso actor (Jared Padalecki) al que debe proteger durante Navidad."
+      "logo": "https://image.tmdb.org/t/p/w500/kehvh3B2V1xJpFHoPAwr3wjbGNp.png",
+      "description": "En esta comedia romántica llena de acción, una guardaespaldas (Leighton Meester) se enamora del famoso actor (Jared Padalecki) al que debe proteger durante Navidad.",
+      "genres": [
+        "Romance",
+        "Comedia"
+      ],
+      "runtime": "109 min",
+      "rating": 6.8,
+      "age_rating": "PG-13"
     },
     {
       "id": "tt29611136",
@@ -114,8 +179,17 @@
         "El hombre de mis fantasias"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/rdukIaIVFRrjy51jIdd5PTKwhKv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
-      "description": "Una pescadora vive en la periferia de un pueblo costero; es soltera, apestosa y objeto de burlas constantes. Un día, harta de sus estirados y estrechos vecinos, encarga un marido de mimbre para ella."
+      "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/edYXpYo4TgEirZuMeKTSkOkF96p.png",
+      "description": "Una pescadora vive en la periferia de un pueblo costero; es soltera, apestosa y objeto de burlas constantes. Un día, harta de sus estirados y estrechos vecinos, encarga un marido de mimbre para ella.",
+      "genres": [
+        "Romance",
+        "Fantasía",
+        "Comedia"
+      ],
+      "runtime": "105 min",
+      "rating": 7.5,
+      "age_rating": "16"
     },
     {
       "id": "tt32558705",
@@ -129,7 +203,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "description": "Ambientada décadas antes de los eventos liderados por Katniss y Peeta, la historia sigue a Haymitch Abernathy, el enigmático ganador del 50° Torneo de Los juegos del hambre, en una versión más brutal y decisiva de la competencia. La película también mostrará la primera aparición televisiva de Caesar Flickerman, cuya co"
+      "logo": "https://image.tmdb.org/t/p/w500/mkYfn1qcpqjJ3KqjU7JQfn0Hpim.png",
+      "description": "Ambientada décadas antes de los eventos liderados por Katniss y Peeta, la historia sigue a Haymitch Abernathy, el enigmático ganador del 50° Torneo de Los juegos del hambre, en una versión más brutal y decisiva de la competencia. La película también mostrará la primera aparición televisiva de Caesar Flickerman, cuya co",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "runtime": "159 min",
+      "rating": 7.7,
+      "age_rating": "B"
     },
     {
       "id": "tt36413910",
@@ -138,23 +221,20 @@
       "year": 2026,
       "tmdb_id": 1458300,
       "alt_titles": [
-        "Mosquito Bowl"
+        "The Mosquito Bowl: Un partido en plena guerra",
+        "The Mosquito Bowl: A Game of Life and Death in World War II"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/zbT4sxoCEeFWlQG4SC5X9Q8v6PC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k2djfMwL3LhpvZMfPN7IFX4DG5N.jpg"
-    },
-    {
-      "id": "tt14413964",
-      "type": "movie",
-      "title": "Steps",
-      "year": 2026,
-      "tmdb_id": 1595124,
-      "alt_titles": [
-        "Hermanastras"
+      "poster": "https://image.tmdb.org/t/p/w500/uYjAyQJTsZMyVvAWsjnXQaci4Zj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8bkj7JpmA9q4ir856jxdVIzJo9F.png",
+      "description": "Tras el ataque a Pearl Harbor, cuatro atletas universitarios se unen a la Marina estadounidense y descubren la fuerza de la hermandad y el costo de la guerra.",
+      "genres": [
+        "Bélica",
+        "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-      "description": "Culpada de hacer travesuras mágicas en el Royal Ball, la hermanastra Lilith convierte a su hermana en una rana. Debe trabajar con Cenicienta y un troll para salvar el reino y demostrar que los villanos también merecen un final feliz."
+      "runtime": "129 min",
+      "rating": 7.5,
+      "age_rating": "R"
     },
     {
       "id": "tt37510326",
@@ -164,11 +244,20 @@
       "tmdb_id": 1281331,
       "alt_titles": [
         "El poder de la red",
+        "El precio de la red",
         "The Social Network Part 2"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/ls1KWflioSJgCcKhDr6ykvYmgbI.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/i1oqIRjI7DKhHBtJkWu1qbPDUoJ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wXTaGcqX3jvdXSKCJAkl5jZyrKp.jpg",
-      "description": "Explora las prácticas internas de Facebook, la difusión de información falsa, el impacto en la salud mental de los adolescentes y la conexión con los eventos del 6 de enero en el Capitolio."
+      "logo": "https://image.tmdb.org/t/p/w500/eb7GpwKOFBpfS3alvE8wGJgYHkt.png",
+      "description": "Explora las prácticas internas de Facebook, la difusión de información falsa, el impacto en la salud mental de los adolescentes y la conexión con los eventos del 6 de enero en el Capitolio.",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "runtime": "113 min",
+      "rating": 6.9,
+      "age_rating": "B"
     },
     {
       "id": "tt39316936",
@@ -181,8 +270,39 @@
         "Bronca Navidad"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/1oljTBjhbuIzd6UDRAhVpvbxxnY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x6kwEsxxqLIoqpIrZOXRV0LORqm.jpg",
-      "description": "Los editores rivales Ryan Mitchell y Hannah Hendricks quedan atrapados en una tormenta de nieve y deben compartir un auto alquilado para ir a Nueva York, donde los espera un contrato que salvará sus carreras. Se acumulan los percances en el camino y las desviaciones obligadas, mas el espíritu navideño derrite su feroz "
+      "background": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zXUYAIEO90v1GLvIa7PMaevRxNp.png",
+      "description": "Los editores rivales Ryan Mitchell y Hannah Hendricks quedan atrapados en una tormenta de nieve y deben compartir un auto alquilado para ir a Nueva York, donde los espera un contrato que salvará sus carreras. Se acumulan los percances en el camino y las desviaciones obligadas, mas el espíritu navideño derrite su feroz ",
+      "genres": [
+        "Romance",
+        "Comedia"
+      ],
+      "runtime": "110 min",
+      "rating": 6.1,
+      "age_rating": "PG-13"
+    },
+    {
+      "id": "tt14413964",
+      "type": "movie",
+      "title": "Steps",
+      "year": 2026,
+      "tmdb_id": 1595124,
+      "alt_titles": [
+        "Hermanastras"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vpTNZP6kboscnBlMJBf1rC27RMx.png",
+      "description": "Culpada de hacer travesuras mágicas en el Royal Ball, la hermanastra Lilith convierte a su hermana en una rana. Debe trabajar con Cenicienta y un troll para salvar el reino y demostrar que los villanos también merecen un final feliz.",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Comedia",
+        "Aventura"
+      ],
+      "runtime": "107 min",
+      "rating": 7.2,
+      "age_rating": "7"
     },
     {
       "id": "tt9213874",
@@ -190,8 +310,20 @@
       "title": "Breeder",
       "year": 2026,
       "tmdb_id": 1496696,
+      "alt_titles": [
+        "El criadero"
+      ],
       "poster": "https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jcM2nzRn8lIi3q3mQPxoWsqOUa8.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yAQ0gAf8ea04FLrKkbZsNmXRqv5.png",
+      "description": "Un estudiante desesperado por financiar su investigación recurre a una adinerada ex criadora de perros. Pero su oferta oculta una retorcida condición.",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "runtime": "97 min",
+      "rating": 7.1,
+      "age_rating": "R"
     },
     {
       "id": "tt1392170",
@@ -205,20 +337,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/iBCSJettKNmAfEa4qlqsj3WHyIW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
-      "description": "Lo que en el pasado fueron los Estados Unidos, ahora es una nación llamada Panem: un fastuoso Capitolio ejerce un control riguroso sobre los doce distritos que lo rodean y que están aislados entre sí. Cada distrito se ve obligado a enviar anualmente un chico y una chica entre los doce y los dieciocho años para que part"
-    },
-    {
-      "id": "tt0099785",
-      "type": "movie",
-      "title": "Home Alone",
-      "year": 1990,
-      "tmdb_id": 771,
-      "alt_titles": [
-        "Mi pobre angelito"
+      "logo": "https://image.tmdb.org/t/p/w500/hOSbWGqCYDzmNA9yfvupFtgRJ6E.png",
+      "description": "Lo que en el pasado fueron los Estados Unidos, ahora es una nación llamada Panem: un fastuoso Capitolio ejerce un control riguroso sobre los doce distritos que lo rodean y que están aislados entre sí. Cada distrito se ve obligado a enviar anualmente un chico y una chica entre los doce y los dieciocho años para que part",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Acción",
+        "Suspense"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/iruzQaa7OHmtb6qKbW278v6Ml4b.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-      "description": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de dos bribones que se proponen asaltar todas las casas cerradas de "
+      "runtime": "142 min",
+      "rating": 7.2,
+      "age_rating": "B"
     },
     {
       "id": "tt1951264",
@@ -232,7 +361,60 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/3FAZBvsZQFuqJHnWZcrUUtKLEJ3.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
-      "description": "Cuando Katniss Everdeen regresa sana y salva a casa tras ganar la 74ª edición anual de los Juegos del Hambre, junto a su compañero tributo Peeta Mellark. Ganar significa tener que dejar atrás a su familia y amigos, para emprender una \"Gira de la Victoria\" por los diferentes distritos. Por el camino, Katniss se da cuent"
+      "logo": "https://image.tmdb.org/t/p/w500/1AJFNXuiHaLiTQRRQpxVg29C3gU.png",
+      "description": "Cuando Katniss Everdeen regresa sana y salva a casa tras ganar la 74ª edición anual de los Juegos del Hambre, junto a su compañero tributo Peeta Mellark. Ganar significa tener que dejar atrás a su familia y amigos, para emprender una \"Gira de la Victoria\" por los diferentes distritos. Por el camino, Katniss se da cuent",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "runtime": "146 min",
+      "rating": 7.4,
+      "age_rating": "B"
+    },
+    {
+      "id": "tt0099785",
+      "type": "movie",
+      "title": "Home Alone",
+      "year": 1990,
+      "tmdb_id": 771,
+      "alt_titles": [
+        "Mi pobre angelito"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/iruzQaa7OHmtb6qKbW278v6Ml4b.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5yS4TWGKVXOcpzaq55eQKDwmiVX.png",
+      "description": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de dos bribones que se proponen asaltar todas las casas cerradas de ",
+      "genres": [
+        "Comedia",
+        "Familia"
+      ],
+      "runtime": "103 min",
+      "rating": 7.5,
+      "age_rating": "A"
+    },
+    {
+      "id": "tt27165187",
+      "type": "movie",
+      "title": "The End of Oak Street",
+      "year": 2026,
+      "tmdb_id": 1101383,
+      "alt_titles": [
+        "El final de la Calle Oak",
+        "Flowervale Street"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/gaW5bvDp1B8gQraGFNSJNSemKwo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3v2tqcDJmJRYrsMYJ1dregKCpdo.png",
+      "description": "Tras un misterioso suceso cósmico que arranca Oak Street de sus suburbios y transporta su vecindario a un lugar desconocido, la familia Platt pronto se adaptarán a un entorno ahora irreconocible.",
+      "genres": [
+        "Ciencia ficción",
+        "Misterio",
+        "Suspense"
+      ],
+      "runtime": "100 min",
+      "rating": 7.0,
+      "age_rating": "B"
     },
     {
       "id": "tt10545296",
@@ -247,21 +429,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/z9oNYBLNa6f4MyLIkihlDSi1hxe.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bk1TitfD4YIGrM6AvljonMCtfnl.jpg",
-      "description": "Años antes de convertirse en el tiránico Presidente de Panem, el Coriolanus Snow de 18 años es la última esperanza de su desvaneciente linaje, la una vez orgullosa familia que había caído en desgracia en un Capitolio post-guerra. Con los décimos Juegos del Hambre aproximándose rápidamente, el joven Snow se sorprende cu"
-    },
-    {
-      "id": "tt27165187",
-      "type": "movie",
-      "title": "The End of Oak Street",
-      "year": 2026,
-      "tmdb_id": 1101383,
-      "alt_titles": [
-        "El final de la Calle Oak",
-        "Flowervale Street"
+      "logo": "https://image.tmdb.org/t/p/w500/1oxJNGQCEA1vw0nO0xWsqFU56nn.png",
+      "description": "Años antes de convertirse en el tiránico Presidente de Panem, el Coriolanus Snow de 18 años es la última esperanza de su desvaneciente linaje, la una vez orgullosa familia que había caído en desgracia en un Capitolio post-guerra. Con los décimos Juegos del Hambre aproximándose rápidamente, el joven Snow se sorprende cu",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/gaW5bvDp1B8gQraGFNSJNSemKwo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
-      "description": "Tras un misterioso suceso cósmico que arranca Oak Street de sus suburbios y transporta su vecindario a un lugar desconocido, la familia Platt pronto se adaptarán a un entorno ahora irreconocible."
+      "runtime": "157 min",
+      "rating": 6.9,
+      "age_rating": "B"
     },
     {
       "id": "tt1951265",
@@ -277,7 +454,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/c03d7m2AvBrzNRhvBeoqVs9AG01.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lV1P1Q5gLDXVG1ZYCxZHStkcQC3.jpg",
-      "description": "Katniss Everdeen (Jennifer Lawrence) en el Distrito 13 tras, literalmente, destrozar los juegos para siempre. Bajo el liderazgo de la Presidenta Coin (Julianne Moore) y contando con las advertencias de los amigos en quien confía, Katniss expande sus alas al tiempo que lucha por salvar a Peeta (Josh Hutcherson) y a una "
+      "logo": "https://image.tmdb.org/t/p/w500/mQEeg4ExFeg5SQYn8OjFDkgc4Pa.png",
+      "description": "Katniss Everdeen (Jennifer Lawrence) en el Distrito 13 tras, literalmente, destrozar los juegos para siempre. Bajo el liderazgo de la Presidenta Coin (Julianne Moore) y contando con las advertencias de los amigos en quien confía, Katniss expande sus alas al tiempo que lucha por salvar a Peeta (Josh Hutcherson) y a una ",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Suspense"
+      ],
+      "runtime": "122 min",
+      "rating": 6.8,
+      "age_rating": "B"
     },
     {
       "id": "tt36586020",
@@ -292,7 +478,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/vnQtwToGRWTuHdLltq3hNdbXkii.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
-      "description": "Bela, una niña de ocho años que vive en un hogar con problemas matrimoniales, enfrenta a una entidad siniestra que sale de su armario. La presencia, a quien llama «otra mamá», se vuelve cada vez más amenazante para ella y su familia."
+      "logo": "https://image.tmdb.org/t/p/w500/ucJJl3ddTi83DqXgGEoblci3uBg.png",
+      "description": "Bela, una niña de ocho años que vive en un hogar con problemas matrimoniales, enfrenta a una entidad siniestra que sale de su armario. La presencia, a quien llama «otra mamá», se vuelve cada vez más amenazante para ella y su familia.",
+      "genres": [
+        "Terror"
+      ],
+      "runtime": "93 min",
+      "rating": 6.6,
+      "age_rating": "B"
     },
     {
       "id": "tt1951266",
@@ -308,7 +501,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/bxzZnv6zxud4uAwvzABrXHYSWBh.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qVgLMRVNB5bHU0inmRa0ueShacN.jpg",
-      "description": "Katniss Everdeen (Jennifer Lawrence) se da cuenta de que ya no sólo está en juego su supervivencia, sino también el futuro. Con Panem sumida en una guerra a gran escala, Katniss tendrá que plantar cara al presidente Snow (Donald Sutherland) en el enfrentamiento final. Katniss, acompañada por un grupo de sus mejores ami"
+      "logo": "https://image.tmdb.org/t/p/w500/vxhnQ8AisOER6bUTa4Qb3qDDXiW.png",
+      "description": "Katniss Everdeen (Jennifer Lawrence) se da cuenta de que ya no sólo está en juego su supervivencia, sino también el futuro. Con Panem sumida en una guerra a gran escala, Katniss tendrá que plantar cara al presidente Snow (Donald Sutherland) en el enfrentamiento final. Katniss, acompañada por un grupo de sus mejores ami",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "runtime": "136 min",
+      "rating": 6.9,
+      "age_rating": "B"
     },
     {
       "id": "tt34966140",
@@ -322,7 +524,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/kiagXCuuvdE28GspcvOXlfFI0J3.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-      "description": "Henry, el hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él."
+      "logo": "https://image.tmdb.org/t/p/w500/lGsvdM0z3UUmH9I6hQvCjaFZ8vJ.png",
+      "description": "Henry, el hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "runtime": "105 min",
+      "rating": 7.1,
+      "age_rating": "B"
     },
     {
       "id": "tt34206385",
@@ -335,20 +545,35 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
-      "description": "En 2006, el presentador Chris Hansen de NBC se propuso hacer historia en la televisión con el programa To Catch a Predator, convirtiendo una investigación encubierta de horario estelar en uno de los fenómenos culturales más controvertidos de la década."
+      "logo": "https://image.tmdb.org/t/p/w500/4cE5EHq7ifeBmsINDtvdwCKecNv.png",
+      "description": "En 2006, el presentador Chris Hansen de NBC se propuso hacer historia en la televisión con el programa To Catch a Predator, convirtiendo una investigación encubierta de horario estelar en uno de los fenómenos culturales más controvertidos de la década.",
+      "genres": [
+        "Suspense",
+        "Drama",
+        "Crimen"
+      ],
+      "runtime": "110 min",
+      "rating": 6.7,
+      "age_rating": "R"
     },
     {
-      "id": "tt32261958",
+      "id": "tt34890576",
       "type": "movie",
-      "title": "Verity",
+      "title": "Clayface",
       "year": 2026,
-      "tmdb_id": 1283515,
-      "alt_titles": [
-        "Verity: La sombra de un engaño"
+      "tmdb_id": 1400940,
+      "poster": "https://image.tmdb.org/t/p/w500/avCm6vJzdIz9SCIZJ2CuBupGWDQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/z2BW35kSA4QZrqs2LO5UpADoUWM.png",
+      "description": "Para mantener su relevancia como actor de películas clase B, Matt Hagen se inyecta una sustancia solo para descubrir que puede remodelar su rostro y su forma.",
+      "genres": [
+        "Terror",
+        "Suspense",
+        "Ciencia ficción"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/5j1YUuamobLACkzlkzvWfNuzFNg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
-      "description": "La escritora en apuros Lowen Ashleigh está al borde de la ruina financiera cuando acepta la oferta de su vida: ha sido contratada para completar los libros restantes de una exitosa serie que la autora de thrillers superventas, Verity Crawford, no puede terminar tras un misterioso accidente. Al llegar a la lujosa mansió"
+      "runtime": "109 min",
+      "rating": 7.4,
+      "age_rating": "C"
     },
     {
       "id": "tt37267166",
@@ -361,7 +586,57 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/yE4wXKB4KPB1Jpp3gDQz5zD1HCa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-      "description": "Sigue a un cantero jorobado que trabaja en Notre Dame en el París de 1830 y que es perseguido para experimentos médicos y por la policía, mientras intenta salvar a una bailarina de la que está enamorado en medio de una epidemia de cólera y la Revolución de Julio."
+      "logo": "https://image.tmdb.org/t/p/w500/6H619zTetfYsctOazTloRH5TxoL.png",
+      "description": "Sigue a un cantero jorobado que trabaja en Notre Dame en el París de 1830 y que es perseguido para experimentos médicos y por la policía, mientras intenta salvar a una bailarina de la que está enamorado en medio de una epidemia de cólera y la Revolución de Julio.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "106 min",
+      "rating": 6.7,
+      "age_rating": "R"
+    },
+    {
+      "id": "tt32261958",
+      "type": "movie",
+      "title": "Verity",
+      "year": 2026,
+      "tmdb_id": 1283515,
+      "alt_titles": [
+        "Verity: La sombra de un engaño"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/5j1YUuamobLACkzlkzvWfNuzFNg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hsfWhIrjietKp7FOj2xL3yAnWVC.png",
+      "description": "La escritora en apuros Lowen Ashleigh está al borde de la ruina financiera cuando acepta la oferta de su vida: ha sido contratada para completar los libros restantes de una exitosa serie que la autora de thrillers superventas, Verity Crawford, no puede terminar tras un misterioso accidente. Al llegar a la lujosa mansió",
+      "genres": [
+        "Misterio",
+        "Suspense"
+      ],
+      "runtime": "117 min",
+      "rating": 7.0,
+      "age_rating": "B-15"
+    },
+    {
+      "id": "tt31349844",
+      "type": "movie",
+      "title": "Runner",
+      "year": 2026,
+      "tmdb_id": 1377237,
+      "alt_titles": [
+        "Entrega al límite"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/gxrGVQdFmc3xxVn6UyY31ZjqM0s.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/lit9QdIoQP4eEfKmUn4APRQYCx7.png",
+      "description": "Hank es un mensajero encargado de transportar un órgano que puede salvarle la vida a un joven receptor. Pero la misión se vuelve una carrera contra el tiempo cuando un despiadado jefe del crimen hará lo que sea necesario para quedarse con él.",
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Suspense"
+      ],
+      "runtime": "97 min",
+      "rating": 8.1,
+      "age_rating": "B-15"
     },
     {
       "id": "tt21285562",
@@ -375,32 +650,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/flipeYd0sa4y4kpIc7Pn59JeBIj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
-      "description": "Tras la devastación mundial causada por una pandemia, un hombre vive una existencia solitaria en un hangar de aviones en Colorado con su perro y un hosco pistolero con quien ha entablado amistad. Cuando escucha una misteriosa transmisión por radio mientras vuela su viejo Cessna, comienza una búsqueda para descubrir el "
-    },
-    {
-      "id": "tt31349844",
-      "type": "movie",
-      "title": "Runner",
-      "year": 2026,
-      "tmdb_id": 1377237,
-      "alt_titles": [
-        "Entrega al límite"
+      "logo": "https://image.tmdb.org/t/p/w500/oixOdxzI5u9qIeCr9TF2LyCCEZV.png",
+      "description": "Tras la devastación mundial causada por una pandemia, un hombre vive una existencia solitaria en un hangar de aviones en Colorado con su perro y un hosco pistolero con quien ha entablado amistad. Cuando escucha una misteriosa transmisión por radio mientras vuela su viejo Cessna, comienza una búsqueda para descubrir el ",
+      "genres": [
+        "Acción",
+        "Suspense",
+        "Ciencia ficción"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/gxrGVQdFmc3xxVn6UyY31ZjqM0s.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
-      "description": "Hank es un mensajero encargado de transportar un órgano que puede salvarle la vida a un joven receptor. Pero la misión se vuelve una carrera contra el tiempo cuando un despiadado jefe del crimen hará lo que sea necesario para quedarse con él."
-    },
-    {
-      "id": "tt27050858",
-      "type": "movie",
-      "title": "Drishyam: The Conclusion",
-      "year": 2026,
-      "tmdb_id": 1269325,
-      "alt_titles": [
-        "दृश्यम: आखिरी हिस्सा"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/jJIFYMOA9oL9feydcl17AJXEt7a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/slSC0xYHynkHAwIdLPqfW9Blcow.jpg"
+      "runtime": "119 min",
+      "rating": 7.2,
+      "age_rating": "B-15"
     },
     {
       "id": "tt37287335",
@@ -413,20 +672,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/rmCkNtzYR2xTOO3ZXmIqB5zgYdE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-      "description": "Tras romper el misterioso \"Sauce de un Deseo\" para conquistar el corazón de la chica que le gusta, un romántico empedernido consigue exactamente lo que pedía, pero pronto descubre que algunos deseos tienen un precio oscuro y siniestro."
-    },
-    {
-      "id": "tt1756855",
-      "type": "movie",
-      "title": "Coyote vs. Acme",
-      "year": 2026,
-      "tmdb_id": 1204680,
-      "alt_titles": [
-        "Coyote vs Acme"
+      "logo": "https://image.tmdb.org/t/p/w500/yagcrMS95Zg3ybh2gTg0aspEAvz.png",
+      "description": "Tras romper el misterioso \"Sauce de un Deseo\" para conquistar el corazón de la chica que le gusta, un romántico empedernido consigue exactamente lo que pedía, pero pronto descubre que algunos deseos tienen un precio oscuro y siniestro.",
+      "genres": [
+        "Terror",
+        "Suspense"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/e4P8CIoffzsyjTm9e6U87Mng2CU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
-      "description": "Luego de que los productos Acme le fallan demasiadas veces en su tenaz búsqueda del Correcaminos, Wile E. Coyote decide contratar a un abogado especializado en vallas publicitarias para demandar a Acme Corporation."
+      "runtime": "109 min",
+      "rating": 8.2,
+      "age_rating": "C"
     },
     {
       "id": "tt2709692",
@@ -441,20 +695,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/eCHNCoat9L0Q3p4XjBQqV2Zn7Ux.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
-      "description": "Illumination y Universal Pictures presentan El Grinch, basada en el amado clásico del Dr. Seuss. El Grinch cuenta la historia de un cínico gruñón que va en una misión para robarse la Navidad, sólo para descubrir que su corazón ha cambiado gracias al generoso espíritu de una pequeña niña. Divertida, conmovedora y visual"
-    },
-    {
-      "id": "tt29256561",
-      "type": "movie",
-      "title": "The Beast",
-      "year": 2026,
-      "tmdb_id": 1185344,
-      "alt_titles": [
-        "La bestia bajo fuego"
+      "logo": "https://image.tmdb.org/t/p/w500/jzl1BrLytFdkBDlT54ZrKSsHfZw.png",
+      "description": "Illumination y Universal Pictures presentan El Grinch, basada en el amado clásico del Dr. Seuss. El Grinch cuenta la historia de un cínico gruñón que va en una misión para robarse la Navidad, sólo para descubrir que su corazón ha cambiado gracias al generoso espíritu de una pequeña niña. Divertida, conmovedora y visual",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia",
+        "Fantasía"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/31Xvjl1aYKd7sBwUmV0VJYiIly2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r5RYEmZzm1Z6imS7XfiKPnMlyc7.jpg",
-      "description": "Cuando una milicia de hostiles no identificados coordina un golpe de Estado contra Estados Unidos, el presidente debe contraatacar empleando las capacidades ofensivas —altamente clasificadas— de su limusina blindada, apodada «La Bestia»."
+      "runtime": "85 min",
+      "rating": 6.9,
+      "age_rating": "A"
     },
     {
       "id": "tt12042730",
@@ -467,8 +718,36 @@
         "Projecto Fin del Mundo"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/cWpvRQcppLnXD0Kno4OZUzkA05R.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
-      "description": "El profesor de ciencias Ryland Grace despierta en una nave espacial a años luz de su hogar sin recordar quién es ni cómo llegó allí. A medida que recupera la memoria, comienza a descubrir su misión: resolver el enigma de la misteriosa sustancia que está causando la extinción del sol."
+      "background": "https://image.tmdb.org/t/p/w1280/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/knpfBHokNXzwLNZtxeGbkI8oyF5.png",
+      "description": "El profesor de ciencias Ryland Grace despierta en una nave espacial a años luz de su hogar sin recordar quién es ni cómo llegó allí. A medida que recupera la memoria, comienza a descubrir su misión: resolver el enigma de la misteriosa sustancia que está causando la extinción del sol.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "runtime": "156 min",
+      "rating": 8.6,
+      "age_rating": "B"
+    },
+    {
+      "id": "tt27050858",
+      "type": "movie",
+      "title": "Drishyam: The Conclusion",
+      "year": 2026,
+      "tmdb_id": 1269325,
+      "alt_titles": [
+        "दृश्यम: आखिरी हिस्सा"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/jJIFYMOA9oL9feydcl17AJXEt7a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hBTaiMxMFXZuaSVaVmihrkaima6.png",
+      "genres": [
+        "Crimen",
+        "Suspense"
+      ],
+      "runtime": "148 min",
+      "rating": 7.9,
+      "age_rating": "12"
     },
     {
       "id": "tt4154796",
@@ -483,7 +762,83 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/uIPTS25whXkAAfRqptuPX4y4XiS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-      "description": "Después de los devastadores eventos de los Vengadores: Infinity War (2018), el universo está en ruinas. Con la ayuda de los aliados restantes, los Vengadores se reúnen una vez más para revertir las acciones de Thanos y restaurar el equilibrio del universo."
+      "logo": "https://image.tmdb.org/t/p/w500/pfhSNFSTFZyTgl52npRg4eszH5U.png",
+      "description": "Después de los devastadores eventos de los Vengadores: Infinity War (2018), el universo está en ruinas. Con la ayuda de los aliados restantes, los Vengadores se reúnen una vez más para revertir las acciones de Thanos y restaurar el equilibrio del universo.",
+      "genres": [
+        "Aventura",
+        "Ciencia ficción",
+        "Acción"
+      ],
+      "runtime": "180 min",
+      "rating": 8.2,
+      "age_rating": "B"
+    },
+    {
+      "id": "tt29256561",
+      "type": "movie",
+      "title": "The Beast",
+      "year": 2026,
+      "tmdb_id": 1185344,
+      "alt_titles": [
+        "La bestia bajo fuego"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/31Xvjl1aYKd7sBwUmV0VJYiIly2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r5RYEmZzm1Z6imS7XfiKPnMlyc7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8cnahr30h0364ghPi5WooumtpTe.png",
+      "description": "Cuando una milicia de hostiles no identificados coordina un golpe de Estado contra Estados Unidos, el presidente debe contraatacar empleando las capacidades ofensivas —altamente clasificadas— de su limusina blindada, apodada «La Bestia».",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "runtime": "99 min",
+      "rating": 5.2,
+      "age_rating": "R"
+    },
+    {
+      "id": "tt1756855",
+      "type": "movie",
+      "title": "Coyote vs. Acme",
+      "year": 2026,
+      "tmdb_id": 1204680,
+      "alt_titles": [
+        "Coyote vs Acme"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/e4P8CIoffzsyjTm9e6U87Mng2CU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gjfY4S1CTJuPe3BE8i3flhfQDYY.png",
+      "description": "Luego de que los productos Acme le fallan demasiadas veces en su tenaz búsqueda del Correcaminos, Wile E. Coyote decide contratar a un abogado especializado en vallas publicitarias para demandar a Acme Corporation.",
+      "genres": [
+        "Comedia",
+        "Aventura",
+        "Familia",
+        "Animación"
+      ],
+      "runtime": "103 min",
+      "rating": 8.2,
+      "age_rating": "A"
+    },
+    {
+      "id": "tt0319343",
+      "type": "movie",
+      "title": "Elf",
+      "year": 2003,
+      "tmdb_id": 10719,
+      "alt_titles": [
+        "Elf, el duende",
+        "Enchanted"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/nIFkyvrwXk4LIEGaImb0h8HumpC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fql5HO5YFe3eafqOhMWwbelWiMl.png",
+      "description": "Cuando Buddy joven cae al saco de regalo de Santa durante la Nochebuena, ha transportado atrás al Polo Norte y ha levantado como un elfo que hace el juguete por los ayudantes de Santa. Pero ya que se convierte en la adultez, no puede sacudir el fastidio sintiendo que no pertenece. Buddy jura de visitar Manhattan y enco",
+      "genres": [
+        "Comedia",
+        "Familia",
+        "Fantasía"
+      ],
+      "runtime": "97 min",
+      "rating": 6.7,
+      "age_rating": "PG"
     },
     {
       "id": "tt1160419",
@@ -498,45 +853,38 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/1Op57Khovv3ANSWn3TvhMStBboV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
-      "description": "Paul Atreides, un joven brillante y talentoso nacido en un gran destino más allá de su entendimiento, debe viajar al planeta más peligroso del universo para asegurar el futuro de su familia y de su pueblo."
-    },
-    {
-      "id": "tt0319343",
-      "type": "movie",
-      "title": "Elf",
-      "year": 2003,
-      "tmdb_id": 10719,
-      "alt_titles": [
-        "Elf, el duende",
-        "Enchanted"
+      "logo": "https://image.tmdb.org/t/p/w500/df7iykrBvhHcDE38CNXOb8WcSuP.png",
+      "description": "Paul Atreides, un joven brillante y talentoso nacido en un gran destino más allá de su entendimiento, debe viajar al planeta más peligroso del universo para asegurar el futuro de su familia y de su pueblo.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/nIFkyvrwXk4LIEGaImb0h8HumpC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-      "description": "Cuando Buddy joven cae al saco de regalo de Santa durante la Nochebuena, ha transportado atrás al Polo Norte y ha levantado como un elfo que hace el juguete por los ayudantes de Santa. Pero ya que se convierte en la adultez, no puede sacudir el fastidio sintiendo que no pertenece. Buddy jura de visitar Manhattan y enco"
+      "runtime": "155 min",
+      "rating": 7.8,
+      "age_rating": "B"
     },
     {
-      "id": "tt0104431",
+      "id": "tt14129116",
       "type": "movie",
-      "title": "Home Alone 2: Lost in New York",
-      "year": 1992,
-      "tmdb_id": 772,
-      "alt_titles": [
-        "Mi pobre angelito 2: Perdido en Nueva York",
-        "Home Alone II: Lost In New York"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/48Wa6L2QzY47nWqtRCgiqYlecc9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-      "description": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido."
-    },
-    {
-      "id": "tt34890576",
-      "type": "movie",
-      "title": "Clayface",
+      "title": "A Talent for Murder",
       "year": 2026,
-      "tmdb_id": 1400940,
-      "poster": "https://image.tmdb.org/t/p/w500/avCm6vJzdIz9SCIZJ2CuBupGWDQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-      "description": "Para mantener su relevancia como actor de películas clase B, Matt Hagen se inyecta una sustancia solo para descubrir que puede remodelar su rostro y su forma."
+      "tmdb_id": 1084409,
+      "alt_titles": [
+        "Maestros Del Crimen",
+        "Talento para matar"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mtrj1JEaLllN63oLSAXQVLCPvhB.png",
+      "description": "Un joven viaja de Nueva York a Suiza para intentar convencer a la aclamada autora de novelas de suspense Patricia Highsmith de que escriba una última entrega de su serie sobre Tom Ripley; sus esfuerzos, sin embargo, van tornándose poco a poco más siniestros.",
+      "genres": [
+        "Suspense",
+        "Drama",
+        "Crimen"
+      ],
+      "runtime": "106 min",
+      "rating": 7.2,
+      "age_rating": "R"
     },
     {
       "id": "tt40311603",
@@ -545,7 +893,15 @@
       "year": 2026,
       "tmdb_id": 1643567,
       "poster": "https://image.tmdb.org/t/p/w500/vdRbC8masrQDyhFHLOGECEMllPV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/n14MEzbFS8L9oNRSk1cq5GZO9Os.png",
+      "genres": [
+        "Fantasía",
+        "Comedia"
+      ],
+      "runtime": "93 min",
+      "rating": 7.5,
+      "age_rating": "PG"
     }
   ]
 }
