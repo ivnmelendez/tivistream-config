@@ -115,6 +115,35 @@
       "age_rating_us": "TV-14"
     },
     {
+      "id": "tt31510819",
+      "type": "series",
+      "title": "MobLand",
+      "year": 2025,
+      "tmdb_id": 247718,
+      "alt_titles": [
+        "Tierra de Mafia",
+        "Guy Ritchie's The Associate"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/s7ye2BFq4HjGMi0dGkzGu5c2fyz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/eEupFv8QIGVB7Z7a2QvECrlsvzu.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/fh6N94BUPuLPN70WpbM0OEgOJbc.png",
+      "description": "El poder está en juego cuando dos familias criminales rivales se enfrentan y arriesgan sus imperios y sus vidas. En el fuego cruzado está Harry Da Souza, un astuto \"solucionador\" que sabe dónde están las lealtades cuando las fuerzas opuestas chocan.",
+      "description_en": "Two mob families clash in a war that threatens to topple empires and lives.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "genres_en": [
+        "Crime",
+        "Drama"
+      ],
+      "runtime": "47 min",
+      "rating": 8.7,
+      "age_rating": "C",
+      "age_rating_us": "TV-MA"
+    },
+    {
       "id": "tt12324366",
       "type": "series",
       "title": "Percy Jackson and the Olympians",
@@ -149,35 +178,6 @@
       "age_rating_us": "TV-PG"
     },
     {
-      "id": "tt31510819",
-      "type": "series",
-      "title": "MobLand",
-      "year": 2025,
-      "tmdb_id": 247718,
-      "alt_titles": [
-        "Tierra de Mafia",
-        "Guy Ritchie's The Associate"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/s7ye2BFq4HjGMi0dGkzGu5c2fyz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/eEupFv8QIGVB7Z7a2QvECrlsvzu.png",
-      "logo_en": "https://image.tmdb.org/t/p/w500/fh6N94BUPuLPN70WpbM0OEgOJbc.png",
-      "description": "El poder está en juego cuando dos familias criminales rivales se enfrentan y arriesgan sus imperios y sus vidas. En el fuego cruzado está Harry Da Souza, un astuto \"solucionador\" que sabe dónde están las lealtades cuando las fuerzas opuestas chocan.",
-      "description_en": "Two mob families clash in a war that threatens to topple empires and lives.",
-      "genres": [
-        "Crimen",
-        "Drama"
-      ],
-      "genres_en": [
-        "Crime",
-        "Drama"
-      ],
-      "runtime": "47 min",
-      "rating": 8.7,
-      "age_rating": "C",
-      "age_rating_us": "TV-MA"
-    },
-    {
       "id": "tt0121955",
       "type": "series",
       "title": "South Park",
@@ -204,35 +204,6 @@
       "rating": 8.3,
       "age_rating": "C",
       "age_rating_us": "TV-Y"
-    },
-    {
-      "id": "tt7441658",
-      "type": "series",
-      "title": "Black Clover",
-      "year": 2017,
-      "tmdb_id": 73223,
-      "alt_titles": [
-        "ブラッククローバー"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
-      "description": "Asta y Yuno son dos huérfanos que fueron criados juntos desde su nacimiento en una iglesia en las afueras del Reino de Clover. En un mundo donde todos tienen poder mágico, Asta nació sin ningún tipo de poder. A diferencia de él, Yuno nació como un prodigio con inmenso poder mágico y gran talento para controlarlo. La hi",
-      "description_en": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their",
-      "genres": [
-        "Animación",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "genres_en": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "runtime": "24 min",
-      "rating": 8.5,
-      "age_rating": "B-15",
-      "age_rating_us": "TV-14"
     },
     {
       "id": "tt26598805",
@@ -293,6 +264,35 @@
       "age_rating_us": "TV-MA"
     },
     {
+      "id": "tt7441658",
+      "type": "series",
+      "title": "Black Clover",
+      "year": 2017,
+      "tmdb_id": 73223,
+      "alt_titles": [
+        "ブラッククローバー"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
+      "description": "Asta y Yuno son dos huérfanos que fueron criados juntos desde su nacimiento en una iglesia en las afueras del Reino de Clover. En un mundo donde todos tienen poder mágico, Asta nació sin ningún tipo de poder. A diferencia de él, Yuno nació como un prodigio con inmenso poder mágico y gran talento para controlarlo. La hi",
+      "description_en": "Asta and Yuno are two orphans who want the same thing: to become the Wizard King. Locked in a friendly rivalry, they work hard towards their goal. While Yuno excels at magic, Asta has a problem uncommon in this world: he has no powers! But, on the day they receive their grimoires, they surprise everyone. To reach their",
+      "genres": [
+        "Animación",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "genres_en": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "runtime": "24 min",
+      "rating": 8.5,
+      "age_rating": "B-15",
+      "age_rating_us": "TV-14"
+    },
+    {
       "id": "tt8014982",
       "type": "series",
       "title": "The Body",
@@ -317,6 +317,30 @@
       ],
       "runtime": "57 min",
       "rating": 8.0,
+      "age_rating": "C",
+      "age_rating_us": "TV-MA"
+    },
+    {
+      "id": "tt11041332",
+      "type": "series",
+      "title": "Yellowjackets",
+      "year": 2021,
+      "tmdb_id": 117488,
+      "poster": "https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
+      "description": "Tras un accidente aéreo, un equipo de fútbol femenino se convierten en las (des)afortunadas supervivientes de una remota zona salvaje del norte, intentando vencer a la muerte. Pero años después, las sobrevivientes lidian el peso de sus terribles desiciones.",
+      "description_en": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving ",
+      "genres": [
+        "Drama",
+        "Misterio"
+      ],
+      "genres_en": [
+        "Drama",
+        "Mystery"
+      ],
+      "runtime": "60 min",
+      "rating": 7.4,
       "age_rating": "C",
       "age_rating_us": "TV-MA"
     },
@@ -349,81 +373,89 @@
       "age_rating_us": "TV-14"
     },
     {
-      "id": "tt11041332",
+      "id": "tt10946316",
       "type": "series",
-      "title": "Yellowjackets",
-      "year": 2021,
-      "tmdb_id": 117488,
-      "poster": "https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
-      "description": "Tras un accidente aéreo, un equipo de fútbol femenino se convierten en las (des)afortunadas supervivientes de una remota zona salvaje del norte, intentando vencer a la muerte. Pero años después, las sobrevivientes lidian el peso de sus terribles desiciones.",
-      "description_en": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving ",
+      "title": "The Institute",
+      "year": 2025,
+      "tmdb_id": 253372,
+      "alt_titles": [
+        "El instituto"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/nuJzSRiz3zEbxeRie4ldgkKMm8l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/55sfrCHp0WHxLYtcybFjNnm1qWk.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/38CZqVBXBDnGm3mYmx0o8GT4QHe.png",
+      "description": "Luke Ellis, un genio de 14 años, es secuestrado en plena noche y trasladado al Instituto, una instalación en el Maine rural que recluye a niños con habilidades psíquicas. Su directora es la Sra. Sigsby, una sádica y firme defensora de la causa que hará cualquier cosa para llevar a cabo su misión. Sigsby y Luke chocan d",
+      "description_en": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’",
       "genres": [
-        "Drama",
-        "Misterio"
+        "Misterio",
+        "Sci-Fi & Fantasy"
       ],
       "genres_en": [
-        "Drama",
-        "Mystery"
+        "Mystery",
+        "Sci-Fi & Fantasy"
       ],
-      "runtime": "60 min",
-      "rating": 7.4,
-      "age_rating": "C",
+      "runtime": "58 min",
+      "rating": 7.5,
       "age_rating_us": "TV-MA"
     },
     {
-      "id": "tt6151526",
+      "id": "tt43691353",
       "type": "series",
-      "title": "The Rainmaker",
-      "year": 2025,
-      "tmdb_id": 256711,
+      "title": "Overgeared",
+      "year": 2026,
+      "tmdb_id": 324502,
       "alt_titles": [
-        "Legítima Defensa"
+        "テムパル～アイテムの力～",
+        "Overgeared ~The Power of Items~"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/pvQt3LEajjXmpVZwrlypPcYY0yz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8ZJYKoCmRCdaMDArewEwg3Uy8Bg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/avur9Jx0zfV4X6aKBmmZQSLiQ6i.png",
-      "description": "La trama sigue a Rudy Baylor, un joven y recién graduado abogado que se enfrenta a un poderoso bufete para destapar una conspiración de negligencia médica tras la misteriosa muerte del hijo de su clienta.",
-      "description_en": "Fresh out of law school, Rudy Baylor goes head to head with courtroom lion Leo Drummond as well as his law school girlfriend, Sarah. Rudy, along with his boss, Bruiser, and her disheveled paralegal, Deck, uncovers two connected conspiracies surrounding the mysterious death of their client's son.",
+      "poster": "https://image.tmdb.org/t/p/w500/fmAQ2lOtLAoEU2p6wQ12wXbIgLM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ki2DwqPbI2LcWeOQrq7dtaDIHFB.png",
+      "description": "Olvídate de la rutina con SATISFY, el juego de realidad virtual donde ganas fama y dinero reales. A Grid jamás le sonríe la suerte, ni dentro ni fuera del juego, pero todo da un vuelco cuando una ardua misión lo convierte en el heredero de un herrero legendario. Sus estadísticas vuelven a cero, sí, pero ahora sube de n",
+      "description_en": "Escape everyday life in SATISFY, a VR game where players earn real-world fame and fortune. One player, Grid, can't seem to catch a break in the game or in real life. That all changes when a challenging quest leads him to becoming the heir to a legendary blacksmith. His stats are reset to zero, but he's leveling up and ",
       "genres": [
-        "Drama",
-        "Misterio"
+        "Animación",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
       ],
       "genres_en": [
-        "Drama",
-        "Mystery"
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
       ],
-      "runtime": "43 min",
-      "rating": 7.8,
-      "age_rating_us": "TV-14"
+      "runtime": "24 min",
+      "rating": 7.9
     },
     {
-      "id": "tt36984433",
+      "id": "tt39395275",
       "type": "series",
-      "title": "S.W.A.T. Exiles",
+      "title": "Dragon Ball Super: Beerus",
       "year": 2026,
-      "tmdb_id": 292742,
+      "tmdb_id": 312359,
       "alt_titles": [
-        "S.W.A.T. Exiles: Nueva generación",
-        "S W A T Exiles"
+        "ドラゴンボール超 ビルス",
+        "Dragon Ball Super: Beerus ENHANCED Edition"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/769W69oQiOQR4LiTjezF312GmcF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mNIc5QqjBuXHeeyj6P4WSqTCBu9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/y7jZZfVNlzunLlh7I0JOFyqukpR.png",
-      "description": "Tras el fracaso de una misión de alto perfil, Daniel \"Hondo\" Harrelson sale de su retiro forzoso para liderar una unidad experimental de SWAT de última oportunidad, compuesta por jóvenes reclutas impredecibles y sin experiencia. Hondo debe superar una brecha generacional, lidiar con personalidades contrapuestas y conve",
-      "description_en": "After a high-profile mission goes sideways, Daniel 'Hondo' Harrelson is pulled out of forced retirement to lead a last-chance experimental SWAT unit made up of untested, unpredictable young recruits. Hondo must bridge a generational divide, navigate clashing personalities, and turn a squad of outsiders into a team capa",
+      "poster": "https://image.tmdb.org/t/p/w500/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aFlyMKCE5hAR0OyUSMSbihFHgif.png",
+      "description": "Edición «mejorada» de «Dragon Ball Super» que incluye una gran cantidad de escenas nuevas y redibujadas, una narrativa reconstruida y un apartado visual actualizado para ofrecer una representación más fiel e inmersiva del manga original de Akira Toriyama.",
+      "description_en": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super.",
       "genres": [
-        "Drama",
-        "Crimen"
+        "Animación",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
       ],
       "genres_en": [
-        "Drama",
-        "Crime"
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
       ],
-      "runtime": "48 min",
-      "rating": 6.2,
-      "age_rating_us": "TV-14"
+      "runtime": "24 min",
+      "rating": 9.6,
+      "age_rating": "B",
+      "age_rating_us": "TV-PG"
     },
     {
       "id": "tt36843594",
@@ -444,60 +476,6 @@
       ],
       "runtime": "31 min",
       "rating": 6.0,
-      "age_rating_us": "TV-MA"
-    },
-    {
-      "id": "tt18332852",
-      "type": "series",
-      "title": "Outlander: Blood of My Blood",
-      "year": 2025,
-      "tmdb_id": 207484,
-      "alt_titles": [
-        "Outlander: Sangre de mi sangre"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/2vEp7mniHlKcK6LKJxCu4hOr56V.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lCnOoI8eYo6sTbnoSI2qwt2ZzVb.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1xjM0FlCjDtAc2eMbCEqzk8pXgv.png",
-      "logo_en": "https://image.tmdb.org/t/p/w500/3WqbicAKsH65x4nA02cTegs82ra.png",
-      "description": "Es una serie precuela de \"Outlander\" que explora las historias de amor de los padres de Jamie y Claire. La serie se desarrolla en dos líneas temporales: la Escocia del siglo XVIII con los padres de Jamie, Ellen MacKenzie y Brian Fraser, y la Inglaterra de la Primera Guerra Mundial con los padres de Claire, Julia Morist",
-      "description_en": "From the battlefields of World War I to the rugged Highlands of 18th century Scotland, two fated couples must defy the forces that seek to tear them apart, unfolding in surprising and unforeseen ways in this romantic saga that unfolds across time.",
-      "genres": [
-        "Drama"
-      ],
-      "genres_en": [
-        "Drama"
-      ],
-      "runtime": "55 min",
-      "rating": 8.7,
-      "age_rating_us": "TV-MA"
-    },
-    {
-      "id": "tt32375763",
-      "type": "series",
-      "title": "12 12 12",
-      "year": 2026,
-      "tmdb_id": 254630,
-      "alt_titles": [
-        "Twelve Twelve Twelve"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tjy25xpiFeo2gahl7N0hoxbRtG7.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pczEboTXvQhnOo0VCAFJrd2Y8E2.png",
-      "description": "Planificar un gran golpe lleva 12 meses y ejecutarlo 12 horas; si un ladrón no es capturado en un plazo de 12 días, ya no lo atraparán jamás. A través de tres líneas temporales trepidantes, un agente del FBI y un delincuente profesional se enfrentan en un juego mortal del gato y el ratón por toda Europa.",
-      "description_en": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "genres": [
-        "Action & Adventure",
-        "Crimen",
-        "Drama"
-      ],
-      "genres_en": [
-        "Action & Adventure",
-        "Crime",
-        "Drama"
-      ],
-      "runtime": "48 min",
-      "rating": 6.3,
-      "age_rating": "C",
       "age_rating_us": "TV-MA"
     },
     {
@@ -532,6 +510,88 @@
       "age_rating_us": "TV-14"
     },
     {
+      "id": "tt0096697",
+      "type": "series",
+      "title": "The Simpsons",
+      "year": 1989,
+      "tmdb_id": 456,
+      "alt_titles": [
+        "Los Simpson"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/mpizUstxJmMbgMwc8MDEXQ6kXTP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pVgWkfmPG26Tz30KI9JEGps2Wew.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/heDwFJx51IiBSJtjA1JYcWOXy7M.png",
+      "description": "La familia Simpson (Homero, Marge, Bart, Lisa y Maggie), y un reparto virtual de miles, viven aventuras cotidianas en Springfield, una ciudad estadounidense promedio.",
+      "description_en": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The sho",
+      "genres": [
+        "Animación",
+        "Comedia"
+      ],
+      "genres_en": [
+        "Animation",
+        "Comedy"
+      ],
+      "runtime": "21 min",
+      "rating": 8.0,
+      "age_rating": "B",
+      "age_rating_us": "TV-14"
+    },
+    {
+      "id": "tt4406178",
+      "type": "series",
+      "title": "The Gilded Age",
+      "year": 2022,
+      "tmdb_id": 81723,
+      "alt_titles": [
+        "La edad dorada"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/x8nCPbHK5Rk8iVJReal4pi82qpV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2TBuHaVDNk3NieIrBbeskgeUurx.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/aSeR1gVhhDQRPDpAu0tB44gXw79.png",
+      "description": "1882. Al morir su padre, la joven Marian Brook se muda a Nueva York, una ciudad al borde de la modernidad, donde lo viejo y lo nuevo chocan.",
+      "description_en": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering t",
+      "genres": [
+        "Drama"
+      ],
+      "genres_en": [
+        "Drama"
+      ],
+      "rating": 7.7,
+      "age_rating": "B-15",
+      "age_rating_us": "TV-MA"
+    },
+    {
+      "id": "tt32375763",
+      "type": "series",
+      "title": "12 12 12",
+      "year": 2026,
+      "tmdb_id": 254630,
+      "alt_titles": [
+        "Twelve Twelve Twelve"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tjy25xpiFeo2gahl7N0hoxbRtG7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pczEboTXvQhnOo0VCAFJrd2Y8E2.png",
+      "description": "Planificar un gran golpe lleva 12 meses y ejecutarlo 12 horas; si un ladrón no es capturado en un plazo de 12 días, ya no lo atraparán jamás. A través de tres líneas temporales trepidantes, un agente del FBI y un delincuente profesional se enfrentan en un juego mortal del gato y el ratón por toda Europa.",
+      "description_en": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "genres": [
+        "Action & Adventure",
+        "Crimen",
+        "Drama"
+      ],
+      "genres_en": [
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "runtime": "48 min",
+      "rating": 6.3,
+      "age_rating": "C",
+      "age_rating_us": "TV-MA"
+    },
+    {
       "id": "tt5875444",
       "type": "series",
       "title": "Slow Horses",
@@ -562,63 +622,29 @@
       "age_rating_us": "TV-MA"
     },
     {
-      "id": "tt26743760",
+      "id": "tt6151526",
       "type": "series",
-      "title": "The Apothecary Diaries",
-      "year": 2023,
-      "tmdb_id": 220542,
+      "title": "The Rainmaker",
+      "year": 2025,
+      "tmdb_id": 256711,
       "alt_titles": [
-        "Los diarios de la boticaria",
-        "薬屋のひとりごと",
-        "Kusuriya no Hitorigoto"
+        "Legítima Defensa"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/bxTW8dYEUZKmee3N9GY0h04039g.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oJKTo78TqipTWZEhqNPbB3KlbWG.png",
-      "logo_en": "https://image.tmdb.org/t/p/w500/6JpmIe9cJcbG6hecyN6ml8AG6RC.png",
-      "description": "Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un g",
-      "description_en": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who ",
+      "poster": "https://image.tmdb.org/t/p/w500/pvQt3LEajjXmpVZwrlypPcYY0yz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8ZJYKoCmRCdaMDArewEwg3Uy8Bg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/avur9Jx0zfV4X6aKBmmZQSLiQ6i.png",
+      "description": "La trama sigue a Rudy Baylor, un joven y recién graduado abogado que se enfrenta a un poderoso bufete para destapar una conspiración de negligencia médica tras la misteriosa muerte del hijo de su clienta.",
+      "description_en": "Fresh out of law school, Rudy Baylor goes head to head with courtroom lion Leo Drummond as well as his law school girlfriend, Sarah. Rudy, along with his boss, Bruiser, and her disheveled paralegal, Deck, uncovers two connected conspiracies surrounding the mysterious death of their client's son.",
       "genres": [
-        "Animación",
-        "Misterio",
-        "Drama"
+        "Drama",
+        "Misterio"
       ],
       "genres_en": [
-        "Animation",
-        "Mystery",
-        "Drama"
+        "Drama",
+        "Mystery"
       ],
-      "runtime": "23 min",
-      "rating": 8.7,
-      "age_rating": "B-15",
-      "age_rating_us": "TV-14"
-    },
-    {
-      "id": "tt0096697",
-      "type": "series",
-      "title": "The Simpsons",
-      "year": 1989,
-      "tmdb_id": 456,
-      "alt_titles": [
-        "Los Simpson"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/mpizUstxJmMbgMwc8MDEXQ6kXTP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pVgWkfmPG26Tz30KI9JEGps2Wew.png",
-      "logo_en": "https://image.tmdb.org/t/p/w500/heDwFJx51IiBSJtjA1JYcWOXy7M.png",
-      "description": "La familia Simpson (Homero, Marge, Bart, Lisa y Maggie), y un reparto virtual de miles, viven aventuras cotidianas en Springfield, una ciudad estadounidense promedio.",
-      "description_en": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The sho",
-      "genres": [
-        "Animación",
-        "Comedia"
-      ],
-      "genres_en": [
-        "Animation",
-        "Comedy"
-      ],
-      "runtime": "21 min",
-      "rating": 8.0,
-      "age_rating": "B",
+      "runtime": "43 min",
+      "rating": 7.8,
       "age_rating_us": "TV-14"
     },
     {
@@ -651,200 +677,6 @@
       "runtime": "54 min",
       "rating": 7.1,
       "age_rating": "C",
-      "age_rating_us": "TV-MA"
-    },
-    {
-      "id": "tt39980704",
-      "type": "series",
-      "title": "YAGA",
-      "year": 2026,
-      "tmdb_id": 314360,
-      "poster": "https://image.tmdb.org/t/p/w500/kp8xgZ8SrikHQrPn2lC3hb50KD5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mibBJAotkuVoH4vaNrHl8dfvQ5L.png",
-      "description_en": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic.",
-      "genres": [
-        "Drama",
-        "Sci-Fi & Fantasy",
-        "Misterio"
-      ],
-      "genres_en": [
-        "Drama",
-        "Sci-Fi & Fantasy",
-        "Mystery"
-      ],
-      "runtime": "32 min",
-      "rating": 6.8,
-      "age_rating_us": "TV-MA"
-    },
-    {
-      "id": "tt43613803",
-      "type": "series",
-      "title": "Fool Night",
-      "year": 2026,
-      "tmdb_id": 326247,
-      "alt_titles": [
-        "フールナイト"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png",
-      "description": "En un futuro sin sol, en el que los humanos se convierten en plantas para fabricar oxígeno, un joven desesperado se somete al cambio y termina desenterrando una conspiración.",
-      "description_en": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
-      "genres": [
-        "Animación",
-        "Drama",
-        "Sci-Fi & Fantasy",
-        "Misterio"
-      ],
-      "genres_en": [
-        "Animation",
-        "Drama",
-        "Sci-Fi & Fantasy",
-        "Mystery"
-      ],
-      "runtime": "25 min",
-      "rating": 8.7,
-      "age_rating": "C",
-      "age_rating_us": "TV-MA"
-    },
-    {
-      "id": "tt1800864",
-      "type": "series",
-      "title": "Gold Rush",
-      "year": 2010,
-      "tmdb_id": 34634,
-      "alt_titles": [
-        "La fiebre del oro",
-        "La ruta del oro con Prker Schnabel",
-        "Gold Rush: Alaska"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/f0ISRnSPbJ1H58QCUZbqgomlM6x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7phPrvswZeLQDc0n381q6xmgJGw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/n7ryjE7wM3Hya1c2Zo18NCmzvCR.png",
-      "logo_en": "https://image.tmdb.org/t/p/w500/dhoW3tgHqolJ862K0xHpaylgGYm.png",
-      "description": "Con la economía en recesión y viendo a pique sus negocios actuales, seis estadounidenses arriesgan todo y se aventuran a un área de Alaska supuestamente rico en oro.",
-      "description_en": "Follow the lives of ambitious miners as they head north in pursuit of gold. With new miners, new claims, new machines and new ways to pull gold out of the ground, the stakes are higher than ever. But will big risks lead to an even bigger pay out?",
-      "genres": [
-        "Reality"
-      ],
-      "genres_en": [
-        "Reality"
-      ],
-      "runtime": "41 min",
-      "rating": 7.2,
-      "age_rating": "AA",
-      "age_rating_us": "TV-14"
-    },
-    {
-      "id": "tt10986410",
-      "type": "series",
-      "title": "Ted Lasso",
-      "year": 2020,
-      "tmdb_id": 97546,
-      "alt_titles": [
-        "Ted Lasso: The Richmond Way"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/6YUzArR2TElmGMj1HmnnfVlgunL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nE94ejEbzNCU48bW1oju0dqBONz.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/iNudegFbTBAGBB529k7wGVivqE4.png",
-      "description": "Ted Lasso, un ingenuo entrenador de fútbol americano que decide probar suerte en un club de fútbol inglés aunque no tiene idea de ese deporte. Su inexperiencia despierta recelo y desdén entre jugadores y aficionados. Con un equipo y una ciudad que lo mira con sospecha, ¿Logrará tener éxito?",
-      "description_en": "Ted Lasso, an American football coach, moves to England when he's hired to manage a soccer team—despite having no experience. With cynical players and a doubtful town, will he get them to see the Ted Lasso Way?",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "genres_en": [
-        "Drama",
-        "Comedy"
-      ],
-      "runtime": "56 min",
-      "rating": 8.4,
-      "age_rating": "C",
-      "age_rating_us": "TV-MA"
-    },
-    {
-      "id": "tt31710249",
-      "type": "series",
-      "title": "Stick",
-      "year": 2025,
-      "tmdb_id": 248830,
-      "alt_titles": [
-        "Stick: El swing perfecto",
-        "Rambler & the Birdie Machine"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/wcXTqtk5xB7ppnAeCTaXOt0YBem.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/p2sOe4eH0tUnz4lu4c8NvAwxOV4.png",
-      "logo_en": "https://image.tmdb.org/t/p/w500/xuCl12ui7dtUkp0hN0SSqn92kPi.png",
-      "description": "Pryce Cahill estaba destinado al éxito cuando un colapso desvió su carrera. Ahora esforzándose por sobrevivir, apuesta todo para entrenar a Santi, un joven talentoso con un inmenso potencial, y así poder enderezar su vida.",
-      "description_en": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "genres_en": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": "37 min",
-      "rating": 7.3,
-      "age_rating": "B-15",
-      "age_rating_us": "TV-MA"
-    },
-    {
-      "id": "tt0413573",
-      "type": "series",
-      "title": "Grey's Anatomy",
-      "year": 2005,
-      "tmdb_id": 1416,
-      "alt_titles": [
-        "Anatomía según Grey",
-        "Greys Anatomy"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/zOHJKejyjmfu32PdMlXGZKyy3fq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/diEU9IVkTyPrSUQdBDZcpEWu3gi.png",
-      "logo_en": "https://image.tmdb.org/t/p/w500/keAZqhg9lmOHEhmG5njqIsuxf0f.png",
-      "description": "La vida de Meredith Grey no es nada fácil. Intenta tomar las riendas de su vida, aunque su trabajo sea de esos que te hacen la vida imposible. Meredith es una cirujana interna de primer año en el Hospital Grace de Seattle, el programa de prácticas más duro de la Facultad de Medicina de Harvard. Y ella lo va a comprobar",
-      "description_en": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
-      "genres": [
-        "Drama"
-      ],
-      "genres_en": [
-        "Drama"
-      ],
-      "runtime": "43 min",
-      "rating": 8.2,
-      "age_rating": "B",
-      "age_rating_us": "TV-14"
-    },
-    {
-      "id": "tt9813792",
-      "type": "series",
-      "title": "FROM",
-      "year": 2022,
-      "tmdb_id": 124364,
-      "alt_titles": [
-        "Origen"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/7H1rEGj8dAhYJKSCpud17m86Ca6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mvqhRHAzZKCVr24OIfK5LHJDSwU.png",
-      "description": "Desvela el misterio de un pueblo de pesadilla en el centro de América que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que sale",
-      "description_en": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-      "genres": [
-        "Misterio",
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "genres_en": [
-        "Mystery",
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "runtime": "49 min",
-      "rating": 8.5,
       "age_rating_us": "TV-MA"
     },
     {
@@ -905,27 +737,254 @@
       "age_rating_us": "TV-14"
     },
     {
-      "id": "tt0108778",
+      "id": "tt10986410",
       "type": "series",
-      "title": "Friends",
-      "year": 1994,
-      "tmdb_id": 1668,
-      "poster": "https://image.tmdb.org/t/p/w500/rkKCSlr8OH5tbKEdgwtzvEiemrl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yk1Xj2CdDYtRZfFIDWSvWIXU7WS.png",
-      "logo_en": "https://image.tmdb.org/t/p/w500/blVfE2u4uytU0f8yUO2XvhNSS2Y.png",
-      "description": "\"Friends\" narra las aventuras y desventuras de seis jóvenes de Nueva York. Rachel (Jennifer Aniston), Monica (Courteney Cox), Phoebe (Lisa Kudrow), Ross (David Schwimmer), Chandler (Matthew Perry) y Joey (Matt LeBlanc) forman una unida pandilla de amigos que viven en Manhattan y que suelen reunirse en sus apartamentos ",
-      "description_en": "Six young people from New York City, on their own and struggling to survive in the real world, find the companionship, comfort and support they get from each other to be the perfect antidote to the pressures of life.",
+      "title": "Ted Lasso",
+      "year": 2020,
+      "tmdb_id": 97546,
+      "alt_titles": [
+        "Ted Lasso: The Richmond Way"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/6YUzArR2TElmGMj1HmnnfVlgunL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nE94ejEbzNCU48bW1oju0dqBONz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iNudegFbTBAGBB529k7wGVivqE4.png",
+      "description": "Ted Lasso, un ingenuo entrenador de fútbol americano que decide probar suerte en un club de fútbol inglés aunque no tiene idea de ese deporte. Su inexperiencia despierta recelo y desdén entre jugadores y aficionados. Con un equipo y una ciudad que lo mira con sospecha, ¿Logrará tener éxito?",
+      "description_en": "Ted Lasso, an American football coach, moves to England when he's hired to manage a soccer team—despite having no experience. With cynical players and a doubtful town, will he get them to see the Ted Lasso Way?",
       "genres": [
+        "Drama",
         "Comedia"
       ],
       "genres_en": [
+        "Drama",
         "Comedy"
       ],
-      "runtime": "48 min",
+      "runtime": "56 min",
       "rating": 8.4,
-      "age_rating": "AA",
-      "age_rating_us": "TV-PG"
+      "age_rating": "C",
+      "age_rating_us": "TV-MA"
+    },
+    {
+      "id": "tt18332852",
+      "type": "series",
+      "title": "Outlander: Blood of My Blood",
+      "year": 2025,
+      "tmdb_id": 207484,
+      "alt_titles": [
+        "Outlander: Sangre de mi sangre"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/2vEp7mniHlKcK6LKJxCu4hOr56V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lCnOoI8eYo6sTbnoSI2qwt2ZzVb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1xjM0FlCjDtAc2eMbCEqzk8pXgv.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/3WqbicAKsH65x4nA02cTegs82ra.png",
+      "description": "Es una serie precuela de \"Outlander\" que explora las historias de amor de los padres de Jamie y Claire. La serie se desarrolla en dos líneas temporales: la Escocia del siglo XVIII con los padres de Jamie, Ellen MacKenzie y Brian Fraser, y la Inglaterra de la Primera Guerra Mundial con los padres de Claire, Julia Morist",
+      "description_en": "From the battlefields of World War I to the rugged Highlands of 18th century Scotland, two fated couples must defy the forces that seek to tear them apart, unfolding in surprising and unforeseen ways in this romantic saga that unfolds across time.",
+      "genres": [
+        "Drama"
+      ],
+      "genres_en": [
+        "Drama"
+      ],
+      "runtime": "55 min",
+      "rating": 8.7,
+      "age_rating_us": "TV-MA"
+    },
+    {
+      "id": "tt9813792",
+      "type": "series",
+      "title": "FROM",
+      "year": 2022,
+      "tmdb_id": 124364,
+      "alt_titles": [
+        "Origen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/7H1rEGj8dAhYJKSCpud17m86Ca6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mvqhRHAzZKCVr24OIfK5LHJDSwU.png",
+      "description": "Desvela el misterio de un pueblo de pesadilla en el centro de América que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que sale",
+      "description_en": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
+      "genres": [
+        "Misterio",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "genres_en": [
+        "Mystery",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "runtime": "49 min",
+      "rating": 8.5,
+      "age_rating_us": "TV-MA"
+    },
+    {
+      "id": "tt43613803",
+      "type": "series",
+      "title": "Fool Night",
+      "year": 2026,
+      "tmdb_id": 326247,
+      "alt_titles": [
+        "フールナイト"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png",
+      "description": "En un futuro sin sol, en el que los humanos se convierten en plantas para fabricar oxígeno, un joven desesperado se somete al cambio y termina desenterrando una conspiración.",
+      "description_en": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Misterio"
+      ],
+      "genres_en": [
+        "Animation",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Mystery"
+      ],
+      "runtime": "25 min",
+      "rating": 8.7,
+      "age_rating": "C",
+      "age_rating_us": "TV-MA"
+    },
+    {
+      "id": "tt26743760",
+      "type": "series",
+      "title": "The Apothecary Diaries",
+      "year": 2023,
+      "tmdb_id": 220542,
+      "alt_titles": [
+        "Los diarios de la boticaria",
+        "薬屋のひとりごと",
+        "Kusuriya no Hitorigoto"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/bxTW8dYEUZKmee3N9GY0h04039g.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/oJKTo78TqipTWZEhqNPbB3KlbWG.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/6JpmIe9cJcbG6hecyN6ml8AG6RC.png",
+      "description": "Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un g",
+      "description_en": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who ",
+      "genres": [
+        "Animación",
+        "Misterio",
+        "Drama"
+      ],
+      "genres_en": [
+        "Animation",
+        "Mystery",
+        "Drama"
+      ],
+      "runtime": "23 min",
+      "rating": 8.7,
+      "age_rating": "B-15",
+      "age_rating_us": "TV-14"
+    },
+    {
+      "id": "tt36984433",
+      "type": "series",
+      "title": "S.W.A.T. Exiles",
+      "year": 2026,
+      "tmdb_id": 292742,
+      "alt_titles": [
+        "S.W.A.T. Exiles: Nueva generación",
+        "S W A T Exiles"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/769W69oQiOQR4LiTjezF312GmcF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mNIc5QqjBuXHeeyj6P4WSqTCBu9.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/y7jZZfVNlzunLlh7I0JOFyqukpR.png",
+      "description": "Tras el fracaso de una misión de alto perfil, Daniel \"Hondo\" Harrelson sale de su retiro forzoso para liderar una unidad experimental de SWAT de última oportunidad, compuesta por jóvenes reclutas impredecibles y sin experiencia. Hondo debe superar una brecha generacional, lidiar con personalidades contrapuestas y conve",
+      "description_en": "After a high-profile mission goes sideways, Daniel 'Hondo' Harrelson is pulled out of forced retirement to lead a last-chance experimental SWAT unit made up of untested, unpredictable young recruits. Hondo must bridge a generational divide, navigate clashing personalities, and turn a squad of outsiders into a team capa",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "genres_en": [
+        "Drama",
+        "Crime"
+      ],
+      "runtime": "48 min",
+      "rating": 6.2,
+      "age_rating_us": "TV-14"
+    },
+    {
+      "id": "tt0413573",
+      "type": "series",
+      "title": "Grey's Anatomy",
+      "year": 2005,
+      "tmdb_id": 1416,
+      "alt_titles": [
+        "Anatomía según Grey",
+        "Greys Anatomy"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zOHJKejyjmfu32PdMlXGZKyy3fq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/diEU9IVkTyPrSUQdBDZcpEWu3gi.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/keAZqhg9lmOHEhmG5njqIsuxf0f.png",
+      "description": "La vida de Meredith Grey no es nada fácil. Intenta tomar las riendas de su vida, aunque su trabajo sea de esos que te hacen la vida imposible. Meredith es una cirujana interna de primer año en el Hospital Grace de Seattle, el programa de prácticas más duro de la Facultad de Medicina de Harvard. Y ella lo va a comprobar",
+      "description_en": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
+      "genres": [
+        "Drama"
+      ],
+      "genres_en": [
+        "Drama"
+      ],
+      "runtime": "43 min",
+      "rating": 8.2,
+      "age_rating": "B",
+      "age_rating_us": "TV-14"
+    },
+    {
+      "id": "tt39980704",
+      "type": "series",
+      "title": "YAGA",
+      "year": 2026,
+      "tmdb_id": 314360,
+      "poster": "https://image.tmdb.org/t/p/w500/kp8xgZ8SrikHQrPn2lC3hb50KD5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mibBJAotkuVoH4vaNrHl8dfvQ5L.png",
+      "description_en": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic.",
+      "genres": [
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Misterio"
+      ],
+      "genres_en": [
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Mystery"
+      ],
+      "runtime": "32 min",
+      "rating": 6.8,
+      "age_rating_us": "TV-MA"
+    },
+    {
+      "id": "tt31710249",
+      "type": "series",
+      "title": "Stick",
+      "year": 2025,
+      "tmdb_id": 248830,
+      "alt_titles": [
+        "Stick: El swing perfecto",
+        "Rambler & the Birdie Machine"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wcXTqtk5xB7ppnAeCTaXOt0YBem.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/p2sOe4eH0tUnz4lu4c8NvAwxOV4.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/xuCl12ui7dtUkp0hN0SSqn92kPi.png",
+      "description": "Pryce Cahill estaba destinado al éxito cuando un colapso desvió su carrera. Ahora esforzándose por sobrevivir, apuesta todo para entrenar a Santi, un joven talentoso con un inmenso potencial, y así poder enderezar su vida.",
+      "description_en": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": "37 min",
+      "rating": 7.3,
+      "age_rating": "B-15",
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt14688458",
@@ -955,6 +1014,29 @@
       "age_rating_us": "TV-MA"
     },
     {
+      "id": "tt0108778",
+      "type": "series",
+      "title": "Friends",
+      "year": 1994,
+      "tmdb_id": 1668,
+      "poster": "https://image.tmdb.org/t/p/w500/rkKCSlr8OH5tbKEdgwtzvEiemrl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yk1Xj2CdDYtRZfFIDWSvWIXU7WS.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/blVfE2u4uytU0f8yUO2XvhNSS2Y.png",
+      "description": "\"Friends\" narra las aventuras y desventuras de seis jóvenes de Nueva York. Rachel (Jennifer Aniston), Monica (Courteney Cox), Phoebe (Lisa Kudrow), Ross (David Schwimmer), Chandler (Matthew Perry) y Joey (Matt LeBlanc) forman una unida pandilla de amigos que viven en Manhattan y que suelen reunirse en sus apartamentos ",
+      "description_en": "Six young people from New York City, on their own and struggling to survive in the real world, find the companionship, comfort and support they get from each other to be the perfect antidote to the pressures of life.",
+      "genres": [
+        "Comedia"
+      ],
+      "genres_en": [
+        "Comedy"
+      ],
+      "runtime": "48 min",
+      "rating": 8.4,
+      "age_rating": "AA",
+      "age_rating_us": "TV-PG"
+    },
+    {
       "id": "tt1442437",
       "type": "series",
       "title": "Modern Family",
@@ -982,54 +1064,6 @@
       "age_rating_us": "TV-PG"
     },
     {
-      "id": "tt0898266",
-      "type": "series",
-      "title": "The Big Bang Theory",
-      "year": 2007,
-      "tmdb_id": 1418,
-      "alt_titles": [
-        "La Teoría del Big Bang"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/2bDQWCvFxRGhdvThTJvVxueEoLl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rwYvhVv0vwbulMwxOfEsuAr1JrT.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8MpmB30iIozVMw3No2YCe8r0jqL.png",
-      "logo_en": "https://image.tmdb.org/t/p/w500/krsdhZRZlwx8D31LzXTs893jvYl.png",
-      "description": "Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.",
-      "description_en": "Physicists Leonard and Sheldon find their nerd-centric social circle with pals Howard and Raj expanding when aspiring actress Penny moves in next door.",
-      "genres": [
-        "Comedia"
-      ],
-      "genres_en": [
-        "Comedy"
-      ],
-      "runtime": "22 min",
-      "rating": 7.9,
-      "age_rating": "B",
-      "age_rating_us": "TV-PG"
-    },
-    {
-      "id": "tt0239195",
-      "type": "series",
-      "title": "Survivor",
-      "year": 2000,
-      "tmdb_id": 14658,
-      "poster": "https://image.tmdb.org/t/p/w500/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1oaj0RL4cM0WuUQJUuarpVWrhb0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/rKebE7JhuVrixfQoN695u44hX5F.png",
-      "description": "Un concurso de reality show donde dieciséis o más náufragos divididos entre dos o más \"Tribus\" son llevados a un lugar remoto aislado y se ven obligados a vivir de la tierra con escasos suministros durante aproximadamente 39 días. Los desafíos físicos frecuentes se utilizan para enfrentar a las tribus entre sí para obt",
-      "description_en": "A reality show contest where sixteen or more castaways split between two or more “Tribes” are taken to a remote isolated location and are forced to live off the land with meager supplies for roughly 39 days. Frequent physical challenges are used to pit the tribes against each other for rewards, such as food or luxuries",
-      "genres": [
-        "Reality"
-      ],
-      "genres_en": [
-        "Reality"
-      ],
-      "runtime": "65 min",
-      "rating": 7.3,
-      "age_rating": "B",
-      "age_rating_us": "TV-PG"
-    },
-    {
       "id": "tt11218290",
       "type": "series",
       "title": "Sweetpea",
@@ -1054,56 +1088,30 @@
       "age_rating_us": "TV-MA"
     },
     {
-      "id": "tt4406178",
+      "id": "tt0898266",
       "type": "series",
-      "title": "The Gilded Age",
-      "year": 2022,
-      "tmdb_id": 81723,
+      "title": "The Big Bang Theory",
+      "year": 2007,
+      "tmdb_id": 1418,
       "alt_titles": [
-        "La edad dorada"
+        "La Teoría del Big Bang"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/x8nCPbHK5Rk8iVJReal4pi82qpV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2TBuHaVDNk3NieIrBbeskgeUurx.png",
-      "logo_en": "https://image.tmdb.org/t/p/w500/aSeR1gVhhDQRPDpAu0tB44gXw79.png",
-      "description": "1882. Al morir su padre, la joven Marian Brook se muda a Nueva York, una ciudad al borde de la modernidad, donde lo viejo y lo nuevo chocan.",
-      "description_en": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering t",
+      "poster": "https://image.tmdb.org/t/p/w500/2bDQWCvFxRGhdvThTJvVxueEoLl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rwYvhVv0vwbulMwxOfEsuAr1JrT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8MpmB30iIozVMw3No2YCe8r0jqL.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/krsdhZRZlwx8D31LzXTs893jvYl.png",
+      "description": "Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.",
+      "description_en": "Physicists Leonard and Sheldon find their nerd-centric social circle with pals Howard and Raj expanding when aspiring actress Penny moves in next door.",
       "genres": [
-        "Drama"
+        "Comedia"
       ],
       "genres_en": [
-        "Drama"
+        "Comedy"
       ],
-      "rating": 7.7,
-      "age_rating": "B-15",
-      "age_rating_us": "TV-MA"
-    },
-    {
-      "id": "tt10946316",
-      "type": "series",
-      "title": "The Institute",
-      "year": 2025,
-      "tmdb_id": 253372,
-      "alt_titles": [
-        "El instituto"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/nuJzSRiz3zEbxeRie4ldgkKMm8l.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/55sfrCHp0WHxLYtcybFjNnm1qWk.png",
-      "logo_en": "https://image.tmdb.org/t/p/w500/38CZqVBXBDnGm3mYmx0o8GT4QHe.png",
-      "description": "Luke Ellis, un genio de 14 años, es secuestrado en plena noche y trasladado al Instituto, una instalación en el Maine rural que recluye a niños con habilidades psíquicas. Su directora es la Sra. Sigsby, una sádica y firme defensora de la causa que hará cualquier cosa para llevar a cabo su misión. Sigsby y Luke chocan d",
-      "description_en": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’",
-      "genres": [
-        "Misterio",
-        "Sci-Fi & Fantasy"
-      ],
-      "genres_en": [
-        "Mystery",
-        "Sci-Fi & Fantasy"
-      ],
-      "runtime": "58 min",
-      "rating": 7.5,
-      "age_rating_us": "TV-MA"
+      "runtime": "22 min",
+      "rating": 7.9,
+      "age_rating": "B",
+      "age_rating_us": "TV-PG"
     }
   ]
 }
