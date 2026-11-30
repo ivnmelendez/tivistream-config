@@ -18,9 +18,13 @@
       "genres": [
         "Documental"
       ],
+      "genres_en": [
+        "Documentary"
+      ],
       "runtime": "175 min",
       "rating": 8.5,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt27419420",
@@ -37,9 +41,14 @@
         "Acción",
         "Fantasía"
       ],
+      "genres_en": [
+        "Action",
+        "Fantasy"
+      ],
       "runtime": "120 min",
       "rating": 6.4,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt33764258",
@@ -62,9 +71,15 @@
         "Acción",
         "Fantasía"
       ],
+      "genres_en": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
       "runtime": "173 min",
       "rating": 8.0,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "R"
     },
     {
       "id": "tt7526136",
@@ -86,9 +101,14 @@
         "Aventura",
         "Suspense"
       ],
+      "genres_en": [
+        "Adventure",
+        "Thriller"
+      ],
       "runtime": "101 min",
       "rating": 7.9,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt22084616",
@@ -111,9 +131,15 @@
         "Acción",
         "Aventura"
       ],
+      "genres_en": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
       "runtime": "145 min",
       "rating": 8.5,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt32213169",
@@ -133,9 +159,13 @@
       "genres": [
         "Drama"
       ],
+      "genres_en": [
+        "Drama"
+      ],
       "runtime": "107 min",
       "rating": 8.0,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt35538033",
@@ -157,9 +187,15 @@
         "Ciencia ficción",
         "Aventura"
       ],
+      "genres_en": [
+        "Horror",
+        "Science Fiction",
+        "Adventure"
+      ],
       "runtime": "94 min",
       "rating": 7.5,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt6611324",
@@ -179,6 +215,10 @@
       "genres": [
         "Romance",
         "Comedia"
+      ],
+      "genres_en": [
+        "Romance",
+        "Comedy"
       ],
       "runtime": "109 min",
       "rating": 6.8,
@@ -203,9 +243,14 @@
         "Fantasía",
         "Comedia"
       ],
+      "genres_en": [
+        "Romance",
+        "Fantasy",
+        "Comedy"
+      ],
       "runtime": "105 min",
       "rating": 7.5,
-      "age_rating": "16"
+      "age_rating": "R"
     },
     {
       "id": "tt32558705",
@@ -228,9 +273,15 @@
         "Acción",
         "Aventura"
       ],
+      "genres_en": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
       "runtime": "159 min",
       "rating": 7.7,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt36413910",
@@ -250,6 +301,10 @@
       "description_en": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
       "genres": [
         "Bélica",
+        "Drama"
+      ],
+      "genres_en": [
+        "War",
         "Drama"
       ],
       "runtime": "129 min",
@@ -277,9 +332,14 @@
         "Drama",
         "Suspense"
       ],
+      "genres_en": [
+        "Drama",
+        "Thriller"
+      ],
       "runtime": "113 min",
       "rating": 6.9,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "R"
     },
     {
       "id": "tt39316936",
@@ -300,6 +360,10 @@
       "genres": [
         "Romance",
         "Comedia"
+      ],
+      "genres_en": [
+        "Romance",
+        "Comedy"
       ],
       "runtime": "110 min",
       "rating": 6.1,
@@ -326,9 +390,15 @@
         "Comedia",
         "Aventura"
       ],
+      "genres_en": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "Adventure"
+      ],
       "runtime": "107 min",
       "rating": 7.2,
-      "age_rating": "7"
+      "age_rating": "PG"
     },
     {
       "id": "tt9213874",
@@ -347,6 +417,10 @@
       "genres": [
         "Terror",
         "Suspense"
+      ],
+      "genres_en": [
+        "Horror",
+        "Thriller"
       ],
       "runtime": "97 min",
       "rating": 7.1,
@@ -374,9 +448,16 @@
         "Acción",
         "Suspense"
       ],
+      "genres_en": [
+        "Science Fiction",
+        "Adventure",
+        "Action",
+        "Thriller"
+      ],
       "runtime": "142 min",
       "rating": 7.2,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt1951264",
@@ -399,9 +480,15 @@
         "Acción",
         "Ciencia ficción"
       ],
+      "genres_en": [
+        "Adventure",
+        "Action",
+        "Science Fiction"
+      ],
       "runtime": "146 min",
       "rating": 7.4,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt0099785",
@@ -422,9 +509,14 @@
         "Comedia",
         "Familia"
       ],
+      "genres_en": [
+        "Comedy",
+        "Family"
+      ],
       "runtime": "103 min",
       "rating": 7.5,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt27165187",
@@ -447,9 +539,15 @@
         "Misterio",
         "Suspense"
       ],
+      "genres_en": [
+        "Science Fiction",
+        "Mystery",
+        "Thriller"
+      ],
       "runtime": "100 min",
       "rating": 7.0,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt10545296",
@@ -473,9 +571,15 @@
         "Acción",
         "Aventura"
       ],
+      "genres_en": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
       "runtime": "157 min",
       "rating": 6.9,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt1951265",
@@ -500,9 +604,15 @@
         "Aventura",
         "Suspense"
       ],
+      "genres_en": [
+        "Science Fiction",
+        "Adventure",
+        "Thriller"
+      ],
       "runtime": "122 min",
       "rating": 6.8,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt36586020",
@@ -524,9 +634,13 @@
       "genres": [
         "Terror"
       ],
+      "genres_en": [
+        "Horror"
+      ],
       "runtime": "93 min",
       "rating": 6.6,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "R"
     },
     {
       "id": "tt1951266",
@@ -551,9 +665,15 @@
         "Aventura",
         "Ciencia ficción"
       ],
+      "genres_en": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
       "runtime": "136 min",
       "rating": 6.9,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt34966140",
@@ -575,9 +695,14 @@
         "Comedia",
         "Romance"
       ],
+      "genres_en": [
+        "Comedy",
+        "Romance"
+      ],
       "runtime": "105 min",
       "rating": 7.1,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt34206385",
@@ -597,6 +722,11 @@
         "Suspense",
         "Drama",
         "Crimen"
+      ],
+      "genres_en": [
+        "Thriller",
+        "Drama",
+        "Crime"
       ],
       "runtime": "110 min",
       "rating": 6.7,
@@ -618,9 +748,15 @@
         "Suspense",
         "Ciencia ficción"
       ],
+      "genres_en": [
+        "Horror",
+        "Thriller",
+        "Science Fiction"
+      ],
       "runtime": "109 min",
       "rating": 7.4,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt37267166",
@@ -638,6 +774,9 @@
       "description": "Sigue a un cantero jorobado que trabaja en Notre Dame en el París de 1830 y que es perseguido para experimentos médicos y por la policía, mientras intenta salvar a una bailarina de la que está enamorado en medio de una epidemia de cólera y la Revolución de Julio.",
       "description_en": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
       "genres": [
+        "Drama"
+      ],
+      "genres_en": [
         "Drama"
       ],
       "runtime": "106 min",
@@ -663,9 +802,14 @@
         "Misterio",
         "Suspense"
       ],
+      "genres_en": [
+        "Mystery",
+        "Thriller"
+      ],
       "runtime": "117 min",
       "rating": 7.0,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt31349844",
@@ -687,9 +831,15 @@
         "Comedia",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Comedy",
+        "Thriller"
+      ],
       "runtime": "97 min",
       "rating": 8.1,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt21285562",
@@ -712,9 +862,15 @@
         "Suspense",
         "Ciencia ficción"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller",
+        "Science Fiction"
+      ],
       "runtime": "119 min",
       "rating": 7.2,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt37287335",
@@ -735,9 +891,14 @@
         "Terror",
         "Suspense"
       ],
+      "genres_en": [
+        "Horror",
+        "Thriller"
+      ],
       "runtime": "109 min",
       "rating": 8.2,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt2709692",
@@ -762,9 +923,15 @@
         "Familia",
         "Fantasía"
       ],
+      "genres_en": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
       "runtime": "85 min",
       "rating": 6.9,
-      "age_rating": "A"
+      "age_rating": "PG"
     },
     {
       "id": "tt12042730",
@@ -786,9 +953,14 @@
         "Ciencia ficción",
         "Aventura"
       ],
+      "genres_en": [
+        "Science Fiction",
+        "Adventure"
+      ],
       "runtime": "156 min",
       "rating": 8.6,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt27050858",
@@ -807,9 +979,13 @@
         "Crimen",
         "Suspense"
       ],
+      "genres_en": [
+        "Crime",
+        "Thriller"
+      ],
       "runtime": "148 min",
-      "rating": 7.9,
-      "age_rating": "12"
+      "rating": 8.0,
+      "age_rating": "NR"
     },
     {
       "id": "tt4154796",
@@ -833,9 +1009,15 @@
         "Ciencia ficción",
         "Acción"
       ],
+      "genres_en": [
+        "Adventure",
+        "Science Fiction",
+        "Action"
+      ],
       "runtime": "180 min",
       "rating": 8.2,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt29256561",
@@ -854,6 +1036,10 @@
       "genres": [
         "Acción",
         "Suspense"
+      ],
+      "genres_en": [
+        "Action",
+        "Thriller"
       ],
       "runtime": "99 min",
       "rating": 5.2,
@@ -880,9 +1066,16 @@
         "Familia",
         "Animación"
       ],
+      "genres_en": [
+        "Comedy",
+        "Adventure",
+        "Family",
+        "Animation"
+      ],
       "runtime": "103 min",
       "rating": 8.2,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt0319343",
@@ -903,6 +1096,11 @@
         "Comedia",
         "Familia",
         "Fantasía"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family",
+        "Fantasy"
       ],
       "runtime": "97 min",
       "rating": 6.7,
@@ -929,9 +1127,14 @@
         "Ciencia ficción",
         "Aventura"
       ],
+      "genres_en": [
+        "Science Fiction",
+        "Adventure"
+      ],
       "runtime": "155 min",
       "rating": 7.8,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt14129116",
@@ -953,6 +1156,11 @@
         "Drama",
         "Crimen"
       ],
+      "genres_en": [
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
       "runtime": "106 min",
       "rating": 7.2,
       "age_rating": "R"
@@ -971,9 +1179,12 @@
         "Fantasía",
         "Comedia"
       ],
+      "genres_en": [
+        "Fantasy",
+        "Comedy"
+      ],
       "runtime": "93 min",
-      "rating": 7.5,
-      "age_rating": "PG"
+      "rating": 7.5
     }
   ]
 }
