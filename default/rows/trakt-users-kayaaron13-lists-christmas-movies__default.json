@@ -7,11 +7,21 @@
       "year": 1989,
       "tmdb_id": 5825,
       "alt_titles": [
-        "Vacaciones de navidad"
+        "Vacaciones de navidad",
+        "Vacaciones de invierno",
+        "S.O.S. Ya es Navidad",
+        "National Lampoon Christmas Vacation"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/cvqqcTyYBCADhi4LRAZ5nlIK7mx.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/klH8ti8LUaEhktnjdHb1RW8Yq6w.jpg",
-      "description": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos."
+      "logo": "https://image.tmdb.org/t/p/w500/nDjb1KSm6bHjH1Cnuv9fkXfSTVc.png",
+      "description": "Clark Griswold, movido por un generoso y sentimental espíritu navideño, quiere sorprender a toda su familia con una gran fiesta. La suerte no suele acompañarlo y esta vez no va a ser diferente... Una sucesión de disparatados desastres convertirán la esperadísima sorpresa de Clark en un verdadero caos.",
+      "genres": [
+        "Comedia"
+      ],
+      "runtime": "97 min",
+      "rating": 7.2,
+      "age_rating": "PG-13"
     },
     {
       "id": "tt0085334",
@@ -24,7 +34,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/6zQwRUJcDvLiLIrUjdTtt1WZUkJ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/feCcRTZNGUop3LnWBLTToYhd03S.jpg",
-      "description": "En los años cuarenta, un niño quiere como regalo de navidad un rifle de aire comprimido. Claro está, los padres piensan que no es una buena idea. Comedia familiar extraordinariamente popular en Estados Unidos que se basa en las historias del humorista Jean Shepherd. Calificada como divertida y conmovedora a partes igua"
+      "logo": "https://image.tmdb.org/t/p/w500/yjSKLm1V4EX1IVkXlAqUCGrJA6p.png",
+      "description": "En los años cuarenta, un niño quiere como regalo de navidad un rifle de aire comprimido. Claro está, los padres piensan que no es una buena idea. Comedia familiar extraordinariamente popular en Estados Unidos que se basa en las historias del humorista Jean Shepherd. Calificada como divertida y conmovedora a partes igua",
+      "genres": [
+        "Comedia",
+        "Familia"
+      ],
+      "runtime": "98 min",
+      "rating": 7.2,
+      "age_rating": "PG"
     },
     {
       "id": "tt2281069",
@@ -37,7 +55,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/eBm9Yi8YRxdcIg7mbOiKTdX0G28.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1fiFKpVvwnzQ1FWZvoyJkTp2XQM.jpg",
-      "description": "Ralphie arruina su auto antes de salir del estacionamiento, así que él y sus amigos consiguen trabajos para arreglar el auto antes de que su viejo se de cuenta."
+      "logo": "https://image.tmdb.org/t/p/w500/qdLFW7KdYwLU6Sux0dEjCHfYvIg.png",
+      "description": "Ralphie arruina su auto antes de salir del estacionamiento, así que él y sus amigos consiguen trabajos para arreglar el auto antes de que su viejo se de cuenta.",
+      "genres": [
+        "Comedia"
+      ],
+      "runtime": "85 min",
+      "rating": 5.3,
+      "age_rating": "PG"
     },
     {
       "id": "tt0772176",
@@ -49,14 +74,40 @@
         "Joulutarina"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/5SS6Llf8s9ltO2rxtG5KXVAAlx1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kbPpf2RYMiijrjOfOyYgpFcNE90.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/kbPpf2RYMiijrjOfOyYgpFcNE90.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fWUYiaDkCgvSoeGshSNNORnCg3N.png",
+      "genres": [
+        "Fantasía",
+        "Familia"
+      ],
+      "runtime": "83 min",
+      "rating": 7.2,
+      "age_rating": "6"
     },
     {
       "id": "tt1067106",
       "type": "movie",
       "title": "A Christmas Carol",
       "year": 2009,
-      "tmdb_id": 17979
+      "tmdb_id": 17979,
+      "alt_titles": [
+        "Los Fantasmas de Scrooge",
+        "Cuento de Navidad",
+        "A Christmas Carol: An IMAX 3D Experience"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/mXi0FdzFmsN1v1do0wZA0NLNqQh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uocpNfrP0Vvnf2UxykXuIR1HNUd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/nwdhIx7BaEAVjPUYHpTzmMHYED0.png",
+      "description": "De Walt Disney Pictures llega el mágico recuento de la adorada historia de Charles Dickens LOS FANTASMAS DE SCROOGE, la cálida aventura de alto vuelo para toda la familia protagonizada por Jim Carrey. Cuando tres fantasmas llevan al avaro Scrooge en un viaje revelador, él descubre el verdadero significado de la Navidad",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Fantasía",
+        "Drama"
+      ],
+      "runtime": "96 min",
+      "rating": 6.9,
+      "age_rating": "B"
     },
     {
       "id": "tt0038650",
@@ -65,9 +116,22 @@
       "year": 1946,
       "tmdb_id": 1585,
       "alt_titles": [
+        "¡Qué Bello es Vivir!",
         "Qué bello es vivir",
         "Its.A.Wonderful.Life.Colorized.Version"
-      ]
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/63W4MsB8e5whhPNyxhRVTzSsCje.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ceuo16lDGl8uugle3qfVuVNYgvf.png",
+      "description": "George Bailey (James Stewart) es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El día de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra",
+      "genres": [
+        "Drama",
+        "Familia",
+        "Fantasía"
+      ],
+      "runtime": "130 min",
+      "rating": 8.3,
+      "age_rating": "B-15"
     },
     {
       "id": "tt0099785",
@@ -80,7 +144,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/iruzQaa7OHmtb6qKbW278v6Ml4b.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-      "description": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de dos bribones que se proponen asaltar todas las casas cerradas de "
+      "logo": "https://image.tmdb.org/t/p/w500/5yS4TWGKVXOcpzaq55eQKDwmiVX.png",
+      "description": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de dos bribones que se proponen asaltar todas las casas cerradas de ",
+      "genres": [
+        "Comedia",
+        "Familia"
+      ],
+      "runtime": "103 min",
+      "rating": 7.5,
+      "age_rating": "A"
     },
     {
       "id": "tt0104431",
@@ -94,7 +166,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/48Wa6L2QzY47nWqtRCgiqYlecc9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-      "description": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido."
+      "logo": "https://image.tmdb.org/t/p/w500/ohoC5TdWmkUedRGElebBpYUiuyI.png",
+      "description": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
+      "genres": [
+        "Comedia",
+        "Familia",
+        "Aventura"
+      ],
+      "runtime": "121 min",
+      "rating": 6.8,
+      "age_rating": "A"
     },
     {
       "id": "tt0059026",
@@ -107,7 +188,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/9MIBIU9T12Gwc9mfo71tlvB5V7w.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ucWnzjWWWd6CmRal8J3tWz6m1A7.jpg",
-      "description": "Charlie Brown está deprimido porque piensa que la Navidad carece de sentido. Ve a Lucy y Snoopy obsesionados con regalos y decoraciones, Schroeder obsesionado con la obra de navidad, y todos los demás concentrados en las tarjetas y cartas a Santa; todo esto lo hace cuestionarse el verdadero significado de la Navidad."
+      "logo": "https://image.tmdb.org/t/p/w500/qbyZ28xkHBltJns8pJ6Yd70EatL.png",
+      "description": "Charlie Brown está deprimido porque piensa que la Navidad carece de sentido. Ve a Lucy y Snoopy obsesionados con regalos y decoraciones, Schroeder obsesionado con la obra de navidad, y todos los demás concentrados en las tarjetas y cartas a Santa; todo esto lo hace cuestionarse el verdadero significado de la Navidad.",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Comedia",
+        "Película de TV"
+      ],
+      "runtime": "25 min",
+      "rating": 7.7,
+      "age_rating": "A"
     },
     {
       "id": "tt0319343",
@@ -121,7 +212,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/nIFkyvrwXk4LIEGaImb0h8HumpC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-      "description": "Cuando Buddy joven cae al saco de regalo de Santa durante la Nochebuena, ha transportado atrás al Polo Norte y ha levantado como un elfo que hace el juguete por los ayudantes de Santa. Pero ya que se convierte en la adultez, no puede sacudir el fastidio sintiendo que no pertenece. Buddy jura de visitar Manhattan y enco"
+      "logo": "https://image.tmdb.org/t/p/w500/fql5HO5YFe3eafqOhMWwbelWiMl.png",
+      "description": "Cuando Buddy joven cae al saco de regalo de Santa durante la Nochebuena, ha transportado atrás al Polo Norte y ha levantado como un elfo que hace el juguete por los ayudantes de Santa. Pero ya que se convierte en la adultez, no puede sacudir el fastidio sintiendo que no pertenece. Buddy jura de visitar Manhattan y enco",
+      "genres": [
+        "Comedia",
+        "Familia",
+        "Fantasía"
+      ],
+      "runtime": "97 min",
+      "rating": 6.7,
+      "age_rating": "PG"
     },
     {
       "id": "tt2709692",
@@ -136,7 +236,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/eCHNCoat9L0Q3p4XjBQqV2Zn7Ux.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
-      "description": "Illumination y Universal Pictures presentan El Grinch, basada en el amado clásico del Dr. Seuss. El Grinch cuenta la historia de un cínico gruñón que va en una misión para robarse la Navidad, sólo para descubrir que su corazón ha cambiado gracias al generoso espíritu de una pequeña niña. Divertida, conmovedora y visual"
+      "logo": "https://image.tmdb.org/t/p/w500/jzl1BrLytFdkBDlT54ZrKSsHfZw.png",
+      "description": "Illumination y Universal Pictures presentan El Grinch, basada en el amado clásico del Dr. Seuss. El Grinch cuenta la historia de un cínico gruñón que va en una misión para robarse la Navidad, sólo para descubrir que su corazón ha cambiado gracias al generoso espíritu de una pequeña niña. Divertida, conmovedora y visual",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia",
+        "Fantasía"
+      ],
+      "runtime": "85 min",
+      "rating": 6.9,
+      "age_rating": "A"
     },
     {
       "id": "tt0170016",
@@ -150,7 +260,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/yCZ3xAPM5009ltBUUwPtCeWKQWy.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "description": "Dentro de un copo de nieve existe la tierra mágica de Villa Quien. En Villa Quien, viven los Quienes, que aman la Navidad, pero justo fuera de su querida villa quien vive el Grinch. El Grinch es una criatura desagradable que odia la Navidad, y trama  robarla de los Quien, a quienes igualmente aborrece. Sin embargo, una"
+      "logo": "https://image.tmdb.org/t/p/w500/87Gk6cCexvE0VVRF25ppQ2STubX.png",
+      "description": "Dentro de un copo de nieve existe la tierra mágica de Villa Quien. En Villa Quien, viven los Quienes, que aman la Navidad, pero justo fuera de su querida villa quien vive el Grinch. El Grinch es una criatura desagradable que odia la Navidad, y trama  robarla de los Quien, a quienes igualmente aborrece. Sin embargo, una",
+      "genres": [
+        "Familia",
+        "Comedia",
+        "Fantasía"
+      ],
+      "runtime": "104 min",
+      "rating": 6.8,
+      "age_rating": "A"
     },
     {
       "id": "tt0058536",
@@ -163,7 +282,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/6s0erSUB8FFIB3V9qF1CbNisH4g.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zd3p7GKopxH4rIjGoDQ1ugalUtx.jpg",
-      "description": "Considerado uno de los mejores especiales para televisión sobre navidad de la historia, esta película de animación en stop-motion narra la historia de Rudolph, un reno con la nariz roja, creado por Robert May. En 1998, se hizo un remake (en animación tradicional) dirigido por William R. Kowalchuk."
+      "logo": "https://image.tmdb.org/t/p/w500/bw7uBFF7rU9j9nbtyyLAqu41FSI.png",
+      "description": "Considerado uno de los mejores especiales para televisión sobre navidad de la historia, esta película de animación en stop-motion narra la historia de Rudolph, un reno con la nariz roja, creado por Robert May. En 1998, se hizo un remake (en animación tradicional) dirigido por William R. Kowalchuk.",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Aventura",
+        "Fantasía"
+      ],
+      "runtime": "47 min",
+      "rating": 7.4,
+      "age_rating": "G"
     },
     {
       "id": "tt0111070",
@@ -177,7 +306,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/vNvfbq2quwxVqRCqKMwkDd3Ha4w.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/p89QeYRc2u0rX0eKKU4TLJStwHO.jpg",
-      "description": "Scott Calvin es el padre divorciado de Charlie. La relación entre ellos se ha vuelto insoportable, pero en Nochebuena Santa Claus muere al caer del techo de su casa. Con la ayuda de Charlie, Scott será capaz de reemplazarle temporalmente."
+      "logo": "https://image.tmdb.org/t/p/w500/jnp4425QcVZpbm73sAsNRijvr4b.png",
+      "description": "Scott Calvin es el padre divorciado de Charlie. La relación entre ellos se ha vuelto insoportable, pero en Nochebuena Santa Claus muere al caer del techo de su casa. Con la ayuda de Charlie, Scott será capaz de reemplazarle temporalmente.",
+      "genres": [
+        "Fantasía",
+        "Drama",
+        "Comedia",
+        "Familia"
+      ],
+      "runtime": "97 min",
+      "rating": 6.5,
+      "age_rating": "APTA"
     },
     {
       "id": "tt0096061",
@@ -190,7 +329,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/imUdf26emrefm78nvVUs6FizUi3.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6Cld2xtKYfWnWK3w3gfJRRA82vd.jpg",
-      "description": "En esto moderno toman en Charles Dickens «Un Villancico», Frank Cross (Bill Murray) es un ejecutivo de televisión como un loco afortunado cuya ambición fría y la naturaleza curmudgeonly han ahuyentado el amor de su vida, Claire Phillips (Karen Allen). Pero después de despedir a un empleado, Eliot Loudermilk (Bobcat Gol"
+      "logo": "https://image.tmdb.org/t/p/w500/a4JGcWgHdcNfxshUvjDUFRZjUfT.png",
+      "description": "En esto moderno toman en Charles Dickens «Un Villancico», Frank Cross (Bill Murray) es un ejecutivo de televisión como un loco afortunado cuya ambición fría y la naturaleza curmudgeonly han ahuyentado el amor de su vida, Claire Phillips (Karen Allen). Pero después de despedir a un empleado, Eliot Loudermilk (Bobcat Gol",
+      "genres": [
+        "Fantasía",
+        "Comedia",
+        "Drama"
+      ],
+      "runtime": "101 min",
+      "rating": 6.8,
+      "age_rating": "A"
     },
     {
       "id": "tt0095016",
@@ -204,7 +352,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/2sWo0oNkEOnEHgu6xVBWlWkYNUA.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
-      "description": "En lo alto de la ciudad de Los Ángeles, un grupo terrorista se ha apoderado de un edificio, tomando a un grupo de personas como rehenes. Sólo un hombre, el policía de Nueva York John McClane, ha conseguido escapar del acoso terrorista. Aunque está solo y fuera de servicio, McClane se enfrentará a los secuestradores. Él"
+      "logo": "https://image.tmdb.org/t/p/w500/w8DyM4j0cGVfSvrDqf3AtgEkdqr.png",
+      "description": "En lo alto de la ciudad de Los Ángeles, un grupo terrorista se ha apoderado de un edificio, tomando a un grupo de personas como rehenes. Sólo un hombre, el policía de Nueva York John McClane, ha conseguido escapar del acoso terrorista. Aunque está solo y fuera de servicio, McClane se enfrentará a los secuestradores. Él",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "runtime": "132 min",
+      "rating": 7.8,
+      "age_rating": "C"
     },
     {
       "id": "tt0064349",
@@ -216,7 +372,16 @@
         "Rankin-Bass' Frosty the Snowman"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/gw7ie4W3iW8nefnZ4kuw8dgYNM2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/69HEmEIgFCo6Te8ShHcFB1ERPeF.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/69HEmEIgFCo6Te8ShHcFB1ERPeF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hXUqnYnz55nTTuadgpwWq8UqSJi.png",
+      "genres": [
+        "Familia",
+        "Animación",
+        "Película de TV"
+      ],
+      "runtime": "25 min",
+      "rating": 6.9,
+      "age_rating": "G"
     },
     {
       "id": "tt0047673",
@@ -228,9 +393,18 @@
         "Navidades blancas",
         "Irving Berlin's White Christmas"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/3RzpPE6lhiyEF0HdEkx1QOjGWOA.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/u3OCQkQauXvvkUI2QJP8RJ4I863.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uChOlEWqFwxwJ3eZP9eQj2yqczd.jpg",
-      "description": "Bob y Phil acaban de volver de la Segunda Guerra Mundial (1939-1945). Consumados cantantes y bailarines, deciden ganarse la vida haciendo números musicales. Así conocen a dos hermanas que se dedican a lo mismo. Siguiéndolas, van a parar a un hotel de Vermont, que tiene graves problemas financieros. El administrador del"
+      "logo": "https://image.tmdb.org/t/p/w500/6QkXzdRqZhFUIGWUo7sa0shjKyQ.png",
+      "description": "Bob y Phil acaban de volver de la Segunda Guerra Mundial (1939-1945). Consumados cantantes y bailarines, deciden ganarse la vida haciendo números musicales. Así conocen a dos hermanas que se dedican a lo mismo. Siguiéndolas, van a parar a un hotel de Vermont, que tiene graves problemas financieros. El administrador del",
+      "genres": [
+        "Comedia",
+        "Música",
+        "Romance"
+      ],
+      "runtime": "120 min",
+      "rating": 7.2,
+      "age_rating": "NR"
     },
     {
       "id": "tt0107688",
@@ -244,7 +418,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/6idNHT0nOD7a1ldv7vhNJFW6jl9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dSfrsjhqC6lYe7LYDYnzWeXZmEl.jpg",
-      "description": "Cansado de asustar a los humanos cada 31 de octubre con la misma vieja bolsa de trucos, Jack Skellington, el rey de Halloween Town, secuestra a Santa Claus y planea entregar cabezas encogidas y otros regalos macabros a los niños en la mañana de Navidad. Pero a medida que la Navidad se acerca, la novia de Jack, Sally, i"
+      "logo": "https://image.tmdb.org/t/p/w500/3wkTp790LofLcOfHBzjFxscsy50.png",
+      "description": "Cansado de asustar a los humanos cada 31 de octubre con la misma vieja bolsa de trucos, Jack Skellington, el rey de Halloween Town, secuestra a Santa Claus y planea entregar cabezas encogidas y otros regalos macabros a los niños en la mañana de Navidad. Pero a medida que la Navidad se acerca, la novia de Jack, Sally, i",
+      "genres": [
+        "Fantasía",
+        "Animación",
+        "Familia"
+      ],
+      "runtime": "79 min",
+      "rating": 7.9,
+      "age_rating": "A"
     },
     {
       "id": "tt0338348",
@@ -258,7 +441,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/jV3VtoGojwLHNvBEZwsqwyIuQgh.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-      "description": "En Nochebuena, un niño se embarca en una aventura mágica hacia el Polo Norte en el Expreso Polar, mientras aprende sobre la amistad, la valentía y el espíritu de la Navidad."
+      "logo": "https://image.tmdb.org/t/p/w500/5oolO5r6F0Gebkw8MR2kn4bghJu.png",
+      "description": "En Nochebuena, un niño se embarca en una aventura mágica hacia el Polo Norte en el Expreso Polar, mientras aprende sobre la amistad, la valentía y el espíritu de la Navidad.",
+      "genres": [
+        "Aventura",
+        "Animación",
+        "Familia",
+        "Fantasía"
+      ],
+      "runtime": "97 min",
+      "rating": 6.7,
+      "age_rating": "AA"
     },
     {
       "id": "tt0104940",
@@ -272,14 +465,40 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/2uhkXuYx2V8epfkoS9CzoPsFNAH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vB72692xGSputU8Dv4pvZNrdUf5.jpg",
-      "description": "El clásico 'Cuento de Navidad' de Charles Dickens brilla con humor y fantasía en las manos de los siempre divertidos Muppets. Michael Caine da vida al avaro Mr. Scrooge, en una excelente interpretación que sin embargo no se caracteriza por su buen humor. La noche de navidad los fantasmas visitan a Scrooge y lo transpor"
+      "logo": "https://image.tmdb.org/t/p/w500/stHnESdmczdULSmcm7iCP99bFUO.png",
+      "description": "El clásico 'Cuento de Navidad' de Charles Dickens brilla con humor y fantasía en las manos de los siempre divertidos Muppets. Michael Caine da vida al avaro Mr. Scrooge, en una excelente interpretación que sin embargo no se caracteriza por su buen humor. La noche de navidad los fantasmas visitan a Scrooge y lo transpor",
+      "genres": [
+        "Música",
+        "Comedia",
+        "Familia",
+        "Fantasía"
+      ],
+      "runtime": "86 min",
+      "rating": 7.5,
+      "age_rating": "APTA"
     },
     {
       "id": "tt0066327",
       "type": "movie",
       "title": "Santa Claus Is Comin' to Town",
       "year": 1970,
-      "tmdb_id": 13400
+      "tmdb_id": 13400,
+      "alt_titles": [
+        "Santa Claus is Coming to Town"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/xttCO7g5mmKTTqvaEUI721drUdk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4byysN0CjC1vabe8bSGzPZWGU8Y.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cAdmWlAzaFClD9sDe8GNJiQz3de.png",
+      "description": "Historia de Kris Kringle y de cómo llega a convertirse en el famoso Santa Claus a la vez cómo trajo la alegría a los niños de la ciudad de Sombertown.",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Fantasía",
+        "Película de TV"
+      ],
+      "runtime": "51 min",
+      "rating": 7.2,
+      "age_rating": "G"
     },
     {
       "id": "tt0087363",
@@ -289,7 +508,19 @@
       "tmdb_id": 927,
       "alt_titles": [
         "Gremlins I"
-      ]
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/gDSfs0hqAQVJ9jIHbX3AJ3StTVG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5UX6M0aEphiW6Xmy5rpYX75glbo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fbFJ5SVajGly1kCLdSjOUCM1wAA.png",
+      "description": "Rand (Hoyt Axton) es un viajante que un día regala a su hijo Billy (Zach Galligan) una tierna y extraña criatura, un mogwai. El inocente regalo, sin embargo, será el origen de toda una ola de gamberradas y fechorías en un pequeño pueblo de Estados Unidos. Todo empieza cuando son infringidas, una tras otra, las tres reg",
+      "genres": [
+        "Fantasía",
+        "Terror",
+        "Comedia"
+      ],
+      "runtime": "106 min",
+      "rating": 7.1,
+      "age_rating": "B-15"
     },
     {
       "id": "tt0116705",
@@ -302,7 +533,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/uVJkHkCfEPIuU0kK12qgpiBSisX.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rnn6sGMGPpM8VfVmCMFxsjKvz7q.jpg",
-      "description": "Howard Langston es un atareado hombre de negocios que llega tarde a la clase de karate de su hijo Jamie. Para que le perdone le promete que le regalará lo que le pida por navidad: Jamie le pide un muñeco Turboman. El problema es que el juguete es el más popular y está agotado en todas las jugueterías. Con sólo unas poc"
+      "logo": "https://image.tmdb.org/t/p/w500/e6w5jqqLYPf6vlprEeCoRgmnFVc.png",
+      "description": "Howard Langston es un atareado hombre de negocios que llega tarde a la clase de karate de su hijo Jamie. Para que le perdone le promete que le regalará lo que le pida por navidad: Jamie le pide un muñeco Turboman. El problema es que el juguete es el más popular y está agotado en todas las jugueterías. Con sólo unas poc",
+      "genres": [
+        "Familia",
+        "Aventura",
+        "Comedia"
+      ],
+      "runtime": "94 min",
+      "rating": 6.1,
+      "age_rating": "A"
     },
     {
       "id": "tt0085936",
@@ -316,7 +556,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/6Waedl5MCYlaOp0uuv4HZrvyXGj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/41ocXijKgjMS17QXydzKdwCaTsU.jpg",
-      "description": "Los clásicos personajes animados de Disney interpretan los papeles en este recuento animado de la obra maestra de Charles Dickens."
+      "logo": "https://image.tmdb.org/t/p/w500/wnjYOo2CJFa2L755is4Il77Hdsm.png",
+      "description": "Los clásicos personajes animados de Disney interpretan los papeles en este recuento animado de la obra maestra de Charles Dickens.",
+      "genres": [
+        "Familia",
+        "Animación"
+      ],
+      "runtime": "24 min",
+      "rating": 7.7,
+      "age_rating": "G"
     },
     {
       "id": "tt0307987",
@@ -330,7 +578,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/uHGy4A2z24rSmuBBKGKVrXq2hWU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tbmNzJIc7R1MuEweCOThpTzglyx.jpg",
-      "description": "Willie, un amargado y solitario alcohólico, trabaja cada temporada de Navidad en los centros comerciales disfrazado de Papá Noel junto su compañero Marcus, que hace de duende. Cada vispera de Navidad, desconectan la alarma de seguridad después de que el centro comercial cierra, y revientan la caja fuerte. En su nuevo d"
+      "logo": "https://image.tmdb.org/t/p/w500/cyBCXlKsE7CmhEJK2FCffyVQdvw.png",
+      "description": "Willie, un amargado y solitario alcohólico, trabaja cada temporada de Navidad en los centros comerciales disfrazado de Papá Noel junto su compañero Marcus, que hace de duende. Cada vispera de Navidad, desconectan la alarma de seguridad después de que el centro comercial cierra, y revientan la caja fuerte. En su nuevo d",
+      "genres": [
+        "Drama",
+        "Comedia",
+        "Crimen"
+      ],
+      "runtime": "92 min",
+      "rating": 6.6,
+      "age_rating": "R"
     },
     {
       "id": "tt0304669",
@@ -344,7 +601,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/mrq96F52yJ4L6XDLu5O7QUP7KqR.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ycQyXPqcTOgBNVDCTBTHBqsAbOk.jpg",
-      "description": "Las vacaciones comienzan el 1º de noviembre... y Santa comienza la búsqueda de la perfecta Sra. Claus. Scott Calvin ha sido Santa Claus durante los últimos ocho años y sus leales duendes lo consideran el mejor Santa de todos los tiempos. Pero Scott tiene problemas: su hijo Charlie ha caído en su lista de \"traviesos\" de"
+      "logo": "https://image.tmdb.org/t/p/w500/z9ZfrhkLzbDMytg4HxiDkxq1KWB.png",
+      "description": "Las vacaciones comienzan el 1º de noviembre... y Santa comienza la búsqueda de la perfecta Sra. Claus. Scott Calvin ha sido Santa Claus durante los últimos ocho años y sus leales duendes lo consideran el mejor Santa de todos los tiempos. Pero Scott tiene problemas: su hijo Charlie ha caído en su lista de \"traviesos\" de",
+      "genres": [
+        "Fantasía",
+        "Comedia",
+        "Familia"
+      ],
+      "runtime": "105 min",
+      "rating": 6.0,
+      "age_rating": "G"
     },
     {
       "id": "tt0110527",
@@ -357,7 +623,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/1mR1LcDKJpSeSdhxO8X26yPsJHH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/oU0lGpUukjNOgZeuIqueNM3QiBE.jpg",
-      "description": "Durante un desfile navideño organizado por los grandes almacenes Macy, el hombre que encarna a Santa Claus es sustituido por indisposición. Un anciano llamado Kris se ofrece a la señora Walker, responsable del desfile, para encarnar a Santa Claus. Después del desfile es contratado por dar a la perfección el tipo de per"
+      "logo": "https://image.tmdb.org/t/p/w500/v60kHcV2bx4Acw3xD1XjzI9qym.png",
+      "description": "Durante un desfile navideño organizado por los grandes almacenes Macy, el hombre que encarna a Santa Claus es sustituido por indisposición. Un anciano llamado Kris se ofrece a la señora Walker, responsable del desfile, para encarnar a Santa Claus. Después del desfile es contratado por dar a la perfección el tipo de per",
+      "genres": [
+        "Fantasía",
+        "Drama",
+        "Familia"
+      ],
+      "runtime": "114 min",
+      "rating": 6.8,
+      "age_rating": "A"
     },
     {
       "id": "tt0087056",
@@ -370,7 +645,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/uRTI1i5X7UfTjOu6hW4SWcwVas3.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1WQ4bHXzS7DpGppkS2PcpFvpY7T.jpg",
-      "description": "Ebenezer Scrooge es un hombre mezquino y desalmado. El día de Navidad se presentan en su casa los fantasmas de las Navidades Pasadas, Presentes y Futuras, que lo obligan a contemplar no sólo los errores que ha cometido, sino las consecuencias que su conducta tendrá en el futuro. Esa visión cambia el corazón del viejo S"
+      "logo": "https://image.tmdb.org/t/p/w500/y0uTa08INmSD0q1Vafw5V5YMjdH.png",
+      "description": "Ebenezer Scrooge es un hombre mezquino y desalmado. El día de Navidad se presentan en su casa los fantasmas de las Navidades Pasadas, Presentes y Futuras, que lo obligan a contemplar no sólo los errores que ha cometido, sino las consecuencias que su conducta tendrá en el futuro. Esa visión cambia el corazón del viejo S",
+      "genres": [
+        "Drama",
+        "Fantasía",
+        "Película de TV",
+        "Familia"
+      ],
+      "runtime": "101 min",
+      "rating": 7.5,
+      "age_rating": "PG"
     },
     {
       "id": "tt0314331",
@@ -383,7 +668,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/8QQg2jQA1zigHSrKfRoFII8aR4D.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
-      "description": "Sigue la vida de ocho parejas muy diferentes en su vida amorosa en varios cuentos vagamente interrelacionados, todos ambientados durante un mes frenético antes de la Navidad en Londres, Inglaterra."
+      "logo": "https://image.tmdb.org/t/p/w500/2XMBZCDjHRShdEhUC5btOJazCos.png",
+      "description": "Sigue la vida de ocho parejas muy diferentes en su vida amorosa en varios cuentos vagamente interrelacionados, todos ambientados durante un mes frenético antes de la Navidad en Londres, Inglaterra.",
+      "genres": [
+        "Comedia",
+        "Romance",
+        "Drama"
+      ],
+      "runtime": "135 min",
+      "rating": 7.1,
+      "age_rating": "A"
     },
     {
       "id": "tt0034862",
@@ -392,11 +686,21 @@
       "year": 1942,
       "tmdb_id": 13485,
       "alt_titles": [
-        "Quince días de placer"
+        "Quince días de placer",
+        "Irving Berlin's Holiday Inn"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/q8XTSdpiZYjQoRm8ahVxN2SZGTA.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4xM4PBZ7hCeMZAQn1pC1Baxmzaq.jpg",
-      "description": "Crosby canta (entre otras, el clásico \"White Christmas\"), Astaire baila y los dos se disputan los favores de Virginia Dale en esta comedia musical creada por Irving Berlin."
+      "logo": "https://image.tmdb.org/t/p/w500/3ih23C09aR3Jc79PXF3ZqBKQ8Rc.png",
+      "description": "Crosby canta (entre otras, el clásico \"White Christmas\"), Astaire baila y los dos se disputan los favores de Virginia Dale en esta comedia musical creada por Irving Berlin.",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": "101 min",
+      "rating": 7.0,
+      "age_rating": "NR"
     },
     {
       "id": "tt0156031",
@@ -409,7 +713,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/sDxEaJoFRHcI7kdDE5c8WSMofPi.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/moZVi1Rmo6SutEDkru3mzwzvhSt.jpg",
-      "description": "Papá Noel y su trineo se estrellan contra algunos árboles mientras intentan entregar regalos en una neblinosa Nochebuena. Rudolph se alista para dirigir el trineo y es aclamado como un héroe."
+      "description": "Papá Noel y su trineo se estrellan contra algunos árboles mientras intentan entregar regalos en una neblinosa Nochebuena. Rudolph se alista para dirigir el trineo y es aclamado como un héroe.",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Fantasía"
+      ],
+      "runtime": "8 min",
+      "rating": 6.1
     },
     {
       "id": "tt0063230",
@@ -422,7 +733,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/oqnVoHW2aCOIFVHUCSxcm1XWeh9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/i2NMcNeFNEbAeozopC6jigBG6Aq.jpg",
-      "description": "Un niño que toca el tambor huérfano que odiaba a la humanidad descubre que su vida cambia para siempre cuando conoce a tres hombres sabios en la ruta a Belén."
+      "logo": "https://image.tmdb.org/t/p/w500/6Eabmf073cDSpjWIeqNaZ93mTLg.png",
+      "description": "Un niño que toca el tambor huérfano que odiaba a la humanidad descubre que su vida cambia para siempre cuando conoce a tres hombres sabios en la ruta a Belén.",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Familia",
+        "Película de TV"
+      ],
+      "runtime": "25 min",
+      "rating": 6.6,
+      "age_rating": "NR"
     },
     {
       "id": "tt0072424",
@@ -436,7 +757,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/1eJQrImwfkzwRcsBoa429gWzO8N.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bFC1fipYNfp8s1FIVMRNPcdiesF.jpg",
-      "description": "Santa Claus se encuentra enfermo, y entre su resfriado y la falta de espíritu navideño entre las personas, hacen que que Santa decida no repartir más felicidad el día de navidad"
+      "logo": "https://image.tmdb.org/t/p/w500/A7ux1JXNZCVIoZwfQQjtkf3vjlv.png",
+      "description": "Santa Claus se encuentra enfermo, y entre su resfriado y la falta de espíritu navideño entre las personas, hacen que que Santa decida no repartir más felicidad el día de navidad",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Película de TV",
+        "Fantasía"
+      ],
+      "runtime": "51 min",
+      "rating": 7.2,
+      "age_rating": "G"
     },
     {
       "id": "tt0099487",
@@ -445,11 +776,21 @@
       "year": 1990,
       "tmdb_id": 162,
       "alt_titles": [
-        "El joven manos de tijera"
+        "El joven manos de tijera",
+        "Eduardo Manostijeras : 1990"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/2U0rM1ZEXsRQjLSMEZvJAYzyXie.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uNLIMPxknsV4n3IAEDpS1iqF5dm.jpg",
-      "description": "Un hombre artificial, que fue construido incompletamente y tiene tijeras por manos, lleva una vida solitaria. Un día, una dama de los suburbios lo conoce y lo introduce a su mundo."
+      "logo": "https://image.tmdb.org/t/p/w500/ekfdox6JukcoJeHIrKgHWLrntMl.png",
+      "description": "Un hombre artificial, que fue construido incompletamente y tiene tijeras por manos, lleva una vida solitaria. Un día, una dama de los suburbios lo conoce y lo introduce a su mundo.",
+      "genres": [
+        "Fantasía",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": "105 min",
+      "rating": 7.7,
+      "age_rating": "7"
     },
     {
       "id": "tt0099423",
@@ -464,7 +805,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/1P2RrejT3KIWhO9T3hy4VwEOPtd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cDtefl7KGnKrDziEUXetMnztvqr.jpg",
-      "description": "Es Navidad. El teniente John McLane, de la policía de Los Ángeles, espera en el aeropuerto de Dulles, Washington, la llegada de su esposa. Mientras tanto, el coronel Stuart, un militar que ha sido expulsado del Congreso, organiza cerca de este aeropuerto con otros mercenarios profesionales una base de operaciones para "
+      "logo": "https://image.tmdb.org/t/p/w500/y6KHqvFymAf4EkaojThdcsxgSrn.png",
+      "description": "Es Navidad. El teniente John McLane, de la policía de Los Ángeles, espera en el aeropuerto de Dulles, Washington, la llegada de su esposa. Mientras tanto, el coronel Stuart, un militar que ha sido expulsado del Congreso, organiza cerca de este aeropuerto con otros mercenarios profesionales una base de operaciones para ",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "runtime": "124 min",
+      "rating": 7.0,
+      "age_rating": "C"
     },
     {
       "id": "tt0141109",
@@ -477,7 +826,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/meSJ9pZllk7FK6zrjylqjUCpE0h.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kVM45FdWgirD08xJAwnRRWMC3QL.jpg",
-      "description": "Jack Frost, un cantante que se pasa la mayor parte del tiempo viajando, no puede ocuparse tanto como quisiera de su hijo Charlie. Cuando muere en un accidente de automóvil, Charlie se queda muy triste hasta que Jack regresa reencarnado en un muñeco de nieve."
+      "logo": "https://image.tmdb.org/t/p/w500/9xbme3qr3cXIWYDZWuNTFNFH21T.png",
+      "description": "Jack Frost, un cantante que se pasa la mayor parte del tiempo viajando, no puede ocuparse tanto como quisiera de su hijo Charlie. Cuando muere en un accidente de automóvil, Charlie se queda muy triste hasta que Jack regresa reencarnado en un muñeco de nieve.",
+      "genres": [
+        "Comedia",
+        "Familia",
+        "Drama",
+        "Fantasía"
+      ],
+      "runtime": "96 min",
+      "rating": 6.0,
+      "age_rating": "PG"
     },
     {
       "id": "tt0093409",
@@ -490,7 +849,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/oXSF4oiHwCEegf9A3gfNsNhRCCd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xinJKZQiqkdJhoYc2SXuEnhehXz.jpg",
-      "description": "Martin Riggs es un policía de Los Ángeles con tendencias suicidas. Su compañero Roger Murtaugh es un veterano y responsable policía y padre de familia. Juntos intentan frustrar una operación de contrabando de droga. Al mismo tiempo, a pesar de sus diferentes caracteres, se harán buenos amigos"
+      "logo": "https://image.tmdb.org/t/p/w500/hRJrtGrXGwnusEw3ZefE0Ca9gWx.png",
+      "description": "Martin Riggs es un policía de Los Ángeles con tendencias suicidas. Su compañero Roger Murtaugh es un veterano y responsable policía y padre de familia. Juntos intentan frustrar una operación de contrabando de droga. Al mismo tiempo, a pesar de sus diferentes caracteres, se harán buenos amigos",
+      "genres": [
+        "Acción",
+        "Suspense",
+        "Crimen"
+      ],
+      "runtime": "110 min",
+      "rating": 7.3,
+      "age_rating": "C"
     },
     {
       "id": "tt0762121",
@@ -499,11 +867,19 @@
       "year": 2006,
       "tmdb_id": 2447,
       "alt_titles": [
-        "Jesús, el nacimiento"
+        "Jesús, el nacimiento",
+        "Nativity"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/pxxhEksvvEQt19BEiPcNs957865.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/buPWX4RYKQ7L2vHYRQZ52dMMj37.jpg",
-      "description": "Historia de una joven llamada María y del designio divino que cambió para siempre su vida y la historia de la humanidad. Relata su vida en Nazaret, su compromiso con su esposo José, la visita del Ángel Gabriel, un embarazo milagroso y el arduo camino al que ella y José tuvieron que hacer frente desde Nazaret hasta Belé"
+      "logo": "https://image.tmdb.org/t/p/w500/jTICqn6w1eZ01oDD36qF4fqav5m.png",
+      "description": "Historia de una joven llamada María y del designio divino que cambió para siempre su vida y la historia de la humanidad. Relata su vida en Nazaret, su compromiso con su esposo José, la visita del Ángel Gabriel, un embarazo milagroso y el arduo camino al que ella y José tuvieron que hacer frente desde Nazaret hasta Belé",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "101 min",
+      "rating": 7.0,
+      "age_rating": "PG"
     },
     {
       "id": "tt0029992",
@@ -517,7 +893,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/cvr7x3CjBMsHv2GptR0tcFddMSa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1e3nb2OYeLIXQ9yYdLb9NZVQmyv.jpg",
-      "description": "Ebenezer Scrooge, el hombre más avaro de la ciudad, tiene prácticamente esclavizado a su empleado el señor Cratchit. Una noche se le aparece el espíritu de un antiguo socio, al que seguirán los fantasmas de las Navidades pasadas, presentes y futuras. Adaptación del popular cuento \"A Christmas Carol\", del escritor inglé"
+      "logo": "https://image.tmdb.org/t/p/w500/8Af46ucfZk82AdQwkvXZVxb6PMi.png",
+      "description": "Ebenezer Scrooge, el hombre más avaro de la ciudad, tiene prácticamente esclavizado a su empleado el señor Cratchit. Una noche se le aparece el espíritu de un antiguo socio, al que seguirán los fantasmas de las Navidades pasadas, presentes y futuras. Adaptación del popular cuento \"A Christmas Carol\", del escritor inglé",
+      "genres": [
+        "Drama",
+        "Fantasía",
+        "Familia"
+      ],
+      "runtime": "69 min",
+      "rating": 7.0,
+      "age_rating": "NR"
     }
   ]
 }
