@@ -10,6 +10,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xrnSOdILRxW10kORaO0ynlEV4mm.png",
       "description": "Cora, una fugitiva convertida en Blade Runner, se asocia con Olwen, una replicante moribunda, para cazar a un fugitivo en un Los Ángeles renacido. Juntos descubren una verdad que amenaza con destruir su frágil ciudad.",
+      "description_en": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their ",
       "genres": [
         "Sci-Fi & Fantasy",
         "Drama"
@@ -27,6 +28,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/apHJDHRa0LMtZlcMvKK74InRMfc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/voT8stLPjCtJxZzytBlhcNezE5J.png",
       "description": "Sigue a cuatro mujeres que trabajan en una excavación arqueológica en Grecia. Cuando el equipo descubre un secreto enterrado hace mucho tiempo, con el potencial de reescribir la historia, se ven envueltas en una conspiración internacional de gran envergadura.",
+      "description_en": "Follow four women who work at an archeological dig in Greece. When the team uncovers a long-buried secret with the potential to rewrite history, they find themselves at the center of a high-stakes international conspiracy.",
       "genres": [
         "Comedia"
       ],
@@ -42,6 +44,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yHXSFo0IIJh75JMFNoZwCwIHrIK.png",
+      "description_en": "An accident, a deadly fight or an elaborate cover-up? This true-crime series digs into the murder trials of Karen Read that sparked viral conspiracies.",
       "genres": [
         "Crimen",
         "Documental",
@@ -65,6 +68,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jjVu38OY11pNEHQrFNWp2kH6TX5.png",
       "description": "Dos inspectores colaboran tras una oleada de asesinatos brutales y mensajes en clave que trascienden fronteras. La verdad, sin embargo, acecha peligrosamente cerca.",
+      "description_en": "Two detectives join forces when brutal murders and cryptic messages surface across borders — but the deadly truth lurks dangerously close.",
       "genres": [
         "Crimen",
         "Misterio"
@@ -84,7 +88,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/iRFLTlydFocAEWN2yIoBWGTXyFe.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7BCVDv3HYjI4BLI3yNv2sPHONUy.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/hLfxcGSEPV8ktPUrxfPewtnKvEo.png",
       "description": "Jóvenes, idealistas y súbitamente ricos. Intentaron hacer el bien, pero sacaron lo peor del otro. Una historia de amor tóxica inspirada por un fraude real.",
+      "description_en": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde.",
       "genres": [
         "Crimen",
         "Drama"
@@ -106,6 +112,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/9ims6WUxFggBrlmgA9Rew1Co5MD.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/tyHxcXqXV8qCFRwMFoKSL1yxjN7.png",
       "description": "La historia comienza tras el brutal asesinato de cuatro niños en Polonia. El caso sitúa a la comandante e investigadora principal Anna Berz y a la psiquiatra Agnieszka Grabska ante la misión de evaluar la salud mental del principal sospechoso, Mariusz Trynkiewicz. Bajo presión, ambas toman una decisión profesional que ",
+      "description_en": "When the case of a child serial killer resurfaces after 25 years as an unresolved legal and social problem, two former friends are forced to confront the choices that broke their friendship and shaped their lives.",
       "genres": [
         "Crimen",
         "Drama"
@@ -122,7 +129,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/yLgl70D5Up0MlvBWP2MJTLAbFAF.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/o8wVY0c4v54KsFQ5IdU2uvOves1.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zTHbENwiYgHlBDJiKKELHMnWceC.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/3H0qNU2GN1OqE5zbn84fUvUqVhC.png",
       "description": "Inspirada en hechos reales, sigue la transformación de Aníbal Gordon (Rodrigo de la Serna), un delincuente común que, sin dejar de delinquir, se convirtió en un implacable agente paraestatal en el marco de la violencia política de la década de los setenta en Argentina.",
+      "description_en": "Aníbal Gordon rises from a small-time thief to a convicted murderer in Argentina during the '70s.",
       "genres": [
         "Drama",
         "Crimen"
@@ -139,6 +148,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/kkLUPFqwi1qBZZg8msPgApv1LM9.png",
+      "description_en": "East Berlin, 1982. Marta, 24, is a deep cover agent for MI6. Surrounded by enemies and constantly under threat of her cover being blown, she tries her hardest to avoid detection by Friedrich Bauman, the new Head of Counter Espionage for the Stasi. Finding herself caught between Friedrich and the reckless, arrogant (and",
       "genres": [
         "Comedia",
         "Crimen"
@@ -157,7 +167,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/pk7ewQL2vAxtit0YmDEURmAInS9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/93KTDcYWWcDmzayWig9qPKq5J9z.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/lpwCHWx1d4FiHaeYCWfEv60owAC.png",
       "description": "En el tranquilo pueblo de Pazos, Aniceto (Miguel Borines) y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo. Mientras Irene lucha por su vida en el hospital, Elías (Tristán Ulloa), un sargento de la Guardia Civil convencido de que Anicet",
+      "description_en": "In Pazos, Irene is brutally attacked, and Civil Guard sergeant Elías suspects her husband Aniceto, racing against time to uncover the truth before it’s too late.",
       "genres": [
         "Crimen",
         "Misterio",
@@ -176,6 +188,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/nDU6mUk4wVU1EkDkDvcLvT2UWdy.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ghwfKIgkBKTUBlFHzEtm04LVQgz.png",
       "description": "Las hermanas Quinn, Samantha y Charlotte (Meghann Fahy y Rose Byrne), llevan veintiocho años intentando recomponer sus vidas que quedaron destrozadas tras una noche de violencia.",
+      "description_en": "Sisters Charlotte and Samantha Quinn have spent the last twenty-eight years trying to piece together the lives that were fractured by a single night of violence. When another attack splinters the small town of Pikeville, Charlotte is the first witness on the scene. Now a lawyer like her father, she’s forced to confront",
       "genres": [
         "Drama",
         "Crimen",
@@ -197,6 +210,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/tjy25xpiFeo2gahl7N0hoxbRtG7.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pczEboTXvQhnOo0VCAFJrd2Y8E2.png",
       "description": "Planificar un gran golpe lleva 12 meses y ejecutarlo 12 horas; si un ladrón no es capturado en un plazo de 12 días, ya no lo atraparán jamás. A través de tres líneas temporales trepidantes, un agente del FBI y un delincuente profesional se enfrentan en un juego mortal del gato y el ratón por toda Europa.",
+      "description_en": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
       "genres": [
         "Action & Adventure",
         "Crimen",
@@ -217,7 +231,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/wySudlXWMJKwzdlXZIe73Rpz1Pj.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/qdMRREpBz0nTx6IxEy3U4TiHF5y.png",
       "description": "En esta pícara serie en formato de falso documental, Philomena recorre los grandes éxitos del cine y entrevista a expertos en medio de terribles confusiones.",
+      "description_en": "Philomena Cunk asks experts all of the hard-hitting questions about the history of cinema, from the invention of the camera, to the New Wave filmmakers of the 60s, right up to the entrance of CGI and what the future of AI holds. Cunk will attempt to demystify it all while sitting in lumpy seats with stale popcorn, aski",
       "genres": [
         "Comedia",
         "Documental"
@@ -237,7 +253,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/nkiJKwDncYGcR5sfTKAmWXz2mGo.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/c7PCh5wDlXODksBXElQHiotV9M5.png",
       "description": "En la noche de Halloween, un equipo de baile femenino cae en la culpa católica, deseos impíos y visiones fantasmales luego de que una iniciación se va al diablo.",
+      "description_en": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
       "genres": [
         "Misterio",
         "Drama"
@@ -258,6 +276,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/wM62vjwgxjQTlXX76xmQS1T49O2.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qgmaTE4OyoNBdyxIzxg3rnLiPZ9.png",
       "description": "Tras hallarse un cadáver en un museo romano, un experto en arte recurre a su instinto y su talento para ayudar a la policía a resolver un misterio relacionado con su pasado.",
+      "description_en": "After a body is found in a Roman museum, an art expert must apply his instincts and skills to help police solve a mystery connected to his own past.",
       "genres": [
         "Comedia",
         "Crimen"
@@ -278,6 +297,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/4GTqXYOKpd1BbDsSJoYyiM8dUv8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mAWMn48DOSq6NNCdc0VBLU4XJFd.png",
       "description": "Noviembre de 1985: el M-19 se toma el Palacio de Justicia en Bogotá, desatando una jornada de violencia que cambiará a Colombia para siempre. Entre el fuego cruzado, rehenes desesperados, un ejército implacable y una guerrilla dispuesta a perderlo todo, la nación presencia por primera vez la guerra destrozando el coraz",
+      "description_en": "Caught in the crossfire, hostages, militaries and guerrillas are swept into a tragedy that brings turmoil to Colombia.",
       "genres": [
         "Drama",
         "Crimen"
@@ -295,6 +315,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/oaWJm4brEMSWBmQIB73DFxsU683.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yIZq5hr4ztF5ntlGv1QsgwgvBfT.png",
       "description": "Loïs llega a Belrose con Max, el amor de su vida. Lane, el creador de la popular aplicación Campus Drivers, es famoso por su falta de apego. Sus caminos no estaban destinados a entrelazarse, pero hay encuentros que cambian todo y reabren viejas heridas. Cuando el amor llega inesperadamente, las certezas desaparecen.",
+      "description_en": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore.",
       "genres": [
         "Drama"
       ],
@@ -314,6 +335,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/orMW4drEq3eLZKSiF7KKUq1qhvH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yfBDoZ0WO4nTZM9hr9vJZcxmM9B.png",
+      "description_en": "Two struggling biology students, initially rivals for a scholarship, find mutual support and solace, transforming their relationship from competition to companionship.",
       "genres": [
         "Drama"
       ],
@@ -334,6 +356,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/7T59rrJSmQoJatZdq5ytboMsuLI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/lKINFJTnN78ykv91wcIwAwjBmMI.png",
       "description": "Dr. Dawid Łazarz (interpretado por Leszek Lichota), un brillante neurocirujano de una clínica privada cuya vida y carrera se hunden tras una arriesgada operación fallida. Para rehacer su vida, acepta trabajar en un hospital comarcal con menos recursos y mayor presión asistencial, enfrentándose al choque entre la medici",
+      "description_en": "After a bold but unsuccessful surgery, a talented doctor swaps a prestigious clinic for a local hospital as he tries to get his life back on track.",
       "genres": [
         "Drama"
       ],
@@ -349,6 +372,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/rKyjcuSbsDDDcIisa6cx5k5yQNa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ryBFDxselVFSGGNCNIXrc8F6XgY.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hJCaMOD67FhOGsgmnss9iaJdwnk.png",
+      "description_en": "Beth Holloway, Natalee's mother, tells the full, definitive story of the case that's haunted her for the past 20 years - from the day of Natalee's disappearance to the dramatic confession two decades later.",
       "genres": [
         "Documental"
       ],
@@ -368,7 +392,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/7cS90VaWOqQhgmsT0FYXYmIMcRp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/x4zVzZwqMkzAnA4kpgsJmdfmOTt.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/cR7DBBRMFLAwQR4A1FOMcUEe5Hp.png",
       "description": "Cuando el emperador Sovieshu se enamora de una esclava fugitiva y le pide el divorcio a su esposa, la querida emperatriz Navier, ella lo sorprende con una audaz petición: solo aceptará si le permiten casarse con Heinrey, el príncipe del Reino del Oeste.",
+      "description_en": "Beloved Empress Navier rules the Eastern Empire alongside Emperor Sovieshu. But when Sovieshu falls for a runaway slave and demands a divorce, Navier will agree on one condition: that she's given approval to remarry rival Prince Heinrey of the Western Kingdom.",
       "genres": [
         "Drama",
         "Sci-Fi & Fantasy"
@@ -386,6 +412,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/ygjcwHWhhCaNPaPP965Du7eR2gO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2QuNyg8OaRxhBs395xAn0UdcoEa.png",
       "description": "En un viejo Oeste retrofuturista plagado de forajidos, máquinas y fuerzas sobrenaturales, un padre se convierte en juez, juzgado y verdugo para proteger a su familia.",
+      "description_en": "In a steampunk West overrun by outlaws, machines and supernatural forces, a father is forced to become judge, jury and executioner to protect his family.",
       "genres": [
         "Animación",
         "Western",
@@ -408,7 +435,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/vxXNPQjCZkdTWmXZEkgxVVrftex.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gWedDgBsZkuOho2qe3q2sTQmbpO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/rg86wuCkOY2byyJhddoTfiGT6K0.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/1wVxk49iyCidvtAv86qtMNj6sN8.png",
       "description": "Agobiado por las deudas, un hombre acepta una serie de lucrativos trabajos de medio tiempo, pero sus esfuerzos por ganar dinero desatan una pesadilla.",
+      "description_en": "Drowning in debt, a young man takes lucrative part-time jobs from a mysterious agency — only to find his hustle for more money turning nightmarish.",
       "genres": [
         "Misterio",
         "Drama"
@@ -427,6 +456,7 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/6uFaEHVmoP88w0RxIOYAjWq2A7W.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/MPr8r8gdkoVDR9rQf57VORhfMQ.jpg",
+      "description_en": "The series follows the young and ambitious Henry Rinnan, and how his personal demons and narcissistic need for recognition drove him from a failed salesman to Norway’s most notorious traitor.",
       "genres": [
         "Drama"
       ],
@@ -445,7 +475,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/AzfQUkItsa8ZypO5tYKb2f0yNy.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wzbO83x1CJqhoKYciDNa3aC37qT.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/nAR7OebPspJ7TQyKal8MpD71RNd.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/gHCHx0eC1DoTho3L3yoBnf3RBp3.png",
       "description": "Durante sus vacaciones, dos parejas en crisis descubren verdades inquietantes sobre su intercambio de casas y sus anfitriones. Thriller basado en la novela de Stefan Ahnhem.",
+      "description_en": "A seemingly idyllic home swap between Sicily and Stockholm turns toxic as two wealthy couples go to extremes to protect themselves — and their secrets.",
       "genres": [
         "Drama",
         "Misterio"
@@ -466,7 +498,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/iyZbDfI9fdHXT92H475wM0d6kRm.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/614k6C9doThoMe6GyH0nTnGgLXt.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/dKJeL6j6DQJWNFs08mK92V0IPGs.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/nB5lOt3DlBdgJVziuOFCIGAkzjF.png",
       "description": "Cuando una víctima del asesino serial Jurek Walter aparece viva, el detective Jonah Lynn corre contra el tiempo para encontrar a una persona desaparecida, mientras su protegida, Saga Bauer, se infiltra para obtener respuestas del asesino.",
+      "description_en": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
       "genres": [
         "Crimen",
         "Drama",
@@ -487,7 +521,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/ugzaqDYPrlrV7NnpKrTmaB2YeGC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yiElAOM1OD09YCuCUbim4QMyvtJ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ugDvQkcBfDC3UyexA76lSpSEv5K.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/1beQmgltEXGALQj5gxJQspTP1GL.png",
       "description": "Co-fundador del Cártel de Sinaloa, socio de larga data de \"El Chapo\", y un fantasma para las autoridades durante más de tres décadas. El documental que cuenta la historia de su caída.",
+      "description_en": "Co-founder of the Sinaloa Cartel, longtime partner of \"El Chapo\", and a ghost to authorities for over three decades. The documentary that tells the story of his downfall.",
       "genres": [
         "Documental"
       ],
@@ -508,7 +544,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/2xP7n3cQ5cvHaoMqmpAKt86feBl.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gSlWzjRk1QarsB2PrJemCd88wJc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/doYguy09hxYtlWyQn79To069H6n.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/pmGWwpLDvBwIevg5HDu5G3MUC96.png",
       "description": "Desesperada por encontrar una cura para la enfermedad desconocida que afecta a su hija, la coleccionista de arte Lúcia Rossetti recurre a una sanadora espiritual. Cuando Lúcia cae víctima de una estafa, se revela una serie de secretos que entrelazan a dos familias marcadas por el amor.",
+      "description_en": "Desperate to find a cure for the unknown illness affecting her daughter, art collector Lúcia Rossetti turns to a spiritual healer. When Lúcia falls victim to a scam, a series of secrets is revealed, intertwining two families marked by love, control, resentment, and guilt.",
       "genres": [
         "Drama"
       ],
@@ -528,7 +566,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/zDSjGvywwyWUqnMIpYYwFDyA7Az.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3nJL65FgsUpmBEIMXc0kt0h5uay.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/zHtVdACVp0Skq17w1lU9BSJ7rhO.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/zVnpkk97cyRh8WBJLqHOArdQ4iW.png",
       "description": "Serie documental que narra el éxito, el activismo público y la trágica muerte de la querida estrella de «Friends» mediante testimonios de sus seres cercanos.",
+      "description_en": "Told through intimate testimonies from close family and friends, this documentary event reveals the real Matthew Perry—generous, funny, vulnerable, larger than life—and the battles he fought to become the man behind the icon. A raw record of a life lived in full, and the honesty that became his greatest legacy.",
       "genres": [
         "Documental"
       ],
@@ -548,7 +588,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/neEKHIaWcyhwuvv0HXF5Ig6RmXH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tJSM9kwCWHXgoYbrfmJ2vwiizWq.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4ixXavDLqHfiVDn26thx1SWhQl2.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/AeLoyQxyQnw2v5roiFxxvkxAJqQ.png",
       "description": "Un grupo de jóvenes intentan sacar adelante una pizzería mientras lidian con la escuela y la autoridad. Basada en la popular miniserie web.",
+      "description_en": "Teens struggle to run a local pizzeria while juggling school, a manic boss and minimum wage in this series based on the hit social media shorts.",
       "genres": [
         "Comedia"
       ],
@@ -564,6 +606,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/cWo02FdwkVsFhEoZtNUZZa7tahd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5w6OmEcNId5xtwbn8LJ4g25nEry.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/kNV6Wkljsc9Uovz18hVwkdV167N.png",
+      "description_en": "A chance encounter. An irresistible affair. Two families risk being torn apart when passion crosses a line, unleashing devastating consequences.",
       "genres": [
         "Drama"
       ],
@@ -578,6 +621,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/9ZAPU2IRSdI9xdVb42z2F1momJc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/n0RJ41WxoROYkKOdJP0NU1hEktJ.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hwMZ5PR4PLnm2pjpQs5SZLKs0fJ.png",
+      "description_en": "A mature romance about a free-spirited woman and a reserved professor who marry quickly after a brief, passionate courtship.",
       "genres": [
         "Comedia"
       ],
@@ -593,6 +637,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/kp8xgZ8SrikHQrPn2lC3hb50KD5.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mibBJAotkuVoH4vaNrHl8dfvQ5L.png",
+      "description_en": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic.",
       "genres": [
         "Drama",
         "Sci-Fi & Fantasy",
@@ -609,6 +654,7 @@
       "tmdb_id": 328674,
       "poster": "https://image.tmdb.org/t/p/w500/eAlM5vJwQs18crVjMyRt3jHmce9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4i43wR5Pabh99fQIs6oYwzjSGRp.jpg",
+      "description_en": "Set on Northumberland's coast, the series follows unlikely partners Joe Ruby, a jack-of-all-trades marked by regrets, and Oxford-educated DI Rose O'Connell, a brilliant intellectual, as they solve crimes together.",
       "genres": [
         "Misterio",
         "Crimen"
@@ -628,6 +674,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/76OXBz1TovntN6Ih9HRxWPvTGsL.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fyuUkmbcTqH0NEgywaLlsYL720K.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qP7iVBkIrw0EccVCNEWo84PTM64.png",
+      "description_en": "Desperate to sell his crumbling mansion, a fallen marquis tries to make a quick deal with a charming yet mysterious millionaire who has her own agenda.",
       "genres": [
         "Comedia",
         "Drama"
@@ -648,7 +695,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/tJUjCIscL08cVW43kCJ3MKQd8u4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7ctEWkqGMkvo5GMtOejZndTL5Ta.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fmFO0fvslUOZ9nAjxpdQqHfrLG.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/2FBXwa7AFEkCwxhLpnuBxKCNM5u.png",
       "description": "En esta comedia, Gen ―quien solía ser el actor más famoso de Japón― de repente cae en el olvido. Impulsado por la necesidad de reconocimiento, lucha por resurgir desde cero.",
+      "description_en": "Once Japan's most renowned actor, Gen is suddenly forgotten. Fueled by a need for recognition, he claws his way back from zero in this comedy.",
       "genres": [
         "Comedia",
         "Drama"
@@ -665,6 +714,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/c5nYh3atmgiUCpvVnS28lYxDopL.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/aFMyQvWsWmmLaMlf6b9RpYvSSRx.png",
+      "description_en": "After being evicted, dysfunctional besties Ethan, Abi and Sam stumble through their twenties, clinging to friendship as the world falls apart.",
       "genres": [
         "Comedia",
         "Drama"
@@ -681,6 +731,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/oW8Bz7jYpJ6Z7IktvXMym9hdgci.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/u0ySQwafNWcUswOSeHU5dGOn8sf.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/6be27XnXM6yNk63W4C4NLkYZmrS.png",
+      "description_en": "Revisits the 2017 murder of 24-year-old Sydney Loofe, who disappeared and was later found dead after going on a Tinder date with Bailey Boswell.",
       "genres": [
         "Documental",
         "Crimen"
@@ -700,7 +751,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/xuZFtTtGfDcphMDur84Cr3EKcc6.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/roUD5m2nj6k88azMFsiqBae29cr.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4HAwYxni0ZiisQXmcQRRJITyhDK.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/xqc5IeHc6TzT1uvNZ1CCNIiTeNC.png",
       "description": "Tras despertarse de un extraño accidente automovilístico, Sonny descubre que su madre ha sido sustituida por un impostor.",
+      "description_en": "After waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor.",
       "genres": [
         "Comedia",
         "Drama",
@@ -723,7 +776,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/I91Lf9144zcXXpTsKrEuGCq3nt.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/tXbtAby9cNNuGOtRXKRVQvoFQBD.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/e4PFz0r4GlFX4WOhFm0RpI9CgdM.png",
       "description": "El heredero del Grupo Taekang, Yoon Yi-jun, es el sospechoso principal de un impactante asesinato. Para descubrir la verdad, Kang Jae-hee se hace pasar por hombre para ser el secretario de Yi-jun. Cuanto más cerca están de dar con la verdad, más se acercan Yi-jun y Jae-hee. ¿Podrán Jae-hee, que esconde su identidad, y ",
+      "description_en": "Taekang Group's successor, Yoon Yi-jun, is the prime suspect of a shocking murder. To uncover the truth, Kang Jae-hee goes undercover as a male secretary to keep an eye on Yi-jun. The closer they get to what really happened, the closer Yi-jun and Jae-hee become. Will Jae-hee, who is hiding her identity, and Yi-jun, who",
       "genres": [
         "Comedia",
         "Drama",
@@ -745,6 +800,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/geSUajSeWBu14vLk0NyuR1OnrX7.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4hKl9oWlyRVJ1FHmMQPULfTAqT4.png",
       "description": "Cuatro parejas. Un juego sexy. El primer amor de Anna volvió. En una reunión, el grupo decide jugar el juego de las llaves: deben elegir una y pasar la noche con el dueño de la llave. Sin compromisos. Sin sentimientos. ¿Es posible? Confianza, celos, deseos ocultos, momentos graciosos y sexo caliente. El juego desata má",
+      "description_en": "A group of friends starts a daring game. Everyone throws their keys into a bowl—whoever picks one spends the night with the owner of that key.",
       "genres": [
         "Drama"
       ],
