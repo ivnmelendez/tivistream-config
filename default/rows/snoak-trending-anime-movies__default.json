@@ -13,7 +13,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/4TfZdXABpM0j0FIyRSUQDUXxVwV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg",
-      "description": "Durante la mudanza de su familia a los suburbios, una huraña niña de 10 años de edad deambula por un mundo gobernado por dioses, brujas y espíritus, y donde los humanos se convierten en bestias."
+      "logo": "https://image.tmdb.org/t/p/w500/2S73KeDuLJXOddfOrF4BKHjQBJd.png",
+      "description": "Durante la mudanza de su familia a los suburbios, una huraña niña de 10 años de edad deambula por un mundo gobernado por dioses, brujas y espíritus, y donde los humanos se convierten en bestias.",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Fantasía",
+        "Aventura"
+      ],
+      "runtime": "125 min",
+      "rating": 8.5,
+      "age_rating": "A"
     },
     {
       "id": "tt0095327",
@@ -27,7 +37,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/j3fQ6LePWbY41AUg4pYyNJW94Cd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aHaqZpOL7UyVu0nKqp3SMz0o2E1.jpg",
-      "description": "Centrada en la ciudad de Kōbe, Japón, narra la dura historia de dos hermanos, Seita y Setsuko, y de su lucha desesperada por sobrevivir durante los últimos meses de la Segunda Guerra Mundial."
+      "logo": "https://image.tmdb.org/t/p/w500/keWw2kCmTVa2dvQIcGwyO2RvlK.png",
+      "description": "Centrada en la ciudad de Kōbe, Japón, narra la dura historia de dos hermanos, Seita y Setsuko, y de su lucha desesperada por sobrevivir durante los últimos meses de la Segunda Guerra Mundial.",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Bélica"
+      ],
+      "runtime": "89 min",
+      "rating": 8.4,
+      "age_rating": "B"
     },
     {
       "id": "tt0347149",
@@ -41,7 +60,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/dq8l9NgP8thupFNgyPpwqEHFoJM.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nv5wwZou159v5OC61i4ElR7OqyY.jpg",
-      "description": "Sophie es una joven de 18 años que trabaja sin descanso en la tienda de sombreros de la familia. En uno de sus frecuentes paseos conoce al enigmático mago Howl, lo que despierta la ira de la Bruja Calamidad, que odia a Howl con todas sus fuerzas. Cuando Sophie vuelve a la tienda, la Bruja se hace pasar por una clienta "
+      "logo": "https://image.tmdb.org/t/p/w500/t1RgdiMy3vvwYTWrpqWPHOKeoEJ.png",
+      "description": "Sophie es una joven de 18 años que trabaja sin descanso en la tienda de sombreros de la familia. En uno de sus frecuentes paseos conoce al enigmático mago Howl, lo que despierta la ira de la Bruja Calamidad, que odia a Howl con todas sus fuerzas. Cuando Sophie vuelve a la tienda, la Bruja se hace pasar por una clienta ",
+      "genres": [
+        "Fantasía",
+        "Animación",
+        "Aventura"
+      ],
+      "runtime": "120 min",
+      "rating": 8.4,
+      "age_rating": "A"
     },
     {
       "id": "tt32820897",
@@ -57,7 +85,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/6N21gcFbhT4ocdTU4MGREAaM5Vz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1RgPyOhN4DRs225BGTlHJqCudII.jpg",
-      "description": "Tanjirō Kamado es un chico que se unió a una organización dedicada a cazar demonios después de que su hermana menor, Nezuko, fuera convertida. Mientras los miembros de la organización y los Pilares participaban en un programa de entrenamiento grupal, como preparación para la inminente batalla contra los demonios, Muzan"
+      "logo": "https://image.tmdb.org/t/p/w500/fuWeqrZWgYM21G0SimOzzgM71HG.png",
+      "description": "Tanjirō Kamado es un chico que se unió a una organización dedicada a cazar demonios después de que su hermana menor, Nezuko, fuera convertida. Mientras los miembros de la organización y los Pilares participaban en un programa de entrenamiento grupal, como preparación para la inminente batalla contra los demonios, Muzan",
+      "genres": [
+        "Animación",
+        "Acción",
+        "Fantasía"
+      ],
+      "runtime": "155 min",
+      "rating": 8.8,
+      "age_rating": "B-15"
     },
     {
       "id": "tt33175825",
@@ -71,7 +108,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/2vKweKp6Nynd4kBiKhOGyP0iSdO.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yPJyXYfDrlD7bEjAtTAQ8nqmRIf.jpg",
-      "description": "Película recopilatoria para cines de los dos últimos episodios especiales de la última temporada de \"Ataque a los Titanes\". La humanidad vivía en paz tras los enormes muros construidos para protegerse de la amenaza de unas criaturas monstruosas llamadas Titanes. Su siglo de paz se vio truncado por un ataque a su ciudad"
+      "logo": "https://image.tmdb.org/t/p/w500/kUo9QDGhr1UFTaIDNLDambmI9Sx.png",
+      "description": "Película recopilatoria para cines de los dos últimos episodios especiales de la última temporada de \"Ataque a los Titanes\". La humanidad vivía en paz tras los enormes muros construidos para protegerse de la amenaza de unas criaturas monstruosas llamadas Titanes. Su siglo de paz se vio truncado por un ataque a su ciudad",
+      "genres": [
+        "Animación",
+        "Acción",
+        "Aventura",
+        "Drama"
+      ],
+      "runtime": "145 min",
+      "rating": 8.7,
+      "age_rating": "NR"
     },
     {
       "id": "tt0119698",
@@ -85,7 +132,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/ceLYqyBe93J4lKcR1wEug3Rfkwc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gl0jzn4BupSbL2qMVeqrjKkF9Js.jpg",
-      "description": "Tras sufrir el ataque de un monstruoso jabalí maldito, el joven Ashitaka emprende el camino en busca de la cura que detenga la infección. Mientras, los humanos están acabando con los bosques y los dioses convertidos en temibles bestias hacen todo lo posible por protegerlo encabezados por Mononoke, una princesa guerrera"
+      "logo": "https://image.tmdb.org/t/p/w500/slZ0Iwg0uUaMII7nMwXajmJ2hUs.png",
+      "description": "Tras sufrir el ataque de un monstruoso jabalí maldito, el joven Ashitaka emprende el camino en busca de la cura que detenga la infección. Mientras, los humanos están acabando con los bosques y los dioses convertidos en temibles bestias hacen todo lo posible por protegerlo encabezados por Mononoke, una princesa guerrera",
+      "genres": [
+        "Aventura",
+        "Fantasía",
+        "Animación"
+      ],
+      "runtime": "134 min",
+      "rating": 8.3,
+      "age_rating": "B"
     },
     {
       "id": "tt30472557",
@@ -100,7 +156,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/mkU7l5MHNlzVQuCfOKcY2f1NFgy.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pQBjQCtldmru3EhWVH83qKfnvPL.jpg",
-      "description": "En una brutal guerra entre demonios, cazadores y enemigos secretos, una misteriosa chica llamada Reze ha entrado en el mundo de Denji, y él enfrenta su batalla más mortal hasta ahora, impulsado por el amor en un mundo donde la supervivencia no conoce reglas."
+      "logo": "https://image.tmdb.org/t/p/w500/rcOyflbOnjLLzhPNyKQSXB4CVKs.png",
+      "description": "En una brutal guerra entre demonios, cazadores y enemigos secretos, una misteriosa chica llamada Reze ha entrado en el mundo de Denji, y él enfrenta su batalla más mortal hasta ahora, impulsado por el amor en un mundo donde la supervivencia no conoce reglas.",
+      "genres": [
+        "Animación",
+        "Acción",
+        "Romance",
+        "Fantasía"
+      ],
+      "runtime": "100 min",
+      "rating": 8.6,
+      "age_rating": "B-15"
     },
     {
       "id": "tt0096283",
@@ -115,7 +181,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/uu6RaEAfkIQaolf20axWaRU4h3w.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
-      "description": "Dos chicas jóvenes, Mei y Satsuki, se mudan a una nueva casa cerca del hospital en el que se encuentra su madre. En el patio junto a la casa ,existe un gran árbol que es el hogar de tres Totoros, dioses de la selva. Poco después, reciben noticias desde el hospital de que su madre no puede venir a casa como había promet"
+      "logo": "https://image.tmdb.org/t/p/w500/9EZz40J9JOWJnWK1cGG7uCNEW8s.png",
+      "description": "Dos chicas jóvenes, Mei y Satsuki, se mudan a una nueva casa cerca del hospital en el que se encuentra su madre. En el patio junto a la casa ,existe un gran árbol que es el hogar de tres Totoros, dioses de la selva. Poco después, reciben noticias desde el hospital de que su madre no puede venir a casa como había promet",
+      "genres": [
+        "Fantasía",
+        "Animación",
+        "Familia"
+      ],
+      "runtime": "86 min",
+      "rating": 8.1,
+      "age_rating": "A"
     },
     {
       "id": "tt5323662",
@@ -130,7 +205,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/hGQnljXpDGI429SC39LohaQBHhf.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5lAMQMWpXMsirvtLLvW7cJgEPkU.jpg",
-      "description": "‘A Silent Voice’ es una película de anime nipón centrada en una pequeña llamada Nishimiya Shoko, una escolar con un serio problema de audición. Cuando Shoko decide mudarse de instituto, padecerá acoso escolar por la parte de sus compañeros de clase, en especial de una parte de Ishida Shouya."
+      "logo": "https://image.tmdb.org/t/p/w500/zMNp9dRCMMyLmsQt7R36wQb5joE.png",
+      "description": "‘A Silent Voice’ es una película de anime nipón centrada en una pequeña llamada Nishimiya Shoko, una escolar con un serio problema de audición. Cuando Shoko decide mudarse de instituto, padecerá acoso escolar por la parte de sus compañeros de clase, en especial de una parte de Ishida Shouya.",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": "130 min",
+      "rating": 8.4,
+      "age_rating": "12"
     },
     {
       "id": "tt0156887",
@@ -143,7 +227,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/kk8p22JheV6MB0fBXOOUgZK9UWQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mHG7dpLb0ZScSY3LpP443IHRmjy.jpg",
-      "description": "La estrella emergente del pop, Mima, deja de cantar para dedicarse a la actuación. Tras aceptar un papel en una popular serie de detectives, sus contactos y colaboradores comienzan a aparecer asesinados."
+      "logo": "https://image.tmdb.org/t/p/w500/q0oM3cpTHTEnkdtxK5RjAWcY2AU.png",
+      "description": "La estrella emergente del pop, Mima, deja de cantar para dedicarse a la actuación. Tras aceptar un papel en una popular serie de detectives, sus contactos y colaboradores comienzan a aparecer asesinados.",
+      "genres": [
+        "Animación",
+        "Suspense"
+      ],
+      "runtime": "81 min",
+      "rating": 8.3,
+      "age_rating": "C"
     },
     {
       "id": "tt0094625",
@@ -156,7 +248,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/2WvrGAnKtHrb20nHLd38RyhIj0Q.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fK40VGYIm7hmKrLJ26fgPQU0qRG.jpg",
-      "description": "Corre el año 2019. Un estado policial, políticos tramposos, sectas religiosas, revolucionarios y un proyecto científico secreto se combinan para causar una atmósfera explosiva en Neo-Tokyo. Todos los grupos rivales quieren controlar a Akira, un chico conextraños poderes psíquicos que ha sido mantenido bajo custodia cri"
+      "logo": "https://image.tmdb.org/t/p/w500/AbcUfIbGRwrlPqdmTSi2WzArjQh.png",
+      "description": "Corre el año 2019. Un estado policial, políticos tramposos, sectas religiosas, revolucionarios y un proyecto científico secreto se combinan para causar una atmósfera explosiva en Neo-Tokyo. Todos los grupos rivales quieren controlar a Akira, un chico conextraños poderes psíquicos que ha sido mantenido bajo custodia cri",
+      "genres": [
+        "Animación",
+        "Ciencia ficción",
+        "Acción"
+      ],
+      "runtime": "124 min",
+      "rating": 7.9,
+      "age_rating": "R"
     },
     {
       "id": "tt0113568",
@@ -170,7 +271,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/mo4PUj0SWiX33uQMgxyzE2ZOPBK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jIpagj2Dud9g3ZVJFvaWikEWsYz.jpg",
-      "description": "En el año 2029, las barreras de nuestro mundo han sido desglosadas por la red y por la cibernética, pero esto trae nueva vulnerabilidad a los humanos en forma de hacking cerebral. Cuando un hacker altamente deseado conocido como \"The Puppetmaster\" comienza a involucrarlos en la política, Sección 9, un grupo de policías"
+      "logo": "https://image.tmdb.org/t/p/w500/nAmJsTDt4QKhmrHgYA4syIzwcLl.png",
+      "description": "En el año 2029, las barreras de nuestro mundo han sido desglosadas por la red y por la cibernética, pero esto trae nueva vulnerabilidad a los humanos en forma de hacking cerebral. Cuando un hacker altamente deseado conocido como \"The Puppetmaster\" comienza a involucrarlos en la política, Sección 9, un grupo de policías",
+      "genres": [
+        "Acción",
+        "Animación",
+        "Ciencia ficción"
+      ],
+      "runtime": "85 min",
+      "rating": 7.9,
+      "age_rating": "B-15"
     },
     {
       "id": "tt6587046",
@@ -185,7 +295,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/8KqWfVuKP7aBt3XVrDUN6irqwZm.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/75nSb1fbWooipwcSU5bUttiOriI.jpg",
-      "description": "Mientras la Segunda Guerra Mundial hace estragos, el adolescente Mahito, atormentado por la trágica muerte de su madre, es trasladado de Tokio a la serena casa rural de su nueva madrastra Natsuko, una mujer que tiene un sorprendente parecido con la madre del niño. Mientras intenta adaptarse, este nuevo y extraño mundo "
+      "logo": "https://image.tmdb.org/t/p/w500/l4xu0SUpWdl7wSInSMYL0gzbvXu.png",
+      "description": "Mientras la Segunda Guerra Mundial hace estragos, el adolescente Mahito, atormentado por la trágica muerte de su madre, es trasladado de Tokio a la serena casa rural de su nueva madrastra Natsuko, una mujer que tiene un sorprendente parecido con la madre del niño. Mientras intenta adaptarse, este nuevo y extraño mundo ",
+      "genres": [
+        "Animación",
+        "Fantasía",
+        "Drama"
+      ],
+      "runtime": "124 min",
+      "rating": 7.4,
+      "age_rating": "B"
     },
     {
       "id": "tt0851578",
@@ -199,7 +318,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/34m4eBBqcMqkaTsXZeOTGqbqR5N.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3fgcEjBNrhstYgPlG1c8WT7UpIN.jpg",
-      "description": "Cuando una máquina que permite a los terapeutas acceder a los sueños de sus pacientes es robada, se desata el caos. Solo una joven terapeuta puede detenerla y recuperarla antes de que se produzcan daños: Paprika."
+      "logo": "https://image.tmdb.org/t/p/w500/n6wxrDR5xI9gmh998TAwI4LcImt.png",
+      "description": "Cuando una máquina que permite a los terapeutas acceder a los sueños de sus pacientes es robada, se desata el caos. Solo una joven terapeuta puede detenerla y recuperarla antes de que se produzcan daños: Paprika.",
+      "genres": [
+        "Animación",
+        "Ciencia ficción",
+        "Suspense"
+      ],
+      "runtime": "90 min",
+      "rating": 7.8,
+      "age_rating": "B-15"
     },
     {
       "id": "tt0097814",
@@ -214,7 +342,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/m2D2iqNgtV8uuWWlzjFsELYBh9s.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ooGaNXI2OYszAajCFdIXLr73E1S.jpg",
-      "description": "Kiki no es una niña como otra cualquiera porque es aprendiz de bruja. Con solo 13 años y por tradición del oficio que está aprendiendo, la niña tiene que abandonar la casa de sus padres y buscar algún sitio donde sean necesarios sus servicios de bruja. Para emprender el viaje, Kiki se acompaña de su amigo Jiji y tambié"
+      "logo": "https://image.tmdb.org/t/p/w500/3tYCowHiKjjDiX9ccAeJeOApyjY.png",
+      "description": "Kiki no es una niña como otra cualquiera porque es aprendiz de bruja. Con solo 13 años y por tradición del oficio que está aprendiendo, la niña tiene que abandonar la casa de sus padres y buscar algún sitio donde sean necesarios sus servicios de bruja. Para emprender el viaje, Kiki se acompaña de su amigo Jiji y tambié",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Fantasía"
+      ],
+      "runtime": "102 min",
+      "rating": 7.8,
+      "age_rating": "A"
     },
     {
       "id": "tt0092067",
@@ -228,7 +365,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/6EkloGi5FUtPLZl5NtGvVGIfX0B.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3cyjYtLWCBE1uvWINHFsFnE8LUK.jpg",
-      "description": "En esta aventura infantil, un joven minero y una misteriosa chica buscan una isla perdida que, según la leyenda, oculta grandes riquezas."
+      "logo": "https://image.tmdb.org/t/p/w500/4hBmBoks4AiHGvOMGGfmK0f9FYL.png",
+      "description": "En esta aventura infantil, un joven minero y una misteriosa chica buscan una isla perdida que, según la leyenda, oculta grandes riquezas.",
+      "genres": [
+        "Aventura",
+        "Fantasía",
+        "Animación",
+        "Acción"
+      ],
+      "runtime": "126 min",
+      "rating": 8.0,
+      "age_rating": "A"
     },
     {
       "id": "tt0876563",
@@ -242,7 +389,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/zSbeQ5DQ2z4TKoazh1I613cNxj4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QmEcK0w2Ub4Hm094fHbZT8vA7o.jpg",
-      "description": "La historia se centra en Sosuke, un niño de 5 años, y su relación con una princesa pez que ansía convertirse en un ser humano. Libre adaptación de \"La sirenita\" que obtuvo muy buena acogida de la crítica en el Festival de Venecia 2008."
+      "logo": "https://image.tmdb.org/t/p/w500/lWOG1L2w2FeUwuDJX5xmUupZO2m.png",
+      "description": "La historia se centra en Sosuke, un niño de 5 años, y su relación con una princesa pez que ansía convertirse en un ser humano. Libre adaptación de \"La sirenita\" que obtuvo muy buena acogida de la crítica en el Festival de Venecia 2008.",
+      "genres": [
+        "Animación",
+        "Fantasía",
+        "Familia"
+      ],
+      "runtime": "103 min",
+      "rating": 7.8,
+      "age_rating": "A"
     },
     {
       "id": "tt0087544",
@@ -256,7 +412,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/7H7tVKwknXLFiHFkpTiM7Ewwh4G.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/z2jsAbXWGdJvadhovznjGg33VND.jpg",
-      "description": "En un futuro lejano, mil años después de una guerra de carácter apocalíptico, la Tierra aparece cubierta de bosques plagados de hongos venenosos y de insectos gigantescos. Los hombres han sido diezmados; los supervivientes viven en algunos poblados aislados y sobreviven a duras penas en las cercanías de un bosque conta"
+      "logo": "https://image.tmdb.org/t/p/w500/eIIaWAMVMynx5IYF6FotUs0jPIM.png",
+      "description": "En un futuro lejano, mil años después de una guerra de carácter apocalíptico, la Tierra aparece cubierta de bosques plagados de hongos venenosos y de insectos gigantescos. Los hombres han sido diezmados; los supervivientes viven en algunos poblados aislados y sobreviven a duras penas en las cercanías de un bosque conta",
+      "genres": [
+        "Aventura",
+        "Animación",
+        "Fantasía"
+      ],
+      "runtime": "116 min",
+      "rating": 7.9,
+      "age_rating": "A"
     },
     {
       "id": "tt16428256",
@@ -270,7 +435,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/j61GLMo7nWcNwHneL0lhT4NvgCH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4tdV5AeojEdbvn6VpeQrbuDlmzs.jpg",
-      "description": "Sin saberlo, le abrió las puertas al caos. Ahora, Suzume, una chica de diecisiete años, trabaja codo a codo con un misterioso aliado para evitar que Japón sufra más calamidades."
+      "logo": "https://image.tmdb.org/t/p/w500/q543yE9gmhqbMkVUtwE0YzRFMzO.png",
+      "description": "Sin saberlo, le abrió las puertas al caos. Ahora, Suzume, una chica de diecisiete años, trabaja codo a codo con un misterioso aliado para evitar que Japón sufra más calamidades.",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Aventura",
+        "Fantasía"
+      ],
+      "runtime": "121 min",
+      "rating": 7.9,
+      "age_rating": "B"
     },
     {
       "id": "tt7236034",
@@ -285,7 +460,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/1rgR2oMVFuk4ltx6tYXYskPaA6Y.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/YLyORLsYIjC0d1TFBSpJKk7piP.jpg",
-      "description": "Un solitario y apático estudiante de secundaria encuentra por casualidad un diario en la sala de espera de un hospital. Titulado \"Conviviendo con la Muerte\", resulta ser el diario secreto de su alegre y popular compañera de clase, Sakura Yamauchi. En sus páginas, ella revela que padece una enfermedad pancreática termin"
+      "logo": "https://image.tmdb.org/t/p/w500/iOGhQzUidBzOj6pxKp7pBZkw2ta.png",
+      "description": "Un solitario y apático estudiante de secundaria encuentra por casualidad un diario en la sala de espera de un hospital. Titulado \"Conviviendo con la Muerte\", resulta ser el diario secreto de su alegre y popular compañera de clase, Sakura Yamauchi. En sus páginas, ella revela que padece una enfermedad pancreática termin",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": "108 min",
+      "rating": 8.3,
+      "age_rating": "7"
     },
     {
       "id": "tt2013293",
@@ -300,7 +484,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/XOgCeaGjIZziJ5uEc2kU1zh7YV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/938lqhAQaO3hmLg44VbUR7OqlMs.jpg",
-      "description": "Una mirada a la vida de Jirō Horikoshi, el hombre que diseñó los aviones de combate japoneses durante la Segunda Guerra Mundial."
+      "logo": "https://image.tmdb.org/t/p/w500/kUxrqrZ9rxJfRH9X63XP1aK8F2h.png",
+      "description": "Una mirada a la vida de Jirō Horikoshi, el hombre que diseñó los aviones de combate japoneses durante la Segunda Guerra Mundial.",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Historia",
+        "Romance"
+      ],
+      "runtime": "125 min",
+      "rating": 7.8,
+      "age_rating": "7"
     },
     {
       "id": "tt1568921",
@@ -315,7 +509,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/oodcSQHB4OPGeByB0YoluyniuEs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7Z7WVzJsSReG8B0CaPk0bvWD7tK.jpg",
-      "description": "En una casita oculta bajo las tablas del suelo de una mansión campestre, vive una familia de seres diminutos, de apenas 10 cm. de altura, que tienen la norma de no dejarse ver nunca por los seres humanos; sin embargo, su tranquila existencia cambia cuando Arrietty, una audaz adolescente, es vista accidentalmente por un"
+      "logo": "https://image.tmdb.org/t/p/w500/llGFLnbpbuQr2DuqyBM5MadLMXA.png",
+      "description": "En una casita oculta bajo las tablas del suelo de una mansión campestre, vive una familia de seres diminutos, de apenas 10 cm. de altura, que tienen la norma de no dejarse ver nunca por los seres humanos; sin embargo, su tranquila existencia cambia cuando Arrietty, una audaz adolescente, es vista accidentalmente por un",
+      "genres": [
+        "Fantasía",
+        "Animación",
+        "Familia"
+      ],
+      "runtime": "95 min",
+      "rating": 7.7,
+      "age_rating": "A"
     },
     {
       "id": "tt0259534",
@@ -327,7 +530,17 @@
         "Ramayana The Legend of Prince Rama"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/yqcdzIgsYdaIY2CNtDyWshuLdq0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zVlDCh5ets2dBcpM1ic6zButigo.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/zVlDCh5ets2dBcpM1ic6zButigo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5OaL5NECBSEJYIOGfGB8mUjbeRk.png",
+      "genres": [
+        "Animación",
+        "Acción",
+        "Aventura",
+        "Fantasía"
+      ],
+      "runtime": "135 min",
+      "rating": 8.3,
+      "age_rating": "PG"
     },
     {
       "id": "tt9426210",
@@ -341,7 +554,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/18lF2eTWAO0tloyBW39fob5ALAW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jFK8BOPL6ZeWyjMVWX8ajsTTinp.jpg",
-      "description": "Un chico de instituto que ha huido a Tokio se hace amigo de una chica que parece ser capaz de manipular el tiempo."
+      "logo": "https://image.tmdb.org/t/p/w500/hcN3uAVVPsIEZwbNy5nfAfs7zZH.png",
+      "description": "Un chico de instituto que ha huido a Tokio se hace amigo de una chica que parece ser capaz de manipular el tiempo.",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Fantasía",
+        "Romance"
+      ],
+      "runtime": "111 min",
+      "rating": 8.0,
+      "age_rating": "APTA"
     },
     {
       "id": "tt0169858",
@@ -355,7 +578,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/9jbxvKB937BWeYAmMKZTqPxBLsk.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/AfyuI3glMCBDFmNPj9PY6DwbgGp.jpg",
-      "description": "NERV se enfrenta al Decimoctavo Ángel, pero al final el destino del mundo depende de las elecciones de Shinji."
+      "logo": "https://image.tmdb.org/t/p/w500/AbCwf7YnBPielNGBvTXNPTMTgFA.png",
+      "description": "NERV se enfrenta al Decimoctavo Ángel, pero al final el destino del mundo depende de las elecciones de Shinji.",
+      "genres": [
+        "Animación",
+        "Ciencia ficción",
+        "Drama",
+        "Fantasía"
+      ],
+      "runtime": "87 min",
+      "rating": 8.3,
+      "age_rating": "C"
     },
     {
       "id": "tt0193253",
@@ -368,7 +601,16 @@
         "人狼 JIN-ROH"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/clACOLa2bbgV9BbwHjWZ3bMs4iJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6HtIoLN8VQ5IQQo9VU9HmM4jSFc.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/6HtIoLN8VQ5IQQo9VU9HmM4jSFc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ogptyJqsIgtBi6h2QXf3G6i3aZQ.png",
+      "genres": [
+        "Animación",
+        "Suspense",
+        "Ciencia ficción"
+      ],
+      "runtime": "102 min",
+      "rating": 7.4,
+      "age_rating": "R"
     },
     {
       "id": "tt0113824",
@@ -383,7 +625,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/q5ucEqlNH6ypr6KF8UILssqdasU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rphor0XQcYO4CQoQ6auaQm3UPap.jpg",
-      "description": "Shizuku Tsukishima es una chica que le encanta leer. Su padre trabaja en una biblioteca, y ella a veces traduce canciones occidentales al jápones. Es entonces cuando se da cuenta de que, en las tarjetas de los libros de la biblioteca, Seiji Amasawa aparece antes que ella, y se empieza a imaginar como será el chico que "
+      "logo": "https://image.tmdb.org/t/p/w500/8gm9b0OKGnDLXGGABifXosBrzd.png",
+      "description": "Shizuku Tsukishima es una chica que le encanta leer. Su padre trabaja en una biblioteca, y ella a veces traduce canciones occidentales al jápones. Es entonces cuando se da cuenta de que, en las tarjetas de los libros de la biblioteca, Seiji Amasawa aparece antes que ella, y se empieza a imaginar como será el chico que ",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Familia"
+      ],
+      "runtime": "111 min",
+      "rating": 7.9,
+      "age_rating": "7"
     },
     {
       "id": "tt2576852",
@@ -399,7 +650,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/rTTNlPioY38eWKHLbDBYAFEN3qw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lMaWlYThCSnsmW3usxWTpSuyZp1.jpg",
-      "description": "Basada en un cuento popular japonés anónimo del siglo IX, \"El cortador de bambú\". La historia comienza cuando una pareja de ancianos campesinos encuentra a una niña diminuta dentro de una planta de bambú, y deciden adoptarla como si fuera su hija. Pasan los años, y rápidamente se convierte en una hermosa mujer pretendi"
+      "logo": "https://image.tmdb.org/t/p/w500/v7TVBHp3kpnLhH07mdbQN13Eom1.png",
+      "description": "Basada en un cuento popular japonés anónimo del siglo IX, \"El cortador de bambú\". La historia comienza cuando una pareja de ancianos campesinos encuentra a una niña diminuta dentro de una planta de bambú, y deciden adoptarla como si fuera su hija. Pasan los años, y rápidamente se convierte en una hermosa mujer pretendi",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Fantasía"
+      ],
+      "runtime": "137 min",
+      "rating": 8.1,
+      "age_rating": "APTA"
     },
     {
       "id": "tt0388473",
@@ -414,20 +674,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/r8SzZKHfF1lzu9SpXk1afmaviC0.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mnppPdfdtKPNoRemzIZDwOKpgfv.jpg",
-      "description": "Es Navidad y la nieve cubre la ciudad de Tokio con su blanco manto. En algún lugar de Shinjuku encontramos a tres vagabundos: Gin, Hana y Miyuki. Una noche oyen unos lloros que salen de entre un montón basura y encuentran a un angelical bebé. Gin insiste en llevarlo a la policía y que ellos se encarguen de él. Sin emba"
-    },
-    {
-      "id": "tt0216651",
-      "type": "movie",
-      "title": "Vampire Hunter D: Bloodlust",
-      "year": 2001,
-      "tmdb_id": 15999,
-      "alt_titles": [
-        "バンパイアハンターD"
+      "logo": "https://image.tmdb.org/t/p/w500/y8TodXnkBmrAf6kh5oij6gSoLzM.png",
+      "description": "Es Navidad y la nieve cubre la ciudad de Tokio con su blanco manto. En algún lugar de Shinjuku encontramos a tres vagabundos: Gin, Hana y Miyuki. Una noche oyen unos lloros que salen de entre un montón basura y encuentran a un angelical bebé. Gin insiste en llevarlo a la policía y que ellos se encarguen de él. Sin emba",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Comedia"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/uEt3l1c3KvT5jPkwntKN3PFYkTV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lwkwVTNdNeG0a1FT06wr1Ylm1OV.jpg",
-      "description": "\"D\" ha sido contratado para localizar a Meier Link, un poderoso vampiro que ha secuestrado a una chica humana, Charlotte Elbourne. Las órdenes de \"D\" son claras, encontrar a Charlotte a cualquier precio y traerla de vuelta. Por primera vez \"D\" se enfrenta a serios competidores, los Hermanos Markus, también contratados "
+      "runtime": "92 min",
+      "rating": 7.9,
+      "age_rating": "B"
     },
     {
       "id": "tt0452039",
@@ -441,7 +697,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/f8CbqeFILuSOFC6KgtufdJZTw4j.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/19SRSM2ybfVpCBxBFLXwyD18WkM.jpg",
-      "description": "\"Mind Game\" es un surrealista cóctel audiovisual, catálogo de cuantas técnicas de animación existen a día de hoy (desde el \"stop motion\" hasta la infografía poligonal, pasando por la caricaturización extrema o la imagen real manipulada). El film narra la historia de Nishi, quien conoce en un tren a Myon, la mujer de su"
+      "logo": "https://image.tmdb.org/t/p/w500/nibVRdSOTf34fkohHFcDNWcGATg.png",
+      "description": "\"Mind Game\" es un surrealista cóctel audiovisual, catálogo de cuantas técnicas de animación existen a día de hoy (desde el \"stop motion\" hasta la infografía poligonal, pasando por la caricaturización extrema o la imagen real manipulada). El film narra la historia de Nishi, quien conoce en un tren a Myon, la mujer de su",
+      "genres": [
+        "Animación",
+        "Romance",
+        "Comedia",
+        "Drama"
+      ],
+      "runtime": "103 min",
+      "rating": 7.5,
+      "age_rating": "R 18+"
     },
     {
       "id": "tt0104652",
@@ -455,7 +721,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/rYcnrZbIoOVnJ4DM94GxtmCi7Gr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ec4m0EvVlEtVl5aySdw6ab9uG0b.jpg",
-      "description": "Italia, años 30. Los piratas aéreos en biplanos aterroriza a los cruceros de lujo que navegan por el mar Adriático. El único piloto lo suficientemente valiente para detener está plaga es Porco Rosso, un antiguo as de la aviación que, de alguna manera, se convierte en un cerdo antropomórfico durante la Primera Guerra Mu"
+      "logo": "https://image.tmdb.org/t/p/w500/z2AQ7TYfmQjz8ZT4KATqAP4cZWm.png",
+      "description": "Italia, años 30. Los piratas aéreos en biplanos aterroriza a los cruceros de lujo que navegan por el mar Adriático. El único piloto lo suficientemente valiente para detener está plaga es Porco Rosso, un antiguo as de la aviación que, de alguna manera, se convierte en un cerdo antropomórfico durante la Primera Guerra Mu",
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Fantasía"
+      ],
+      "runtime": "93 min",
+      "rating": 7.8,
+      "age_rating": "A"
     },
     {
       "id": "tt14521412",
@@ -472,11 +747,22 @@
       "alt_titles": [
         "La Chica que Saltaba a Través del Tiempo",
         "時をかける少女",
-        "La Chica que Salto a Través del Tiempo"
+        "La Chica que Salto a Través del Tiempo",
+        "The Girl Who Runs Through Time"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/fpBX44EO9QD82O4JCHP5SU7La3g.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6m2qbAqSMJTX4HUwRvVEQI6ioiO.jpg",
-      "description": "El tiempo del instituto es uno de los más entrañables durante la adolescencia. Para la joven Makoto y sus amigos Chiaki y Kosuke es realmente importante pasarlo bien juntos tanto tiempo como puedan, jugando a béisbol después de clase, ya que los tres están a punto de subir de grado y el año que viene quizás no continúe"
+      "logo": "https://image.tmdb.org/t/p/w500/vBo4UU2TTA6BdpWFzOJLcavMte9.png",
+      "description": "El tiempo del instituto es uno de los más entrañables durante la adolescencia. Para la joven Makoto y sus amigos Chiaki y Kosuke es realmente importante pasarlo bien juntos tanto tiempo como puedan, jugando a béisbol después de clase, ya que los tres están a punto de subir de grado y el año que viene quizás no continúe",
+      "genres": [
+        "Fantasía",
+        "Animación",
+        "Drama",
+        "Ciencia ficción"
+      ],
+      "runtime": "104 min",
+      "rating": 7.8,
+      "age_rating": "B"
     },
     {
       "id": "tt5311514",
@@ -491,7 +777,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/6qt4boe1IWfoffBF2P0QKOCSYUr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mMtUybQ6hL24FXo0F3Z4j2KG7kZ.jpg",
-      "description": "Taki y Mitsuha descubren un día que durante el sueño sus cuerpos se intercambian, y comienzan a comunicarse por medio de notas. A medida que consiguen superar torpemente un reto tras otro, se va creando entre los dos un vínculo que poco a poco se convierte en algo más romántico."
+      "logo": "https://image.tmdb.org/t/p/w500/j3cPRV8oivK8RGuv6qYKRc7CXTG.png",
+      "description": "Taki y Mitsuha descubren un día que durante el sueño sus cuerpos se intercambian, y comienzan a comunicarse por medio de notas. A medida que consiguen superar torpemente un reto tras otro, se va creando entre los dos un vínculo que poco a poco se convierte en algo más romántico.",
+      "genres": [
+        "Animación",
+        "Romance",
+        "Drama"
+      ],
+      "runtime": "106 min",
+      "rating": 8.5,
+      "age_rating": "A"
     },
     {
       "id": "tt5595168",
@@ -506,7 +801,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/zwLw8PG4BPcSuIAQZU56a2zD6pR.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eTfik9sRZTcaWIMJGVhmUqrbL0Q.jpg",
-      "description": "En el reino mágico de Lucis existe el Cristal sagrado, objeto de deseo de los Nilfheim. La guerra entre los dos imperios por el control del Cristal ha durado años, pero ahora durante la ausencia del príncipe Noctis, las fuerzas beligerantes de Nilfheim atacan la ciudad de Insomnia para hacerse con el control del Crista"
+      "logo": "https://image.tmdb.org/t/p/w500/1AGNWokIdnYvrfwE2hDVX0BwxlD.png",
+      "description": "En el reino mágico de Lucis existe el Cristal sagrado, objeto de deseo de los Nilfheim. La guerra entre los dos imperios por el control del Cristal ha durado años, pero ahora durante la ausencia del príncipe Noctis, las fuerzas beligerantes de Nilfheim atacan la ciudad de Insomnia para hacerse con el control del Crista",
+      "genres": [
+        "Animación",
+        "Ciencia ficción",
+        "Acción"
+      ],
+      "runtime": "115 min",
+      "rating": 6.8,
+      "age_rating": "B"
     },
     {
       "id": "tt0983213",
@@ -522,7 +826,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/oOPGejRIiqmaUiXihEF6ubzOpXY.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kTdmdPxl1gVPObxsffaOex6n3Vt.jpg",
-      "description": "A través de tres segmentos interconectados, Takaki narra la historia de su vida, en la que los inviernos crudos, la fría tecnología y, finalmente, las obligaciones y responsabilidades de la edad adulta se unen para poner a prueba los delicados pétalos del amor."
+      "logo": "https://image.tmdb.org/t/p/w500/43Nv47NyaO2ELIX3G3AiTBwKJli.png",
+      "description": "A través de tres segmentos interconectados, Takaki narra la historia de su vida, en la que los inviernos crudos, la fría tecnología y, finalmente, las obligaciones y responsabilidades de la edad adulta se unen para poner a prueba los delicados pétalos del amor.",
+      "genres": [
+        "Animación",
+        "Romance",
+        "Drama"
+      ],
+      "runtime": "63 min",
+      "rating": 7.3,
+      "age_rating": "A"
     },
     {
       "id": "tt2140203",
@@ -537,7 +850,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/ixTNHHU8Wx0F8V4NzGJaiRcl18F.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/oMqgJMCaNIqeJtilc71D4nRqdmt.jpg",
-      "description": "Hana se casa con un hombre lobo y cría a sus dos hijos sola después de su muerte. Se trasladan a las afueras de la ciudad y los niños tienen aventuras en el bosque y en la escuela."
+      "logo": "https://image.tmdb.org/t/p/w500/us5C2vFuEXbyREuomLuVEmU9Dyt.png",
+      "description": "Hana se casa con un hombre lobo y cría a sus dos hijos sola después de su muerte. Se trasladan a las afueras de la ciudad y los niños tienen aventuras en el bosque y en la escuela.",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Drama",
+        "Fantasía"
+      ],
+      "runtime": "117 min",
+      "rating": 8.2,
+      "age_rating": "PG"
     },
     {
       "id": "tt5776208",
@@ -552,7 +875,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/A2Fz7NwUwKaw5FnFVaKbhJXzoYZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ijjRrrmQ4kVFkAqnpUNaWZ4h3yW.jpg",
-      "description": "Chris Redfield reclama la ayuda de Leon S. Kennedy y Rebecca Chambers para impedir que un mercader de la muerte, con ánimo de venganza, propague un virus mortal en Nueva York."
+      "logo": "https://image.tmdb.org/t/p/w500/6Lb0sYMXRsxRrqJ70pJYF9Gx7Zl.png",
+      "description": "Chris Redfield reclama la ayuda de Leon S. Kennedy y Rebecca Chambers para impedir que un mercader de la muerte, con ánimo de venganza, propague un virus mortal en Nueva York.",
+      "genres": [
+        "Acción",
+        "Animación",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "runtime": "97 min",
+      "rating": 6.9,
+      "age_rating": "16"
     },
     {
       "id": "tt7451284",
@@ -565,7 +898,41 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/zaw7PQ7GvTliBVmfg2o8OJfhWjU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/silcq0dj3Scf1LtpBjjVKXMQXS2.jpg",
-      "description": "Batman, junto con varios de sus aliados y enemigos, se encuentra transportado de la moderna ciudad de Gotham a Japón de la era feudal, donde los villanos toman la forma de señores feudales que gobiernan las tierras divididas, con el Joker a la cabeza."
+      "logo": "https://image.tmdb.org/t/p/w500/atIAtLewrGK5Zzlzit1sv1u5TXs.png",
+      "description": "Batman, junto con varios de sus aliados y enemigos, se encuentra transportado de la moderna ciudad de Gotham a Japón de la era feudal, donde los villanos toman la forma de señores feudales que gobiernan las tierras divididas, con el Joker a la cabeza.",
+      "genres": [
+        "Animación",
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "runtime": "85 min",
+      "rating": 5.9,
+      "age_rating": "7"
+    },
+    {
+      "id": "tt0347618",
+      "type": "movie",
+      "title": "The Cat Returns",
+      "year": 2002,
+      "tmdb_id": 15370,
+      "alt_titles": [
+        "El regreso del gato",
+        "猫の恩返し",
+        "Haru en el Reino de los Gatos"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wzSRW9hP8biWjeUOAkHFHVjp0TE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uIF0sIkLTc7BHB0WZ6Cl0dDwd5z.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zOQuyXBmadCFFsBdIiQzEmgpkue.png",
+      "description": "Esta es la historia de Haru, una joven cuya suerte cambiará un día al volver del instituto, cuando salvará a un gato de ser atropellado por un camión. Pero no es un gato común, es Lune, el Príncipe del Reino de los Gatos. En recompensa por su acción, Haru será invitada a pasar un tiempo en el Reino de los Gatos, aunque",
+      "genres": [
+        "Aventura",
+        "Fantasía",
+        "Animación",
+        "Drama"
+      ],
+      "runtime": "75 min",
+      "rating": 7.1,
+      "age_rating": "APTA"
     }
   ]
 }
