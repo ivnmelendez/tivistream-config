@@ -22,8 +22,13 @@
         "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
+      "genres_en": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
       "rating": 7.2,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "TV-14"
     },
     {
       "id": "tt33043892",
@@ -45,8 +50,14 @@
         "Drama",
         "Misterio"
       ],
+      "genres_en": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
       "rating": 8.5,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt16358384",
@@ -68,8 +79,14 @@
         "Drama",
         "Comedia"
       ],
+      "genres_en": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
       "rating": 8.3,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt18224594",
@@ -83,6 +100,10 @@
       "description": "Cora, una fugitiva convertida en Blade Runner, se asocia con Olwen, una replicante moribunda, para cazar a un fugitivo en un Los Ángeles renacido. Juntos descubren una verdad que amenaza con destruir su frágil ciudad.",
       "description_en": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their ",
       "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "genres_en": [
         "Sci-Fi & Fantasy",
         "Drama"
       ],
@@ -112,8 +133,15 @@
         "Drama",
         "Familia"
       ],
+      "genres_en": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Family"
+      ],
       "rating": 7.3,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "TV-PG"
     },
     {
       "id": "tt31510819",
@@ -135,8 +163,13 @@
         "Crimen",
         "Drama"
       ],
+      "genres_en": [
+        "Crime",
+        "Drama"
+      ],
       "rating": 8.7,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt0121955",
@@ -157,8 +190,13 @@
         "Comedia",
         "Animación"
       ],
+      "genres_en": [
+        "Comedy",
+        "Animation"
+      ],
       "rating": 8.3,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "TV-Y"
     },
     {
       "id": "tt7441658",
@@ -179,9 +217,15 @@
         "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
+      "genres_en": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
       "runtime": "24 min",
       "rating": 8.5,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "TV-14"
     },
     {
       "id": "tt26598805",
@@ -204,8 +248,14 @@
         "Drama",
         "Misterio"
       ],
+      "genres_en": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
       "rating": 7.6,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt31038430",
@@ -226,8 +276,12 @@
         "Drama",
         "Misterio"
       ],
+      "genres_en": [
+        "Drama",
+        "Mystery"
+      ],
       "rating": 6.9,
-      "age_rating": "16"
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt8014982",
@@ -248,8 +302,13 @@
         "Misterio",
         "Drama"
       ],
+      "genres_en": [
+        "Mystery",
+        "Drama"
+      ],
       "rating": 8.0,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt23112594",
@@ -270,8 +329,13 @@
         "Sci-Fi & Fantasy",
         "Drama"
       ],
+      "genres_en": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
       "rating": 8.2,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "TV-14"
     },
     {
       "id": "tt11041332",
@@ -288,8 +352,13 @@
         "Drama",
         "Misterio"
       ],
+      "genres_en": [
+        "Drama",
+        "Mystery"
+      ],
       "rating": 7.4,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt6151526",
@@ -309,9 +378,13 @@
         "Drama",
         "Misterio"
       ],
+      "genres_en": [
+        "Drama",
+        "Mystery"
+      ],
       "runtime": "43 min",
       "rating": 7.8,
-      "age_rating": "12"
+      "age_rating": "TV-14"
     },
     {
       "id": "tt36984433",
@@ -332,6 +405,10 @@
         "Drama",
         "Crimen"
       ],
+      "genres_en": [
+        "Drama",
+        "Crime"
+      ],
       "rating": 6.2,
       "age_rating": "TV-14"
     },
@@ -348,6 +425,9 @@
       "description_en": "Follow four women who work at an archeological dig in Greece. When the team uncovers a long-buried secret with the potential to rewrite history, they find themselves at the center of a high-stakes international conspiracy.",
       "genres": [
         "Comedia"
+      ],
+      "genres_en": [
+        "Comedy"
       ],
       "rating": 6.0,
       "age_rating": "TV-MA"
@@ -370,8 +450,11 @@
       "genres": [
         "Drama"
       ],
+      "genres_en": [
+        "Drama"
+      ],
       "rating": 8.7,
-      "age_rating": "16"
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt32375763",
@@ -392,8 +475,14 @@
         "Crimen",
         "Drama"
       ],
+      "genres_en": [
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
       "rating": 6.3,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt1196946",
@@ -416,8 +505,14 @@
         "Drama",
         "Misterio"
       ],
+      "genres_en": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
       "rating": 8.4,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "TV-14"
     },
     {
       "id": "tt5875444",
@@ -439,8 +534,14 @@
         "Drama",
         "Misterio"
       ],
+      "genres_en": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
       "rating": 8.1,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt26743760",
@@ -464,9 +565,15 @@
         "Misterio",
         "Drama"
       ],
+      "genres_en": [
+        "Animation",
+        "Mystery",
+        "Drama"
+      ],
       "runtime": "23 min",
       "rating": 8.7,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "TV-14"
     },
     {
       "id": "tt0096697",
@@ -487,8 +594,13 @@
         "Animación",
         "Comedia"
       ],
+      "genres_en": [
+        "Animation",
+        "Comedy"
+      ],
       "rating": 8.0,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "TV-14"
     },
     {
       "id": "tt27995113",
@@ -511,8 +623,15 @@
         "Misterio",
         "Crimen"
       ],
+      "genres_en": [
+        "Action & Adventure",
+        "Drama",
+        "Mystery",
+        "Crime"
+      ],
       "rating": 7.1,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt39980704",
@@ -528,6 +647,11 @@
         "Drama",
         "Sci-Fi & Fantasy",
         "Misterio"
+      ],
+      "genres_en": [
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Mystery"
       ],
       "rating": 6.8,
       "age_rating": "TV-MA"
@@ -552,9 +676,16 @@
         "Sci-Fi & Fantasy",
         "Misterio"
       ],
+      "genres_en": [
+        "Animation",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Mystery"
+      ],
       "runtime": "25 min",
       "rating": 8.7,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt1800864",
@@ -576,9 +707,13 @@
       "genres": [
         "Reality"
       ],
+      "genres_en": [
+        "Reality"
+      ],
       "runtime": "41 min",
       "rating": 7.2,
-      "age_rating": "AA"
+      "age_rating": "AA",
+      "age_rating_us": "TV-14"
     },
     {
       "id": "tt10986410",
@@ -598,8 +733,13 @@
         "Drama",
         "Comedia"
       ],
+      "genres_en": [
+        "Drama",
+        "Comedy"
+      ],
       "rating": 8.4,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt31710249",
@@ -621,8 +761,13 @@
         "Comedia",
         "Drama"
       ],
+      "genres_en": [
+        "Comedy",
+        "Drama"
+      ],
       "rating": 7.3,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt0413573",
@@ -643,8 +788,12 @@
       "genres": [
         "Drama"
       ],
+      "genres_en": [
+        "Drama"
+      ],
       "rating": 8.2,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "TV-14"
     },
     {
       "id": "tt9813792",
@@ -665,8 +814,13 @@
         "Drama",
         "Sci-Fi & Fantasy"
       ],
+      "genres_en": [
+        "Mystery",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
       "rating": 8.5,
-      "age_rating": "18"
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt13875494",
@@ -688,8 +842,13 @@
         "Drama",
         "Crimen"
       ],
+      "genres_en": [
+        "Drama",
+        "Crime"
+      ],
       "rating": 7.6,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "TV-14"
     },
     {
       "id": "tt36849871",
@@ -712,8 +871,13 @@
         "Crimen",
         "Action & Adventure"
       ],
+      "genres_en": [
+        "Drama",
+        "Crime",
+        "Action & Adventure"
+      ],
       "rating": 8.0,
-      "age_rating": "16"
+      "age_rating": "TV-14"
     },
     {
       "id": "tt0108778",
@@ -730,8 +894,12 @@
       "genres": [
         "Comedia"
       ],
+      "genres_en": [
+        "Comedy"
+      ],
       "rating": 8.4,
-      "age_rating": "AA"
+      "age_rating": "AA",
+      "age_rating_us": "TV-PG"
     },
     {
       "id": "tt14688458",
@@ -751,8 +919,13 @@
         "Sci-Fi & Fantasy",
         "Drama"
       ],
+      "genres_en": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
       "rating": 8.2,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt1442437",
@@ -773,8 +946,12 @@
       "genres": [
         "Comedia"
       ],
+      "genres_en": [
+        "Comedy"
+      ],
       "rating": 7.9,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "TV-PG"
     },
     {
       "id": "tt0898266",
@@ -794,9 +971,13 @@
       "genres": [
         "Comedia"
       ],
+      "genres_en": [
+        "Comedy"
+      ],
       "runtime": "22 min",
       "rating": 7.9,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "TV-PG"
     },
     {
       "id": "tt0239195",
@@ -812,8 +993,12 @@
       "genres": [
         "Reality"
       ],
+      "genres_en": [
+        "Reality"
+      ],
       "rating": 7.3,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "TV-PG"
     },
     {
       "id": "tt11218290",
@@ -831,8 +1016,12 @@
         "Comedia",
         "Drama"
       ],
+      "genres_en": [
+        "Comedy",
+        "Drama"
+      ],
       "rating": 7.5,
-      "age_rating": "18"
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt4406178",
@@ -852,8 +1041,12 @@
       "genres": [
         "Drama"
       ],
+      "genres_en": [
+        "Drama"
+      ],
       "rating": 7.7,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt10946316",
@@ -874,9 +1067,13 @@
         "Misterio",
         "Sci-Fi & Fantasy"
       ],
+      "genres_en": [
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
       "runtime": "58 min",
       "rating": 7.5,
-      "age_rating": "16"
+      "age_rating": "TV-MA"
     }
   ]
 }
