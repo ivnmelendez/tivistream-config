@@ -68,7 +68,7 @@
       ],
       "runtime": "129 min",
       "rating": 7.5,
-      "age_rating": "R"
+      "age_rating_us": "R"
     },
     {
       "id": "tt29611136",
@@ -96,7 +96,7 @@
       ],
       "runtime": "105 min",
       "rating": 7.5,
-      "age_rating": "R"
+      "age_rating_us": "R"
     },
     {
       "id": "tt32213169",
@@ -202,7 +202,7 @@
       ],
       "runtime": "97 min",
       "rating": 7.1,
-      "age_rating": "R"
+      "age_rating_us": "R"
     },
     {
       "id": "tt39316936",
@@ -230,7 +230,7 @@
       ],
       "runtime": "110 min",
       "rating": 6.1,
-      "age_rating": "PG-13"
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt18351090",
@@ -289,7 +289,7 @@
       ],
       "runtime": "107 min",
       "rating": 7.2,
-      "age_rating": "PG"
+      "age_rating_us": "PG"
     },
     {
       "id": "tt38258118",
@@ -359,7 +359,7 @@
       ],
       "runtime": "112 min",
       "rating": 6.5,
-      "age_rating": "R"
+      "age_rating_us": "R"
     },
     {
       "id": "tt37020296",
@@ -385,7 +385,7 @@
       ],
       "runtime": "115 min",
       "rating": 6.8,
-      "age_rating": "R"
+      "age_rating_us": "R"
     },
     {
       "id": "tt6611324",
@@ -412,7 +412,7 @@
       ],
       "runtime": "109 min",
       "rating": 6.8,
-      "age_rating": "PG-13"
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt14129116",
@@ -441,7 +441,7 @@
       ],
       "runtime": "106 min",
       "rating": 7.2,
-      "age_rating": "R"
+      "age_rating_us": "R"
     },
     {
       "id": "tt27803347",
@@ -464,7 +464,7 @@
       ],
       "runtime": "102 min",
       "rating": 6.4,
-      "age_rating": "NR"
+      "age_rating_us": "NR"
     },
     {
       "id": "tt29256561",
@@ -490,7 +490,7 @@
       ],
       "runtime": "99 min",
       "rating": 5.2,
-      "age_rating": "R"
+      "age_rating_us": "R"
     },
     {
       "id": "tt33184695",
@@ -513,7 +513,7 @@
       ],
       "runtime": "99 min",
       "rating": 8.0,
-      "age_rating": "R"
+      "age_rating_us": "R"
     },
     {
       "id": "tt33764258",
@@ -566,7 +566,7 @@
       ],
       "runtime": "91 min",
       "rating": 5.8,
-      "age_rating": "R"
+      "age_rating_us": "R"
     },
     {
       "id": "tt20564678",
@@ -681,7 +681,7 @@
       ],
       "runtime": "114 min",
       "rating": 6.2,
-      "age_rating": "R"
+      "age_rating_us": "R"
     },
     {
       "id": "tt15095848",
@@ -735,7 +735,7 @@
       ],
       "runtime": "107 min",
       "rating": 6.3,
-      "age_rating": "PG-13"
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt37202764",
@@ -816,7 +816,7 @@
       ],
       "runtime": "103 min",
       "rating": 6.9,
-      "age_rating": "PG"
+      "age_rating_us": "PG"
     },
     {
       "id": "tt46082332",
@@ -915,7 +915,7 @@
       ],
       "runtime": "80 min",
       "rating": 6.1,
-      "age_rating": "R"
+      "age_rating_us": "R"
     },
     {
       "id": "tt39453578",
@@ -943,7 +943,7 @@
       ],
       "runtime": "121 min",
       "rating": 6.6,
-      "age_rating": "R"
+      "age_rating_us": "R"
     },
     {
       "id": "tt34385184",
@@ -969,7 +969,7 @@
       ],
       "runtime": "103 min",
       "rating": 7.0,
-      "age_rating": "R"
+      "age_rating_us": "R"
     },
     {
       "id": "tt39602215",
@@ -1025,7 +1025,7 @@
       ],
       "runtime": "109 min",
       "rating": 7.1,
-      "age_rating": "PG-13"
+      "age_rating_us": "PG-13"
     }
   ]
 }
