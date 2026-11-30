@@ -12,7 +12,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/nIFkyvrwXk4LIEGaImb0h8HumpC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-      "description": "Cuando Buddy joven cae al saco de regalo de Santa durante la Nochebuena, ha transportado atrás al Polo Norte y ha levantado como un elfo que hace el juguete por los ayudantes de Santa. Pero ya que se convierte en la adultez, no puede sacudir el fastidio sintiendo que no pertenece. Buddy jura de visitar Manhattan y enco"
+      "logo": "https://image.tmdb.org/t/p/w500/fql5HO5YFe3eafqOhMWwbelWiMl.png",
+      "description": "Cuando Buddy joven cae al saco de regalo de Santa durante la Nochebuena, ha transportado atrás al Polo Norte y ha levantado como un elfo que hace el juguete por los ayudantes de Santa. Pero ya que se convierte en la adultez, no puede sacudir el fastidio sintiendo que no pertenece. Buddy jura de visitar Manhattan y enco",
+      "genres": [
+        "Comedia",
+        "Familia",
+        "Fantasía"
+      ],
+      "runtime": "97 min",
+      "rating": 6.7,
+      "age_rating": "PG"
     },
     {
       "id": "tt0212338",
@@ -25,7 +34,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/yJioJIJn3cWZhK1mj4SYP44enUh.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qcVrlyPFlPgCsmzorvELvpJN9Be.jpg",
-      "description": "El enfermero Greg Focker conoce a los padres de su novia antes de proponerle matrimonio, pero el desconfiado padre de su novia es la peor pesadilla de cualquier cita."
+      "logo": "https://image.tmdb.org/t/p/w500/4tSUZixFsm89z5IIXcptOxBzBUX.png",
+      "description": "El enfermero Greg Focker conoce a los padres de su novia antes de proponerle matrimonio, pero el desconfiado padre de su novia es la peor pesadilla de cualquier cita.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "runtime": "108 min",
+      "rating": 6.7,
+      "age_rating": "APTA"
     },
     {
       "id": "tt1931533",
@@ -39,7 +56,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/vtFTwRFJoxNFZi6Lin1RtbY0kXL.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6KrodMTWn9hNZBhrwOYd8snqtVp.jpg",
-      "description": "Un guionista (Colin Farrell) busca inspiración para su próximo trabajo, en el que dos excéntricos amigos (Sam Rockwell y Christopher Walken) planean secuestrar a un perro. El asunto se complica cuando el animal de compañía de un mafioso desaparece."
+      "logo": "https://image.tmdb.org/t/p/w500/wFZ8OmnSQlqd1WZfLQd1JLcLlv0.png",
+      "description": "Un guionista (Colin Farrell) busca inspiración para su próximo trabajo, en el que dos excéntricos amigos (Sam Rockwell y Christopher Walken) planean secuestrar a un perro. El asunto se complica cuando el animal de compañía de un mafioso desaparece.",
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "runtime": "110 min",
+      "rating": 6.8,
+      "age_rating": "C"
     },
     {
       "id": "tt0780536",
@@ -53,7 +78,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/i5xoTabhskqM6syMY2CDCb5WFDm.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dtGxDOcFssdUUTYBr6M6INXTI1e.jpg",
-      "description": "Después de un trabajo complicado, Harry, el jefe londinense de ambos, les manda a descansar dos semanas a esta ciudad. Sintiéndose totalmente fuera de lugar entre la arquitectura gótica, los canales y las calles adoquinadas, los dos asesinos pasan el día haciendo de turistas. Ray, que no consigue olvidar las brutales i"
+      "logo": "https://image.tmdb.org/t/p/w500/loqkFAOZ8egRaue7xcK6iQCcrVg.png",
+      "description": "Después de un trabajo complicado, Harry, el jefe londinense de ambos, les manda a descansar dos semanas a esta ciudad. Sintiéndose totalmente fuera de lugar entre la arquitectura gótica, los canales y las calles adoquinadas, los dos asesinos pasan el día haciendo de turistas. Ray, que no consigue olvidar las brutales i",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Crimen"
+      ],
+      "runtime": "108 min",
+      "rating": 7.5,
+      "age_rating": "C"
     },
     {
       "id": "tt2283362",
@@ -67,7 +101,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/ArTeEtWtpxVcXlNoxBgko1gLGnE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zZKmEmRDc7ZjFucPm2UGNgDRlDc.jpg",
-      "description": "Un videojuego absorbe a cuatro estudiantes. Una vez en la selva, deben embarcarse en una búsqueda en sus avatares, que no coinciden para nada con la realidad."
+      "logo": "https://image.tmdb.org/t/p/w500/gCkQdggOXou5EbmQWIWsYLqOsw0.png",
+      "description": "Un videojuego absorbe a cuatro estudiantes. Una vez en la selva, deben embarcarse en una búsqueda en sus avatares, que no coinciden para nada con la realidad.",
+      "genres": [
+        "Aventura",
+        "Comedia",
+        "Fantasía"
+      ],
+      "runtime": "119 min",
+      "rating": 6.8,
+      "age_rating": "B"
     },
     {
       "id": "tt14849194",
@@ -80,7 +123,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/aZj21Kcmazecm6VDBn4bYU4evi3.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
-      "description": "Un instructor cascarrabias en una prestigiosa escuela estadounidense se ve obligado a permanecer en el campus durante las vacaciones de Navidad para cuidar de un grupo de estudiantes que no tienen a dónde ir. Con el tiempo, establece un vínculo inesperado con uno de ellos, un problemático alumno, y con la jefa de cocin"
+      "logo": "https://image.tmdb.org/t/p/w500/pkLS32WYa9eO9SKEDcfFoxZooU6.png",
+      "description": "Un instructor cascarrabias en una prestigiosa escuela estadounidense se ve obligado a permanecer en el campus durante las vacaciones de Navidad para cuidar de un grupo de estudiantes que no tienen a dónde ir. Con el tiempo, establece un vínculo inesperado con uno de ellos, un problemático alumno, y con la jefa de cocin",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "runtime": "133 min",
+      "rating": 7.6,
+      "age_rating": "B"
     },
     {
       "id": "tt0208092",
@@ -94,7 +145,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/ziWecvSRGjqeNKPx3kMqlYwssDo.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/32V4uHVRU2fbDsQl1dsYsZm3uba.jpg",
-      "description": "Franky es un ladrón de diamantes que tiene que entregar un valioso ejemplar a su jefe Avi, pero, antes de hacerlo, se deja convencer por un tal Boris para apostar en un combate ilegal de boxeo. En realidad, se trata de una trampa para arrebatarle el diamante. Cuando Avi se entera, contrata a Tony para encontrar a Frank"
+      "logo": "https://image.tmdb.org/t/p/w500/jwzpAN8vYGr9pC0dTKR8k7Zi6KH.png",
+      "description": "Franky es un ladrón de diamantes que tiene que entregar un valioso ejemplar a su jefe Avi, pero, antes de hacerlo, se deja convencer por un tal Boris para apostar en un combate ilegal de boxeo. En realidad, se trata de una trampa para arrebatarle el diamante. Cuando Avi se entera, contrata a Tony para encontrar a Frank",
+      "genres": [
+        "Crimen",
+        "Comedia"
+      ],
+      "runtime": "104 min",
+      "rating": 7.8,
+      "age_rating": "18"
     },
     {
       "id": "tt15671028",
@@ -108,7 +167,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/aUtjDS46VWJm6Tc3Bsk7BAJBwFN.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rRcNmiH55Tz0ugUsDUGmj8Bsa4V.jpg",
-      "description": "A punto de perder la casa en la que creció, Maddie descubre un intrigante anuncio clasificado de un trabajo: padres helicóptero millonarios buscan a alguien para poder “salir” con su hijo introvertido de 19 años, Percy, antes de que se vaya a la universidad. Para su sorpresa, Maddie, pronto descubre que el extraño Perc"
+      "logo": "https://image.tmdb.org/t/p/w500/4TLuBMxCGG3nf9xzAbCeImuurHE.png",
+      "description": "A punto de perder la casa en la que creció, Maddie descubre un intrigante anuncio clasificado de un trabajo: padres helicóptero millonarios buscan a alguien para poder “salir” con su hijo introvertido de 19 años, Percy, antes de que se vaya a la universidad. Para su sorpresa, Maddie, pronto descubre que el extraño Perc",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "runtime": "104 min",
+      "rating": 6.7,
+      "age_rating": "B-15"
     },
     {
       "id": "tt1570728",
@@ -123,7 +190,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/gBFzkVslmiHVuwwjJ8cl9JZGrmg.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vyrCniZsrXZAW08eECKIp1BMLPh.jpg",
-      "description": "La situación del cuarentón y puritano Cal Weaver es perfecta: tiene un buen trabajo, una bonita casa y unos hijos estupendos y está casado con el amor de su adolescencia. Sin embargo, cuando Cal se entera de que su esposa, Emily, le ha engañado y quiere divorciarse, su vida ‘perfecta’ se desmorona. Para colmo, en el ac"
+      "logo": "https://image.tmdb.org/t/p/w500/AncwdOUzbu1MrwCDVMLF6ZJnXQ6.png",
+      "description": "La situación del cuarentón y puritano Cal Weaver es perfecta: tiene un buen trabajo, una bonita casa y unos hijos estupendos y está casado con el amor de su adolescencia. Sin embargo, cuando Cal se entera de que su esposa, Emily, le ha engañado y quiere divorciarse, su vida ‘perfecta’ se desmorona. Para colmo, en el ac",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": "118 min",
+      "rating": 7.3,
+      "age_rating": "7"
     },
     {
       "id": "tt1119646",
@@ -138,7 +214,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/kZaaJQEi7n3mrBct1H3l2g45Ijb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iuRVt8tFiXDPGgzavhuSa3QHRxD.jpg",
-      "description": "El novio y tres amigos organizan una despedida de soltero en Las Vegas. Como era de esperar, a la mañana siguiente tienen una resaca tan monumental que no pueden recordar nada de lo ocurrido la noche anterior. Lo más extraordinario es que el novio ha desaparecido y en la suite del hotel se encuentran un tigre y un bebé"
+      "logo": "https://image.tmdb.org/t/p/w500/ciErZtCdboxyCjJxf468krLNRjX.png",
+      "description": "El novio y tres amigos organizan una despedida de soltero en Las Vegas. Como era de esperar, a la mañana siguiente tienen una resaca tan monumental que no pueden recordar nada de lo ocurrido la noche anterior. Lo más extraordinario es que el novio ha desaparecido y en la suite del hotel se encuentran un tigre y un bebé",
+      "genres": [
+        "Comedia"
+      ],
+      "runtime": "100 min",
+      "rating": 7.3,
+      "age_rating": "B-15"
     },
     {
       "id": "tt0425112",
@@ -152,7 +235,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/ztc4MsACNiZ8CvRUzTuDTOHgxyA.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9rMSCFH9zhv1vILpEZQlUJs9iUm.jpg",
-      "description": "Nicholas Angel (Simon Pegg) es, sin duda alguna, el mejor policía de Londres. Sus detenciones superan en un 400% al segundo mejor agente del Cuerpo. Es tan bueno que, comparado a él, cualquier poli es malo. Por eso sus superiores deciden trasladarle a un lugar en que su talento no ponga a nadie en evidencia, a Sandford"
+      "logo": "https://image.tmdb.org/t/p/w500/lP35PRKOWyUBH1aGPmnCIbVq6kt.png",
+      "description": "Nicholas Angel (Simon Pegg) es, sin duda alguna, el mejor policía de Londres. Sus detenciones superan en un 400% al segundo mejor agente del Cuerpo. Es tan bueno que, comparado a él, cualquier poli es malo. Por eso sus superiores deciden trasladarle a un lugar en que su talento no ponga a nadie en evidencia, a Sandford",
+      "genres": [
+        "Crimen",
+        "Acción",
+        "Comedia"
+      ],
+      "runtime": "121 min",
+      "rating": 7.6,
+      "age_rating": "16"
     },
     {
       "id": "tt0829482",
@@ -168,7 +260,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/hx6sr6iMpqy2uxs7Gl6Kdq7jwLH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/coru98UcFBzJIU7bxZguxaePgu0.jpg",
-      "description": "En una de sus últimas noches como estudiantes de instituto, Evan y Seth , dos amigos inadaptados, tropezarán con diversas dificultades para comprar bebidas para una fiesta a la que han invitado a las chicas de sus sueños. En su peripecia les acompañará el indescriptible McLovin, otro inadaptado que acaba de comprarse u"
+      "logo": "https://image.tmdb.org/t/p/w500/v3PfwyHHG4hNzQC03YpkxJhsRYB.png",
+      "description": "En una de sus últimas noches como estudiantes de instituto, Evan y Seth , dos amigos inadaptados, tropezarán con diversas dificultades para comprar bebidas para una fiesta a la que han invitado a las chicas de sus sueños. En su peripecia les acompañará el indescriptible McLovin, otro inadaptado que acaba de comprarse u",
+      "genres": [
+        "Comedia"
+      ],
+      "runtime": "118 min",
+      "rating": 7.3,
+      "age_rating": "18"
     },
     {
       "id": "tt4627382",
@@ -182,7 +281,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/yoc4yqlsqnJ6Y4SrbouE54jRuRq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/E7hhuSZ1U5xymN2Olg2EOr4N4P.jpg",
-      "description": "Después de escapar de prisión, el exsoldado y ladrón profesional Jeffrey Manchester encuentra refugio en una tienda Toys \"R\" Us, donde logra sobrevivir durante meses sin ser descubierto mientras planea su próximo movimiento. Sin embargo, cuando se enamora de una madre divorciada, su doble vida comienza a desmoronarse."
+      "logo": "https://image.tmdb.org/t/p/w500/5eGctSGF6iBtkl2G5TOGZmDcPwv.png",
+      "description": "Después de escapar de prisión, el exsoldado y ladrón profesional Jeffrey Manchester encuentra refugio en una tienda Toys \"R\" Us, donde logra sobrevivir durante meses sin ser descubierto mientras planea su próximo movimiento. Sin embargo, cuando se enamora de una madre divorciada, su doble vida comienza a desmoronarse.",
+      "genres": [
+        "Crimen",
+        "Comedia",
+        "Drama"
+      ],
+      "runtime": "126 min",
+      "rating": 7.0,
+      "age_rating": "B"
     },
     {
       "id": "tt0381707",
@@ -197,7 +305,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/9oXAJaR58sukn59HmFZzDCy79E5.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/di47xqYMCYpjqwnqNlO17X5qXMX.jpg",
-      "description": "Dos hermanos y agentes del FBI, Kevin y Marcus, han desempeñado y fracasado torpemente en casos que se les han asignado y su jefe enojado les advierte que la próxima vez que hagan mal cualquier misión serán despedidos. Ambos se disponen a esforzarse por tratar de no volver a fracasar y demostrar que son grandes agentes"
+      "logo": "https://image.tmdb.org/t/p/w500/bBnlr4bgl3UOUcKAyuzVzoRFUN8.png",
+      "description": "Dos hermanos y agentes del FBI, Kevin y Marcus, han desempeñado y fracasado torpemente en casos que se les han asignado y su jefe enojado les advierte que la próxima vez que hagan mal cualquier misión serán despedidos. Ambos se disponen a esforzarse por tratar de no volver a fracasar y demostrar que son grandes agentes",
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "runtime": "109 min",
+      "rating": 7.0,
+      "age_rating": "PG-13"
     },
     {
       "id": "tt1723121",
@@ -213,7 +329,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/30kgV3DZGe79ZDCprdtCRFWyrcv.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jxDo3i2f6Ab1XeTWjdNDkkZYEju.jpg",
-      "description": "El distribuidor de marihuana David aprende por las malas que ninguna buena acción queda sin castigo; él intenta ayudar a algunos jóvenes y es sorprendido por unos criminales, perdiendo su dinero y producto. David está endeudado con su proveedor y para solucionar el problema debe ir a México para recoger un cargamento d"
+      "logo": "https://image.tmdb.org/t/p/w500/uo8tb0xwpt01sfxBREZv2w65zuP.png",
+      "description": "El distribuidor de marihuana David aprende por las malas que ninguna buena acción queda sin castigo; él intenta ayudar a algunos jóvenes y es sorprendido por unos criminales, perdiendo su dinero y producto. David está endeudado con su proveedor y para solucionar el problema debe ir a México para recoger un cargamento d",
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "runtime": "118 min",
+      "rating": 6.8,
+      "age_rating": "C"
     },
     {
       "id": "tt2005151",
@@ -227,7 +351,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/jwBcQXp7WgYgrcANpnuLCCfLpkK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/oNoprEND25zXR6Fns8cIZUkuoMc.jpg",
-      "description": "Con la guerra en Irak en toda su furia, un joven ofrece a su amigo de la infancia la oportunidad de ganar mucho dinero al convertirse en un vendedor internacional de armas. Juntos, explotan una iniciativa del gobierno que permite a las empresas de participar en contratos militares. Pero pronto se verán involucrados en "
+      "logo": "https://image.tmdb.org/t/p/w500/umcfCDUBPzgxK7909jQTJupNMeH.png",
+      "description": "Con la guerra en Irak en toda su furia, un joven ofrece a su amigo de la infancia la oportunidad de ganar mucho dinero al convertirse en un vendedor internacional de armas. Juntos, explotan una iniciativa del gobierno que permite a las empresas de participar en contratos militares. Pero pronto se verán involucrados en ",
+      "genres": [
+        "Comedia",
+        "Crimen",
+        "Drama"
+      ],
+      "runtime": "114 min",
+      "rating": 7.0,
+      "age_rating": "C"
     },
     {
       "id": "tt1386588",
@@ -241,7 +374,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/7fWnVlMg3mooXwW3nxOT8nbhteX.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nHyri67CN6juBR6hmOefCn9oGf8.jpg",
-      "description": "Allen Gamble y Terry Hoitz son dos policías de Nueva York que viven a la sombra de los héroes del cuerpo, los superagentes Christopher Danson y P.K. Highsmith. Pero cuando las cosas se tuerzan en la gran manzana, esta peculiar pareja tendrá que abandonar la comisaría y entrar en acción."
+      "logo": "https://image.tmdb.org/t/p/w500/7sgkaLNuKtplNZoRoqRuT7T6pDY.png",
+      "description": "Allen Gamble y Terry Hoitz son dos policías de Nueva York que viven a la sombra de los héroes del cuerpo, los superagentes Christopher Danson y P.K. Highsmith. Pero cuando las cosas se tuerzan en la gran manzana, esta peculiar pareja tendrá que abandonar la comisaría y entrar en acción.",
+      "genres": [
+        "Comedia",
+        "Acción",
+        "Crimen"
+      ],
+      "runtime": "107 min",
+      "rating": 6.3,
+      "age_rating": "7"
     },
     {
       "id": "tt0088930",
@@ -255,7 +397,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/kC5uKt0b9dZwPuuH1P9nImYFhhZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rsclb1vtH6IkxmVBuCC37biEBT.jpg",
-      "description": "Un heterogéneo grupo de personas se reúne a cenar en una lujosa mansión y uno de los asistentes aparece muerto durante la velada. Ahora, deben averiguar quién de ellos ha sido el culpable. Una tarea complicada teniendo en cuenta que todos ellos tenían motivos suficientes para cometer el crimen. Película basada en el cé"
+      "logo": "https://image.tmdb.org/t/p/w500/diHt68qoJirQms7TbEjukYpW2aH.png",
+      "description": "Un heterogéneo grupo de personas se reúne a cenar en una lujosa mansión y uno de los asistentes aparece muerto durante la velada. Ahora, deben averiguar quién de ellos ha sido el culpable. Una tarea complicada teniendo en cuenta que todos ellos tenían motivos suficientes para cometer el crimen. Película basada en el cé",
+      "genres": [
+        "Comedia",
+        "Crimen",
+        "Misterio"
+      ],
+      "runtime": "94 min",
+      "rating": 7.2,
+      "age_rating": "12"
     },
     {
       "id": "tt1232829",
@@ -270,7 +421,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/qnaQVp7OGaOtLbxJdvF50gWh1aa.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rXrpYOveFl76ivMmyb2612T7Q8w.jpg",
-      "description": "Dos policías novatos que eran enemigos en la preparatoria tienen una racha de mala suerte...hasta que les ordenan hacerse pasar por alumnos para atrapar a una red de narcotráfico dentro de su antigua escuela. Volviendo a su vida como adolescentes, pronto recaen en los hábitos de su juventud, poniendo en peligro el caso"
+      "logo": "https://image.tmdb.org/t/p/w500/hEw9jWA191KmCfiqnGtvBSn095H.png",
+      "description": "Dos policías novatos que eran enemigos en la preparatoria tienen una racha de mala suerte...hasta que les ordenan hacerse pasar por alumnos para atrapar a una red de narcotráfico dentro de su antigua escuela. Volviendo a su vida como adolescentes, pronto recaen en los hábitos de su juventud, poniendo en peligro el caso",
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Crimen"
+      ],
+      "runtime": "109 min",
+      "rating": 6.9,
+      "age_rating": "B-15"
     },
     {
       "id": "tt1478338",
@@ -283,7 +443,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/6KRLhP1RI6PnILRncUYDcmScLFO.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1pkpV7a02phSfAPeGVmpHaQd99J.jpg",
-      "description": "Annie es una treintañera soltera del Medio Oeste, con una vida sentimental más bien precaria, a la que Lilliam, su mejor amiga, le pide que sea su dama de honor. Mientras tanto, la otra amiga de Lillian hará todo lo posible por arrebatarle el papel a la inexperta Annie."
+      "logo": "https://image.tmdb.org/t/p/w500/cAj6oovXhAYQtHAcOtSbbuNtDI.png",
+      "description": "Annie es una treintañera soltera del Medio Oeste, con una vida sentimental más bien precaria, a la que Lilliam, su mejor amiga, le pide que sea su dama de honor. Mientras tanto, la otra amiga de Lillian hará todo lo posible por arrebatarle el papel a la inexperta Annie.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "runtime": "125 min",
+      "rating": 6.5,
+      "age_rating": "B-15"
     },
     {
       "id": "tt2704998",
@@ -296,7 +464,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/cSrbnS7SItBFenF6jrKGhgFAiaq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aKPCZwkSZy2ASLo0QKeYmcoplfA.jpg",
-      "description": "Un grupo de amigos que se reúne de forma periódica para pasar una noche de juegos, se encuentran tratando de resolver el misterio de un asesinato."
+      "logo": "https://image.tmdb.org/t/p/w500/wQEBqrYi4uAyZkEkXSzgfNAzOpj.png",
+      "description": "Un grupo de amigos que se reúne de forma periódica para pasar una noche de juegos, se encuentran tratando de resolver el misterio de un asesinato.",
+      "genres": [
+        "Misterio",
+        "Comedia",
+        "Crimen"
+      ],
+      "runtime": "98 min",
+      "rating": 6.8,
+      "age_rating": "12"
     },
     {
       "id": "tt0478311",
@@ -309,7 +486,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/AqsB62u2UALTnAXGADCwSiWvjXG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8uNx4YtClqB9duM4n6jOx8vWvvl.jpg",
-      "description": "Allison Scott es una periodista de 24 años con una brillante carrera. Por desgracia, no todo sale como estaba previsto cuando, después de una noche de fiesta con el vago de Ben Stone, descubre que está embarazada. Ante la posibilidad de enfrentarse a la maternidad sola o de conocer mejor al padre, Allison decide dar un"
+      "logo": "https://image.tmdb.org/t/p/w500/a8S8CRhGPMoUTEZZPMJ5XSPIS7z.png",
+      "description": "Allison Scott es una periodista de 24 años con una brillante carrera. Por desgracia, no todo sale como estaba previsto cuando, después de una noche de fiesta con el vago de Ben Stone, descubre que está embarazada. Ante la posibilidad de enfrentarse a la maternidad sola o de conocer mejor al padre, Allison decide dar un",
+      "genres": [
+        "Comedia",
+        "Romance",
+        "Drama"
+      ],
+      "runtime": "129 min",
+      "rating": 6.3,
+      "age_rating": "B-15"
     },
     {
       "id": "tt0449059",
@@ -322,7 +508,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/qE2ii6o1ndrhpI5ZYpxStvF5sKN.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/twdtjJm31AExNx73DXaD4KRNU9c.jpg",
-      "description": "Una familia muy diversa se amontona en una vieja camioneta y viaja por carretera a California para que la pequeña Olive compita en un concurso de belleza."
+      "logo": "https://image.tmdb.org/t/p/w500/oPfFiq8VidEXQCifnN3hOMMDfPw.png",
+      "description": "Una familia muy diversa se amontona en una vieja camioneta y viaja por carretera a California para que la pequeña Olive compita en un concurso de belleza.",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "runtime": "102 min",
+      "rating": 7.7,
+      "age_rating": "B"
     },
     {
       "id": "tt0838283",
@@ -335,7 +529,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/z2qCRmworrA5F0WKrAeTGrAsYeg.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/247H2jS9Te9TTmKDcAMg3LN5gmI.jpg",
-      "description": "Aunque Brennan Huff (Will Ferrell) tiene casi cuarenta años, sigue viviendo con su madre Nancy (Mary Steenburgen) y se conforma con conseguir, de vez en cuando, empleos esporádicos. Dale Doback (John C. Reilly), es un parado profesional de cuarenta años que vive con su padre, Robert (Richard Jenkins). Cuando Nancy y Ro"
+      "logo": "https://image.tmdb.org/t/p/w500/e42BPhe6xZq3HsOkP90jmDBKwor.png",
+      "description": "Aunque Brennan Huff (Will Ferrell) tiene casi cuarenta años, sigue viviendo con su madre Nancy (Mary Steenburgen) y se conforma con conseguir, de vez en cuando, empleos esporádicos. Dale Doback (John C. Reilly), es un parado profesional de cuarenta años que vive con su padre, Robert (Richard Jenkins). Cuando Nancy y Ro",
+      "genres": [
+        "Comedia"
+      ],
+      "runtime": "98 min",
+      "rating": 6.6,
+      "age_rating": "12"
     },
     {
       "id": "tt4698684",
@@ -349,7 +550,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/1xuCaDEYS18i8zuadVXwhcvN4pC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ixpUtvrZNwk6LBObXaNH8fh4FYf.jpg",
-      "description": "Ricky es un rebelde chico de ciudad de doce años al que no encuentran hogar de acogida para él, salvo una granja en medio de la nada con una pareja; ella encantadora, él, arisco y solitario. Cuando comienza a sentirse a gusto, un problema imprevisto dará pie a una caza humana por el campo neozelandés."
+      "logo": "https://image.tmdb.org/t/p/w500/adzarAOfTOV5LsPbydr2exRjjYB.png",
+      "description": "Ricky es un rebelde chico de ciudad de doce años al que no encuentran hogar de acogida para él, salvo una granja en medio de la nada con una pareja; ella encantadora, él, arisco y solitario. Cuando comienza a sentirse a gusto, un problema imprevisto dará pie a una caza humana por el campo neozelandés.",
+      "genres": [
+        "Aventura",
+        "Comedia",
+        "Drama"
+      ],
+      "runtime": "101 min",
+      "rating": 7.6,
+      "age_rating": "12"
     },
     {
       "id": "tt0396269",
@@ -364,7 +574,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/4ggYJCTPg2xs6AEYdce3OeoqRew.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/m1WSBzJ3uZ0WmxRBt1dpGUfNq7J.jpg",
-      "description": "John y su amigo, Jeremy son criminales emocionales que saben cómo usar las esperanzas y los sueños de una mujer para su propio beneficio carnal. Su modus operandi: colarse en bodas. Normalmente, se reúnen con los invitados que desean brindar por el día romántico con una conexión aleatoria. Pero cuando John conoce a Cla"
+      "logo": "https://image.tmdb.org/t/p/w500/3A3RghIYSMEBTJEmBI5uvGtHrNr.png",
+      "description": "John y su amigo, Jeremy son criminales emocionales que saben cómo usar las esperanzas y los sueños de una mujer para su propio beneficio carnal. Su modus operandi: colarse en bodas. Normalmente, se reúnen con los invitados que desean brindar por el día romántico con una conexión aleatoria. Pero cuando John conoce a Cla",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "runtime": "128 min",
+      "rating": 6.5,
+      "age_rating": "B-15"
     },
     {
       "id": "tt0356150",
@@ -379,7 +597,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/hw3jJDC1I7d8Cu3e75fx30SZESm.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kg8na5u6qdCydm7cK7p2I0zQmgr.jpg",
-      "description": "Cuando la berlinense Mieke se declara vía e-mail a un norteamericano Scott, éste la rechaza creyendo que es un hombre. Cuando descubre su error intenta ponerse en contacto con ella, pero resulta imposible. La única forma de conquistarla parece viajar hasta Berlín (Alemania) y para ello, en su viaje le acompañarán su am"
+      "logo": "https://image.tmdb.org/t/p/w500/eEpaZj11Cwz2P2XA7iGdb8MUsgS.png",
+      "description": "Cuando la berlinense Mieke se declara vía e-mail a un norteamericano Scott, éste la rechaza creyendo que es un hombre. Cuando descubre su error intenta ponerse en contacto con ella, pero resulta imposible. La única forma de conquistarla parece viajar hasta Berlín (Alemania) y para ello, en su viaje le acompañarán su am",
+      "genres": [
+        "Comedia"
+      ],
+      "runtime": "92 min",
+      "rating": 6.6,
+      "age_rating": "18"
     },
     {
       "id": "tt1564367",
@@ -392,7 +617,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/85f1LUrau7eAz3jiK9rI0OkrwhW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xoYEe7RvAHWC59Jbo1tdktB4v2a.jpg",
-      "description": "En un viaje de fin de semana a Hawai, un cirujano plástico convence a su leal ayudante para que se haga pasar por su próxima esposa divorciada, con el fin de encubrir una mentira descuidada que le dijo a su novia, que es muy joven."
+      "logo": "https://image.tmdb.org/t/p/w500/k5uRjH8jdVkRNurTQJjdZV45H1r.png",
+      "description": "En un viaje de fin de semana a Hawai, un cirujano plástico convence a su leal ayudante para que se haga pasar por su próxima esposa divorciada, con el fin de encubrir una mentira descuidada que le dijo a su novia, que es muy joven.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "runtime": "117 min",
+      "rating": 6.7,
+      "age_rating": "PG-13"
     },
     {
       "id": "tt0448115",
@@ -406,7 +639,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/kIFthNFctw1ZYEIMer0dVnOln78.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/o7JVhqMmrex1TPbmuxl8YXVlcfl.jpg",
-      "description": "Billy Batson, un chico astuto de 14 años, puede transformarse mágicamente en el superhéroe adulto Shazam. Sus poderes se pondrán a prueba contra el malvado Dr. Thaddeus Sivana."
+      "logo": "https://image.tmdb.org/t/p/w500/dKErsxa5t6sepft4Xnr0lvDhtSX.png",
+      "description": "Billy Batson, un chico astuto de 14 años, puede transformarse mágicamente en el superhéroe adulto Shazam. Sus poderes se pondrán a prueba contra el malvado Dr. Thaddeus Sivana.",
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Fantasía"
+      ],
+      "runtime": "132 min",
+      "rating": 7.0,
+      "age_rating": "B"
     },
     {
       "id": "tt1430607",
@@ -420,7 +662,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/hgZgCWUHzSV4jNaQbOKAYdyXF0M.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hwtYE4Gs0IsBnrJ0nTZItOXlz19.jpg",
-      "description": "Con trucos más propios de espías, Santa y sus elfos de elite logran repartir en una sola noche los millones de regalos a los niños del mundo. ¿Qué significa que un solo niño no haya recibido su obsequio? ¡Todo! Pero será tarea del hijo menor de Santa, Arthur, enmendar este error y cumplir con la promesa de Navidad. Con"
+      "logo": "https://image.tmdb.org/t/p/w500/sriN3K5etvQTsgxX3BcIe1MWEqM.png",
+      "description": "Con trucos más propios de espías, Santa y sus elfos de elite logran repartir en una sola noche los millones de regalos a los niños del mundo. ¿Qué significa que un solo niño no haya recibido su obsequio? ¡Todo! Pero será tarea del hijo menor de Santa, Arthur, enmendar este error y cumplir con la promesa de Navidad. Con",
+      "genres": [
+        "Drama",
+        "Animación",
+        "Familia",
+        "Comedia"
+      ],
+      "runtime": "97 min",
+      "rating": 6.8,
+      "age_rating": "A"
     },
     {
       "id": "tt0800039",
@@ -434,7 +686,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/zbsh7n5V87cwOmZW4HtVwxevCVz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xe0kqei6uS5qzcSEb2bmokld0YN.jpg",
-      "description": "Peter Bretter es un músico desconocido que ha pasado seis años de su vida idolatrando a su novia, la estrella televisiva Sarah Marshall. Es el típico chico que le guarda el bolso mientras la fotografían los paparazzi y al que ella olvida mencionar en sus discursos de agradecimiento. Pero el mundo de Peter se derrumba c"
+      "logo": "https://image.tmdb.org/t/p/w500/hIgMMW1HRbvwZlVNjYFduA1EUdN.png",
+      "description": "Peter Bretter es un músico desconocido que ha pasado seis años de su vida idolatrando a su novia, la estrella televisiva Sarah Marshall. Es el típico chico que le guarda el bolso mientras la fotografían los paparazzi y al que ella olvida mencionar en sus discursos de agradecimiento. Pero el mundo de Peter se derrumba c",
+      "genres": [
+        "Comedia",
+        "Romance",
+        "Drama"
+      ],
+      "runtime": "111 min",
+      "rating": 6.5,
+      "age_rating": "R"
     },
     {
       "id": "tt2361509",
@@ -447,7 +708,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/5vpyzEwoE0MSfF7kFaP6YE3E2rR.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/i8Q2Ei2dPliMLgPWYhRTxIDzh7r.jpg",
-      "description": "En Pasante de moda, Ben Whittaker es un viudo de 70 años de edad que ha descubierto que la jubilación no es tan fabulosa como la cuentan. Al aprovechar una oportunidad para volver a la actividad, se convierte en practicante sénior en un sitio en línea de modas, fundado y manejado por Jules Ostin."
+      "logo": "https://image.tmdb.org/t/p/w500/bITaW7AFRM6Y1ausoa0Qs8i7TSy.png",
+      "description": "En Pasante de moda, Ben Whittaker es un viudo de 70 años de edad que ha descubierto que la jubilación no es tan fabulosa como la cuentan. Al aprovechar una oportunidad para volver a la actividad, se convierte en practicante sénior en un sitio en línea de modas, fundado y manejado por Jules Ostin.",
+      "genres": [
+        "Comedia"
+      ],
+      "runtime": "121 min",
+      "rating": 7.2,
+      "age_rating": "B-15"
     },
     {
       "id": "tt0104952",
@@ -460,7 +728,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/aPdPboSdGLCtwbHAlUOd0WxxQ7f.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uEoaOfvWibpvjBNxFoj4MxWn0OH.jpg",
-      "description": "Debido a una serie de fatales coincidencias, dos jóvenes neoyorkinos, que viajaban al sur del país, son tomados por asesinos. Como no pueden pagar los honorarios de un buen abogado, deciden llamar al primo de uno de ellos, que es un abogado sin experiencia. En estas circunstancias, se prevé que el resultado del juicio "
+      "logo": "https://image.tmdb.org/t/p/w500/1iOtKQjtneoEzC5YESdcoTOUURo.png",
+      "description": "Debido a una serie de fatales coincidencias, dos jóvenes neoyorkinos, que viajaban al sur del país, son tomados por asesinos. Como no pueden pagar los honorarios de un buen abogado, deciden llamar al primo de uno de ellos, que es un abogado sin experiencia. En estas circunstancias, se prevé que el resultado del juicio ",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "runtime": "119 min",
+      "rating": 7.5,
+      "age_rating": "A"
     },
     {
       "id": "tt1637725",
@@ -470,7 +746,15 @@
       "tmdb_id": 72105,
       "poster": "https://image.tmdb.org/t/p/w500/rpadMMk5g2ivupPqtTQMnHIxJK0.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hkAVgWvAMmM8tj9CDEvGqMdNQBE.jpg",
-      "description": "Cuando John Bennett (Mark Wahlberg) era pequeño, deseaba que su osito de peluche Ted fuera un oso de verdad y, por desgracia, su sueño se hizo realidad. Más de veinte años después, Ted sigue con John y saca de quicio a su novia Lori, que empieza a perder la paciencia. Para colmo, a John no parece preocuparle su futuro "
+      "logo": "https://image.tmdb.org/t/p/w500/2Sy2GTJ77hMqObHsFlUkfY2CqtJ.png",
+      "description": "Cuando John Bennett (Mark Wahlberg) era pequeño, deseaba que su osito de peluche Ted fuera un oso de verdad y, por desgracia, su sueño se hizo realidad. Más de veinte años después, Ted sigue con John y saca de quicio a su novia Lori, que empieza a perder la paciencia. Para colmo, a John no parece preocuparle su futuro ",
+      "genres": [
+        "Comedia",
+        "Fantasía"
+      ],
+      "runtime": "107 min",
+      "rating": 6.5,
+      "age_rating": "B-15"
     },
     {
       "id": "tt1489887",
@@ -484,7 +768,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/uklI1yO3vE7w1GzpmGOuJ8mAXBV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cheDSO3mYmsAFQlRM91o7MK6Wcc.jpg",
-      "description": "Booksmart. Dos excelentes estudiantes y grandes amigas, en la víspera de su graduación de su instituto, de repente se dan cuenta de que podrían haberse esforzado algo menos en clase y haberse divertido más. Así que deciden hacer algo al respecto para compensar tanto estudio y tan poca diversión: recuperar los años perd"
+      "logo": "https://image.tmdb.org/t/p/w500/z4dtlEYtJi5f2PJQym1xRnvfLo2.png",
+      "description": "Booksmart. Dos excelentes estudiantes y grandes amigas, en la víspera de su graduación de su instituto, de repente se dan cuenta de que podrían haberse esforzado algo menos en clase y haberse divertido más. Así que deciden hacer algo al respecto para compensar tanto estudio y tan poca diversión: recuperar los años perd",
+      "genres": [
+        "Comedia"
+      ],
+      "runtime": "105 min",
+      "rating": 7.0,
+      "age_rating": "R"
     },
     {
       "id": "tt0398165",
@@ -499,7 +790,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/hUuCldGYaNhN6VL2DeoMPKACFFn.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/63V4wbVah1gnjckPJnSU0ZmOGAW.jpg",
-      "description": "Mariscal de campo pro, Paul Crewe y ex campeón del colegio y entrenador, Nate Scarboro cumple una condena en la misma prisión. Pedido reunir un equipo de presidiarios para tomar las guardias, Crewe alista la ayuda de Scarboro para entrenar a los presidiarios a la victoria en un juego del fútbol 'fijado' para resultar t"
+      "logo": "https://image.tmdb.org/t/p/w500/1PS1p19oLnkxjRC9NQAFTxXrIV3.png",
+      "description": "Mariscal de campo pro, Paul Crewe y ex campeón del colegio y entrenador, Nate Scarboro cumple una condena en la misma prisión. Pedido reunir un equipo de presidiarios para tomar las guardias, Crewe alista la ayuda de Scarboro para entrenar a los presidiarios a la victoria en un juego del fútbol 'fijado' para resultar t",
+      "genres": [
+        "Drama",
+        "Comedia",
+        "Crimen"
+      ],
+      "runtime": "113 min",
+      "rating": 6.7,
+      "age_rating": "B"
     },
     {
       "id": "tt0343660",
@@ -512,7 +812,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/cPTDtitf7UiP1rgV2PLQ5hGiRgY.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/v8lPo8UWKyP2tIXD8N64HfNP4Pw.jpg",
-      "description": "Henry Roth es un hombre temeroso del compromiso hasta que conoce a la bella Lucy. Se llevan bien y Henry cree que por fin ha encontrado a la chica de sus sueños, hasta que descubre que tiene pérdida de memoria a corto plazo y se olvida de él al día siguiente."
+      "logo": "https://image.tmdb.org/t/p/w500/l9uPoOwot90UMJNlngiHYcP59Jh.png",
+      "description": "Henry Roth es un hombre temeroso del compromiso hasta que conoce a la bella Lucy. Se llevan bien y Henry cree que por fin ha encontrado a la chica de sus sueños, hasta que descubre que tiene pérdida de memoria a corto plazo y se olvida de él al día siguiente.",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "runtime": "100 min",
+      "rating": 6.9,
+      "age_rating": "C"
     },
     {
       "id": "tt1282140",
@@ -526,7 +834,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/jQIpXLrdXMMjr4zedQ20rI56oSw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/30rvmoEBqovm723agDJ3QddWXcY.jpg",
-      "description": "El guión, obra del dramaturgo Bert V. Royal, es una versión moderna y en clave estudiantil de “La letra escarlata”, la novela de Nathaniel Hawthorne. Narra la historia de una joven que decide fingir que lleva una vida promiscua, creyendo que así obtendrá algún tipo de beneficio. Sin embargo, las circunstancias se volve"
+      "logo": "https://image.tmdb.org/t/p/w500/4JAJKhnR6IBMgNCWaflpd7P7QBa.png",
+      "description": "El guión, obra del dramaturgo Bert V. Royal, es una versión moderna y en clave estudiantil de “La letra escarlata”, la novela de Nathaniel Hawthorne. Narra la historia de una joven que decide fingir que lleva una vida promiscua, creyendo que así obtendrá algún tipo de beneficio. Sin embargo, las circunstancias se volve",
+      "genres": [
+        "Comedia"
+      ],
+      "runtime": "93 min",
+      "rating": 6.8,
+      "age_rating": "12"
     },
     {
       "id": "tt0454945",
@@ -541,7 +856,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/9IaHaq3W7GEr7IxdwqUs94mceyS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9ys3pySjmZiONZWAy8QhOxv5SDH.jpg",
-      "description": "Viola Johnson está en un verdadero aprieto. Las complicaciones amenazan su plan para hacerse pasar por su hermano gemelo, Sebastian, y tomar su lugar en un nuevo internado. Se enamora de su apuesto compañero de cuarto, Duke, que adora a la bella Olivia, que se ha enamorado de Sebastian. Como si eso no fuera suficiente,"
+      "logo": "https://image.tmdb.org/t/p/w500/n879yNLRWGjLbgBL1L0XhrHCcVR.png",
+      "description": "Viola Johnson está en un verdadero aprieto. Las complicaciones amenazan su plan para hacerse pasar por su hermano gemelo, Sebastian, y tomar su lugar en un nuevo internado. Se enamora de su apuesto compañero de cuarto, Duke, que adora a la bella Olivia, que se ha enamorado de Sebastian. Como si eso no fuera suficiente,",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "runtime": "105 min",
+      "rating": 6.8,
+      "age_rating": "A"
     },
     {
       "id": "tt5104604",
@@ -555,7 +878,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/8Ix63RomDVTuz6r7lib403lEF6h.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/goMGTcitprGu7YD6VZS4lUUwzRA.jpg",
-      "description": "Después de que todas las mascotas caninas de Megasaki City sean exiliadas a una isla que es un vertedero, un niño de 12 años emprende un viaje para buscar a su perro extraviado."
+      "logo": "https://image.tmdb.org/t/p/w500/pwPDW01AapXvVa5sI0xKAto1OeD.png",
+      "description": "Después de que todas las mascotas caninas de Megasaki City sean exiliadas a una isla que es un vertedero, un niño de 12 años emprende un viaje para buscar a su perro extraviado.",
+      "genres": [
+        "Aventura",
+        "Comedia",
+        "Animación"
+      ],
+      "runtime": "101 min",
+      "rating": 7.8,
+      "age_rating": "A"
     },
     {
       "id": "tt1226229",
@@ -568,7 +900,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/2pI3EsXCgERBrirQxpmJJeklRBl.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/99XKAb7zFAKDogB0DYl87bA9Hi1.jpg",
-      "description": "Aaron Greenberg es un empleado de una compañía discográfica que dispone de dos días para arrastrar a la estrella del rock Aldous Snow, empeñada en no cooperar, para dar un concierto en Hollywood. Aldous es un músico brillante y un adicto al sexo. Harto del dinero y de que nadie le lleve la contraria, busca el significa"
+      "logo": "https://image.tmdb.org/t/p/w500/1oyMzFyHkgS2RzeQ8n9YhgnXKLC.png",
+      "description": "Aaron Greenberg es un empleado de una compañía discográfica que dispone de dos días para arrastrar a la estrella del rock Aldous Snow, empeñada en no cooperar, para dar un concierto en Hollywood. Aldous es un músico brillante y un adicto al sexo. Harto del dinero y de que nadie le lleve la contraria, busca el significa",
+      "genres": [
+        "Aventura",
+        "Comedia",
+        "Música"
+      ],
+      "runtime": "109 min",
+      "rating": 6.0,
+      "age_rating": "B-15"
     },
     {
       "id": "tt3530002",
@@ -582,7 +923,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/rohl62VPf5Nb9iUCQIUD9o1AebL.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eSZSS4TJ5W67OQp77AEx3T00DYn.jpg",
-      "description": "En la ciudad de Nueva York por su tradición anual de libertinaje de Nochebuena, tres mejores amigos de toda la vida se dispusieron a encontrar el Santo Grial de las fiestas navideñas, ya que su reunión anual podría estar llegando a su fin."
+      "logo": "https://image.tmdb.org/t/p/w500/fHGmWlR5rCFeelXoTG1I6un0urI.png",
+      "description": "En la ciudad de Nueva York por su tradición anual de libertinaje de Nochebuena, tres mejores amigos de toda la vida se dispusieron a encontrar el Santo Grial de las fiestas navideñas, ya que su reunión anual podría estar llegando a su fin.",
+      "genres": [
+        "Comedia",
+        "Aventura",
+        "Fantasía"
+      ],
+      "runtime": "101 min",
+      "rating": 6.1,
+      "age_rating": "R"
     }
   ]
 }
