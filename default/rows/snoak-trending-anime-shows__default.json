@@ -56,6 +56,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
+      "runtime": "23 min",
       "rating": 8.7,
       "age_rating": "A",
       "age_rating_us": "TV-MA"
@@ -117,6 +118,7 @@
         "Sci-Fi & Fantasy",
         "Crime"
       ],
+      "runtime": "31 min",
       "rating": 8.5,
       "age_rating": "C",
       "age_rating_us": "TV-MA"
@@ -184,7 +186,7 @@
       ],
       "runtime": "24 min",
       "rating": 8.6,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt2359704",
@@ -213,7 +215,7 @@
       ],
       "runtime": "24 min",
       "rating": 8.6,
-      "age_rating": "TV-MA"
+      "age_rating_us": "TV-MA"
     },
     {
       "id": "tt5626028",
@@ -365,6 +367,7 @@
         "Sci-Fi & Fantasy",
         "Drama"
       ],
+      "runtime": "25 min",
       "rating": 8.7,
       "age_rating": "B",
       "age_rating_us": "TV-14"
@@ -518,6 +521,7 @@
         "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
+      "runtime": "41 min",
       "rating": 8.6,
       "age_rating": "B-15",
       "age_rating_us": "TV-14"
@@ -673,6 +677,7 @@
         "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
+      "runtime": "24 min",
       "rating": 9.6,
       "age_rating": "B",
       "age_rating_us": "TV-PG"
@@ -859,6 +864,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
+      "runtime": "24 min",
       "rating": 7.9
     },
     {
@@ -1070,6 +1076,7 @@
         "Comedy",
         "Sci-Fi & Fantasy"
       ],
+      "runtime": "24 min",
       "rating": 8.5,
       "age_rating": "C",
       "age_rating_us": "TV-MA"
@@ -1101,7 +1108,7 @@
       ],
       "runtime": "24 min",
       "rating": 8.6,
-      "age_rating": "TV-PG"
+      "age_rating_us": "TV-PG"
     },
     {
       "id": "tt0168366",
@@ -1130,6 +1137,7 @@
         "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
+      "runtime": "23 min",
       "rating": 8.0,
       "age_rating": "AA",
       "age_rating_us": "TV-Y7"
