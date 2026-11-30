@@ -588,6 +588,26 @@
       "rating": 6.4
     },
     {
+      "id": "tt42643242",
+      "type": "movie",
+      "title": "The Influencer Project",
+      "year": 2026,
+      "tmdb_id": 1654086,
+      "poster": "https://image.tmdb.org/t/p/w500/3yolfJrhMf8XvfKVlBB6Zetn2wS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q4WeLp7kmLAvHYpzQXEzlZWJMsn.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/suf6tOUW8vF4KtWb9to0rjWl9mz.png",
+      "description_en": "Influencer Chiara King travels to Copenhagen with a documentary crew promising an unfiltered look behind the glamorous business of online fame. But as the cameras and her devoted fans follow her every move, someone else is watching too. When an obsessive stalker begins closing in, the documentary mutates into something",
+      "genres": [
+        "Terror"
+      ],
+      "genres_en": [
+        "Horror"
+      ],
+      "runtime": "95 min",
+      "rating": 5.2,
+      "age_rating_us": "R"
+    },
+    {
       "id": "tt36842933",
       "type": "movie",
       "title": "Just an Illusion",
@@ -996,36 +1016,6 @@
       ],
       "runtime": "147 min",
       "rating": 7.5
-    },
-    {
-      "id": "tt39400541",
-      "type": "movie",
-      "title": "One Year to Live, Buy a Man",
-      "year": 2026,
-      "tmdb_id": 1654940,
-      "alt_titles": [
-        "Un poco de compañía antes de morir",
-        "余命一年、男をかう"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/4mdyjojUihFbw76GBl6ZO8E8bCh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6vGH7JZFLzFawpwCcnNweF8j3KD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uWuEAiobBEoYxkxUrdt4toKCX4d.png",
-      "logo_en": "https://image.tmdb.org/t/p/w500/xs49REuH8rgi8n8EYSwMGEZCGkY.png",
-      "description": "Yui Katakura (Ko Shibasaki) tiene 40 años, está soltera y vive entregada a una afición muy particular: ahorrar. Poco a poco, ha ido reuniendo un buen colchón para disfrutar de una jubilación tranquila. Pero todos sus planes se desmoronan cuando, tras un chequeo gratuito, le diagnostican cáncer y le dan un año de vida. ",
-      "description_en": "Given a year to live, frugal 40-year-old Yui finally lets herself spend: \"buying\" nightclub host Sena. What begins as a contract takes an unexpected turn.",
-      "genres": [
-        "Romance",
-        "Drama",
-        "Comedia"
-      ],
-      "genres_en": [
-        "Romance",
-        "Drama",
-        "Comedy"
-      ],
-      "runtime": "109 min",
-      "rating": 7.1,
-      "age_rating_us": "PG-13"
     }
   ]
 }
