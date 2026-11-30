@@ -13,7 +13,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/2x8tZBC4fhdI6zpHCldJ0WfEcoR.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9blNOmgTobqZGpt9A3JbG0mpMi3.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/CUSKIs6KWWG2cQAKg2IJ36uZxT.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/8wZSwleqOXNaqq0vzXjb5RKsXjg.png",
       "description": "Tras sufrir una brutal agresión su mujer y su hija, Paul Kersey, un ciudadano normal de Nueva York, decide vengarse acosando a todos los delincuentes de la ciudad que actúan por la noche.",
+      "description_en": "After his wife is murdered by street punks, a pacifistic New York City architect becomes a one-man vigilante squad, prowling the streets for would-be muggers after dark.",
       "genres": [
         "Crimen",
         "Drama",
@@ -36,7 +38,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/iPTjwvyBiKNW86e0MOk30r64zWQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ihBDaN7OwT7D9DVri8SmxCnuRLB.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bMlGa6zknxAHpbfnnhNcHDK2EDm.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/421v6P1vNSslUI5T61ybO1pCUJ2.png",
       "description": "Este thriller lleno de acción tiene lugar en el USS Missouri, que pronto será retirado de servicio. El ex agente de la CIA descontento Strannix, su asistente Krill y su grupo de terroristas se apoderaron del acorazado con el chantaje nuclear en mente. Han planeado para cada contingencia pero ignoran al cocinero del bar",
+      "description_en": "A disgruntled ex-CIA operative, his assistant and their assembled group of terrorists seize a battleship with nuclear blackmail in mind. They've planned for every contingency but ignore the ship's cook, former Navy SEAL Casey Ryback—an error that could be fatal.",
       "genres": [
         "Acción",
         "Suspense"
@@ -57,7 +61,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/m2eFjyjdYdMXKSakjP4iqh3eCRU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3QBW1kwihXnqhuxtVlQRHuPeYvf.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/j9hzeH71Su6puVLFpUqBzM7Le75.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/6J5jiQJtMDw3kGHCMCbWYmZweH4.png",
       "description": "Un grupo de terroristas sin pasaporte liderados por el exagente de la CIA Joshua Foss (Powers Boothe) toma como rehenes a los ocupantes del palco de honor del partido decisivo por la Stanley Cup de hockey sobre hielo, entre los que se encuentra el vicepresidente de los Estados Unidos. Amenazan con volar el estadio a la",
+      "description_en": "When a man's daughter is suddenly taken during a championship hockey game – with the captors demanding a billion dollars by game's end – he frantically sets a plan in motion to rescue her and abort an impending explosion before the final buzzer.",
       "genres": [
         "Acción",
         "Drama",
@@ -83,7 +89,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/9pce20GDwIBm3MI5eD7dDyOeI1M.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3wf5wV222vqTmz10y1vbrPgrGDf.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/20CUz3hKlsaGH2YlxWEnHbqu951.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/unKvJzCmfCPtX9dDQI5blsk1cCT.png",
       "description": "Todo el mundo en Jakarta sabe que en los barrios bajos de la ciudad hay un edificio que sirve de refugio para los criminales más peligrosos de Indonesia. Algo así como una fortaleza del mal cuya leyenda crece día a día y a la que incluso la policía teme acercarse. Pese a ello, un grupo de fuerzas especiales de élite in",
+      "description_en": "Deep in the heart of Jakarta's slums lies an impenetrable safe house for the world's most dangerous killers and gangsters. Until now, the run-down apartment block has been considered untouchable to even the bravest of police. Cloaked under the cover of pre-dawn darkness and silence, an elite swat team is tasked with ra",
       "genres": [
         "Acción",
         "Suspense",
@@ -105,7 +113,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/vydyhlv2fOqQYbzWmschOkupgOb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dTGECn8He16tZeBHQTLf6rVydE8.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/h7XtaFPIYY3NPIFP4P3JmTpBqZc.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/uqsuusdP3JsvbSrylm7RqlHuqB2.png",
       "description": "Christian Wolff es un contador y genio matemático, un hombre extremadamente tranquilo, obsesivo con el orden y con mucha más afinidad con los números que con las personas, que lleva una doble vida como asesino despiadado.",
+      "description_en": "As a math savant uncooks the books for a new client, the Treasury Department closes in on his activities and the body count starts to rise.",
       "genres": [
         "Crimen",
         "Suspense",
@@ -129,6 +139,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/xavGKawUyXPWAa6JTUkFzaRXMPF.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/ci947Tc4WbLPSa5O5mAL7rUVDbM.png",
       "description": "Bajo la hipnotizante belleza de Anna Poliatova yace un secreto que le permite desatar una imparable agilidad y fuerza y convertirse en una de las asesinas más temidas por los gobiernos del mundo.",
+      "description_en": "Beneath Anna Poliatova's striking beauty lies a secret that will unleash her indelible strength and skill to become one of the world's most feared government assassins.",
       "genres": [
         "Acción",
         "Aventura",
@@ -152,7 +163,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/aeoCkr6GwXLNjijUKq5VoKlKxRl.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jXDselREPq8TOVGM4dzBBUM7xVk.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/A8qtWHEI4kG8wWf9klKAUQ9sku4.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/97AapmS6CAhg3ZZgYQgsmstulNX.png",
       "description": "Cuenta la historia de Alita, una joven chica en el cuerpo de un cyborg que es rescatada por un científico tras ser encontrada entre los escombros de un desguace. Alita es reconstruida poco a poco, pero se da cuenta que ha perdido la memoria y no recuerda nada de lo que ha sido de ella antes de aterrizar en el desguace.",
+      "description_en": "When Alita awakens with no memory of who she is in a future world she does not recognize, she is taken in by Ido, a compassionate doctor who realizes that somewhere in this abandoned cyborg shell is the heart and soul of a young woman with an extraordinary past.",
       "genres": [
         "Acción",
         "Ciencia ficción",
@@ -174,7 +187,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/ngyFRXI2AkADPmitOzvofscpBVM.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/e29oMyfzzlWbhRlCBrzmZhlsw2m.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7sxkzhaF28AbB2ixouFcNUv434U.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/dDUDFp9djrw6bHfl3h7sagFcRHZ.png",
       "description": "Gracias a una revolucionaria tecnología que desbloquea los recuerdos genéticos, Callum Lynch vive las aventuras de su ancestro, Aguilar, en la España del siglo XV. Callum descubre que es el descendiente de una misteriosa sociedad secreta, los Asesinos, y que posee increíbles conocimientos y habilidades que le permitirá",
+      "description_en": "Through a technology that unlocks the genetic memories of his ancestor in 15th century Spain, Callum Lynch discovers he is a descendant of an ancient line of Assassins and amasses lethal skills to take on the oppressive Templar Order.",
       "genres": [
         "Acción",
         "Aventura",
@@ -197,7 +212,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/9DRFozlq1IMD7aMLzdRzWEEH6SH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/g3hni0i9iAQ13jDGOFWavJFlojc.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/uwoh89gpsUVfRFMK42AHFqqnLd3.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/6aibnV2hipHGXTz98BaP4hYACHz.png",
       "description": "Año 1989, el muro de Berlín está a punto de caer. Un agente del MI6 encubierto aparece muerto y la espía Lorraine Broughton debe encontrar por todos los medios una lista que el agente estaba intentando hacer llegar a Occidente, y en la que figuran los nombres de todos los agentes encubiertos que trabajan en Berlín orie",
+      "description_en": "An undercover MI6 agent is sent to Berlin during the Cold War to investigate the murder of a fellow agent and recover a missing list of double agents.",
       "genres": [
         "Acción",
         "Suspense"
@@ -219,6 +236,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/54yOImQgj8i85u9hxxnaIQBRUuo.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/k5XlRLzacnMtdmhdlTFEcee9Di0.png",
       "description": "Ava es una mortífera asesina a sueldo que trabaja para una organización de operaciones encubiertas, que viaja por todo el mundo acabando con aquellos objetivos que nadie más puede derribar. Cuando uno de sus encargos sale mal, Ava tendrá que luchar por una vida.",
+      "description_en": "A black ops assassin is forced to fight for her own survival after a job goes dangerously wrong.",
       "genres": [
         "Acción",
         "Suspense",
@@ -241,6 +259,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/9OaseUgtF0nFwbJIzSpRYxKRmVf.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/47ikC2Ppfeca9KWk8PeuMecVPIA.png",
       "description": "Lydia, una joven de 16 años, es acusada de haber robado una fortuna a un cartel, pero en realidad es una trampa fraguada por su novio traficante. La chica tiene que escapar con el único aliado que tiene en el mundo: su padre, John Link, un eterno fracasado, antiguo motero rebelde y ex presidiario, que se verá en la obl",
+      "description_en": "An ex-con reconnects with his estranged teenage daughter while fighting to keep her alive after she becomes a target of violent drug dealers.",
       "genres": [
         "Acción",
         "Suspense",
@@ -262,7 +281,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/3Nc4gK8naRXUy9c8u74I89zWqLg.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1LOT0yesrW1l98qYzMbzx6vCRbi.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/lVPZHQK0SaZKV3KPGBwnY3FQlBN.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/vQPGEzFBsku1pCLxG4LNrdCfhKv.png",
       "description": "Boy (Bill Skarsgård) es un joven sordomudo que deberá enfrentarse a la matriarca de la desquiciada familia Van del Koy que tiene a toda la población bajo su yugo. Tras vivir una trágica infancia, un enigmático chamán (Yayan Ruhian) le ha convertido en un instrumento de venganza listo para hacer justicia. Intentando enc",
+      "description_en": "When his family is murdered, a deaf-mute named Boy escapes to the jungle and is trained by a mysterious shaman to repress his childish imagination and become an instrument of death.",
       "genres": [
         "Crimen",
         "Suspense",
@@ -286,6 +307,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/aoof4GKwyUBN07tRN2HJXm6mSco.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bx1Ka8DE0SDxJJHXOHmGICVr6ol.png",
       "description": "Tras presenciar el homicidio de sus padres durante su infancia en Bogotá, Cataleya Restrepo se transforma en una asesina despiadada dispuesta a encontrar a los culpables.",
+      "description_en": "After witnessing her parents’ murder as a child in Bogota, Cataleya Restrepo grows up to be a stone-cold assassin. She works for her uncle as a hitman by day, but her personal time is spent engaging in vigilante murders that she hopes will lead her to her ultimate target: the mobster responsible for her parents' death.",
       "genres": [
         "Acción",
         "Suspense",
@@ -308,7 +330,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/nmpCgHM1KZZxrK0YiqIDBz3pn1x.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tlPAcPTRJmHgULtUVIasQWQQiVN.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2NGrTOMiKJguLJDo0gwsjQQY4d8.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/dLfICA9fYVFajFLdiUw8Z6FL9BJ.png",
       "description": "Un adolescente es brutalmente asesinado delante de su padre. Éste, que es el único testigo del crimen, intenta vengarse matando a cada uno de los implicados en el homicidio, pero sus actos tendrán consecuencias inesperadas.",
+      "description_en": "Nick Hume is a mild-mannered executive with a perfect life, until one gruesome night he witnesses something that changes him forever. Transformed by grief, Hume eventually comes to the disturbing conclusion that no length is too great when protecting his family.",
       "genres": [
         "Acción",
         "Crimen",
@@ -332,6 +356,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/jUqDBi02CDjqrroC3Zl8hroBbSr.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fxi93vHDr8W1rbflCcAUQjMjIyU.png",
       "description": "En un futuro cercano, Norteamérica se ha convertido en un páramo asolado por la radiactividad. Una única y gran megalópolis se extiende a lo largo de la costa este: Mega City 1. Esta inmensa y violenta urbe cuenta con una población de más de 800 millones de personas, cada una de las cuales es un infractor en potencia. ",
+      "description_en": "In the future, America is a dystopian wasteland. The latest scourge is Ma-Ma, a prostitute-turned-drug pusher with a dangerous new drug and aims to take over the city. The only possibility of stopping her is an elite group of urban police called Judges, who combine the duties of judge, jury and executioner to deliver a",
       "genres": [
         "Acción",
         "Ciencia ficción"
@@ -353,7 +378,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/fKaP5Z0cloniKAhUcH7DbsDP6O4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2QSZ4CPd8AoljAL76qM30dFft07.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7toVrwnmtSY7JuoHFXIf2mwUdgu.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/8kmF0Eig8czqXY8CHdM5H2rggNR.png",
       "description": "Tyler Rake, un intrépido mercenario que ofrece sus servicios en el mercado negro, emprende una peligrosa misión cuando es contratado para rescatar al hijo secuestrado de un señor del crimen de Bombay.",
+      "description_en": "A hardened gun-for-hire's latest mission becomes a soul-searching race to survive when he's sent into Bangladesh to rescue a drug lord's kidnapped son.",
       "genres": [
         "Acción",
         "Suspense"
@@ -375,7 +402,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/jT0Eyfw0VXlnk8sMKfyFiKj8UsK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wRxLAw4l17LqiFcPLkobriPTZAw.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yrILyTlPwn157xC3bosyHPIJYCA.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/jWC7V4ILCoGNviwfqsjOeo0eEgq.png",
       "description": "El agente altamente entrenado Tyler Rake regresa del umbral de la muerte con otra peligrosa misión: rescatar a la familia de un mafioso despiadado.",
+      "description_en": "Back from the brink of death, highly skilled commando Tyler Rake takes on another dangerous mission: saving the imprisoned family of a ruthless gangster.",
       "genres": [
         "Acción",
         "Suspense",
@@ -397,7 +426,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/uugp71KT5RYA7EkbEdZtZzs0AwW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jItFLAs2urRwwQ5rmc61LTd1les.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/kfdcGyL4GvcFzTBcUc0QxBUTXzg.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/kUbLaHVqGpVotJSq109YvFS2vVh.png",
       "description": "Después de estar encarcelado durante 10 años, Driver sale para iniciar la venganza en contra de los asesinos de su hermano. En unas cuantas horas se deshace de su primer víctima, Driver tiene a dos hombres siguiéndolo: un veterano oficial de policía y un asesino ansioso. Driver intenta mantenerse un paso delante de ell",
+      "description_en": "After 10 years in prison, Driver is now a free man with a single focus - hunting down the people responsible for brutally murdering his brother.",
       "genres": [
         "Crimen",
         "Drama",
@@ -418,6 +449,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/qq39KWLKBBJmOtj54grO58XyoXG.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/t9JMiy2Y8rJoOGGAIKF6yJkC4xE.png",
       "description": "Hanna ha sido educada por su padre, un ex-agente de la CIA, en un remoto lugar de Finlandia. Es una chica que reúne todas las cualidades de un buen soldado. Su padre la envía a cumplir una misión clandestina, que la lleva a Europa y al Norte de África. Durante el viaje tendrá que zafarse de agentes y matones que obedec",
+      "description_en": "Raised by her father, an ex-CIA agent, in the wilds of Finland, Hanna's upbringing has been geared to making her the perfect assassin. Sent into the world by her father on a mission, Hanna journeys across Europe, eluding agents dispatched after her by a ruthless intelligence operative. As she nears her ultimate target,",
       "genres": [
         "Acción",
         "Suspense",
@@ -442,7 +474,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/8KgKC7yNHJMTydQXNoQXr23YfVU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/r5bLJXXwUMp2MO5hkn4KYXIR4eO.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pJovEHO1VuxxhqltQgCi9HMixKz.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/zvsLmHcTnxrKguCyJFMCbIrQlOi.png",
       "description": "Mallory Kane es una obrera muy entrenada que trabaja para un contratista del bono estatal en las esquinas más sucias, más peligrosas del mundo. Después con éxito liberar a una periodista china sostuvo a la rehén, dos veces se cruza e ida muerta por alguien cerca de ella en su propia agencia. De repente el objetivo de a",
+      "description_en": "A black ops soldier seeks payback after she is betrayed and left for dead.",
       "genres": [
         "Acción",
         "Drama",
@@ -466,7 +500,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/cZ2xOKYOMzFJBDIquJIE1RMNNvo.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ww1eIoywghjoMzRLRIcbJLuKnJH.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pOUsUwyCbuh1BI49dYRB7YNGCTt.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/gfAnUKP6UedAtZiA4qfnYQekZkY.png",
       "description": "Jack Reacher debe descubrir la verdad detrás de una importante conspiración del gobierno para limpiar su nombre. Huyendo como un fugitivo de la ley, Reacher descubre un secreto potencial de su pasado que podría cambiar su vida para siempre.",
+      "description_en": "Years after resigning command of an elite military police unit, the nomadic, righter-of-wrongs Reacher is drawn back into the life he left behind when his friend and successor, Major Susan Turner is framed for espionage. Reacher will stop at nothing to prove her innocence and to expose the real perpetrators behind the ",
       "genres": [
         "Acción",
         "Suspense",
@@ -486,6 +522,7 @@
       "background": "https://image.tmdb.org/t/p/w1280/byflnwPMumyvrCW9SfO5Miq3647.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/8muCX6fLSd4AlIjznZjYcvcLWjc.png",
       "description": "En Tokio, una asesina despiadada ha sido envenenada antes de su última misión. Ahora tiene menos de 24 horas para descubrir quién lo hizo y cobrar venganza.",
+      "description_en": "A ruthless criminal operative has less than 24 hours to exact revenge on her enemies and in the process forms an unexpected bond with the daughter of one of her past victims.",
       "genres": [
         "Acción",
         "Suspense"
@@ -507,7 +544,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/gz8NfoPtbUsrUZ8uMr8vxWp55SL.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iffzIhuLAO38Po6sh1s6ZEVwlNL.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qeD9IJRJM3nZy4Et9OimS5B7p1k.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/mIiJMgtGAIbQVrIElG0s7lCBs50.png",
       "description": "Uma Thurman es una asesina que, el día de su boda, es atacada por los miembros de la banda de su jefe, Bill (David Carradine). Logra sobrevivir al ataque, aunque queda en coma. Cinco años después despierta con un trozo de metal en la cabeza y un gran deseo de venganza en su corazón.",
+      "description_en": "An assassin is shot by her ruthless employer, Bill, and other members of their assassination circle – but she lives to plot her vengeance.",
       "genres": [
         "Acción",
         "Crimen"
@@ -530,7 +569,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/oEbYyyl3w2dptDZCfXr8NHEHFkl.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pgG6tzJzC8mjGqhaT8IWwEk00xf.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/jun0UtokvC3Azh9UxRSmTDNfRSx.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/oWnoYWltTGSfTcUZrXYHwJ3Fl9j.png",
       "description": "Tras eliminar a algunos miembros de la banda que intentaron asesinarla el día de su boda, «Mamba Negra» (Uma Thurman) intenta acabar con los demás, especialmente con Bill, su antiguo jefe (David Carradine), que la había dado por muerta.",
+      "description_en": "The Bride unwaveringly continues on her roaring rampage of revenge against the band of assassins who had tried to kill her and her unborn child. She visits each of her former associates one-by-one, checking off the victims on her Death List Five until there's nothing left to do … but kill Bill.",
       "genres": [
         "Acción",
         "Crimen",
@@ -549,7 +590,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/rLBQd083e6VFyPMpGLjlA0JUYuv.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ozVwXlfxqNsariipatGwa5px3Pm.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/qZTAWipqD4vUT1Uq1Vuatw93oux.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/ax3ZZ1zY19ChEkZ45Ie7OxjTabt.png",
       "description": "Thriller de acción que sigue los pasos de una mujer envuelta involuntariamente en un asunto muy oscuro del que sabrá salir utilizando a sus captores, y que acabará transformándose en una guerrera despiadada cuya evolución supera la lógica humana.",
+      "description_en": "A woman, accidentally caught in a dark deal, turns the tables on her captors and transforms into a merciless warrior evolved beyond human logic.",
       "genres": [
         "Acción",
         "Ciencia ficción"
@@ -571,7 +614,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/1zpqdYXTQVN7P0obbGQ15jI7yhf.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/44Yi72Ut3NchXewQzx814ViE2dy.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/xv4xK3VGOyGMwzlraZyg7erQaf8.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/jWGbeBcoiKwtbOS2ip4rGd8zYma.png",
       "description": "Ninja Asesino narra la historia de Raizo, uno de los mejores asesinos del mundo. Raizo es un niño de la calle transformado en una máquina entrenada por el Clan Ozunu, una sociedad secreta la cual se cree que es un mito. El asesinato de uno de los amigos de Raizo por el mismo Clan hace que él huya y desaparezca. Ahora e",
+      "description_en": "Ninja Assassin follows Raizo, one of the deadliest assassins in the world. Taken from the streets as a child, he was transformed into a trained killer by the Ozunu Clan, a secret society whose very existence is considered a myth. But haunted by the merciless execution of his friend by the Clan, Raizo breaks free from t",
       "genres": [
         "Acción",
         "Aventura",
@@ -594,7 +639,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/ddO5a3tMPpQutSDQO1bESgLWadB.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/61MrK5U4w4MVL1vfwoG12zYPJ8B.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/2Np0AG1h2TN20WYwrfhEaYZqo40.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/pqsEpPXSWFgm3eSyV404VnjsUHq.png",
       "description": "La tranquila vida de Hutch Mansell, un padre de familia, se ve interrumpido cuando dos ladrones irrumpen su casa durante la noche. Impulsado por su furia latente, toma un camino brutal qué desvelará oscuros secretos que luchó por dejar atrás.",
+      "description_en": "Hutch Mansell, a suburban dad, overlooked husband, nothing neighbor — a \"nobody.\" When two thieves break into his home one night, Hutch's unknown long-simmering rage is ignited and propels him on a brutal path that will uncover dark secrets he fought to leave behind.",
       "genres": [
         "Acción",
         "Suspense"
@@ -615,7 +662,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/21agmmYf9mJo8QuphtkZA3R4gsG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/82C04rTiXYZ7c8XZv91Nu53w82Y.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/pUfTK2KZlHMd5tgxAeCIMjcyjDF.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/iGgq8VGsAnneRvbx9q3M6wqN1Rs.png",
       "description": "El ex asesino Hutch Mansell lleva a su familia a unas nostálgicas vacaciones a un parque temático de una pequeña ciudad, solo para volver a verse arrastrado a la violencia cuando se enfrentan a un operador corrupto, un sheriff corrupto y un despiadado jefe criminal.",
+      "description_en": "Former assassin Hutch Mansell takes his family on a nostalgic vacation to a small-town theme park, only to be pulled back into violence when they clash with a corrupt operator, a crooked sheriff, and a ruthless crime boss.",
       "genres": [
         "Acción",
         "Suspense",
@@ -637,7 +686,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/6YbTJhN5GJQOlZ1IyRiCyhKSiJE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lyBH2mFFU6qrHwD5QKotL2JnEb6.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/hClSVcba9Vf2AUSndaUr1DOVL46.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/458Ty20JuTIzJ7X9wNAaHyOORrq.png",
       "description": "Cuando la chica de sus sueños es secuestrada, un hombre común Nate convierte su incapacidad de no sentir dolor en una fortaleza inesperada en su lucha por recuperarla.",
+      "description_en": "When the girl of his dreams is kidnapped, everyman Nate turns his inability to feel pain into an unexpected strength in his fight to get her back.",
       "genres": [
         "Acción",
         "Comedia",
@@ -659,7 +710,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/vq3E4dNnDIoCMjPim2XfWwEuRlX.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/14HPHJnNUVAdbYKnG46WnBh4OD6.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/k9lGEnr2I9v2gbOqacXvfETHTXM.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/oO0RSuAM46zsda2oi4rljybMIxf.png",
       "description": "Riley North (Jennifer Garner) despierta de un coma y se entera de que su marido y su hija han sido brutalmente asesinados. Cuando años después el sistema que debe juzgar a los asesinos demuestra su fracaso, Riley decide tomarse la justicia por su mano.",
+      "description_en": "A grieving mother transforms herself into a vigilante following the murders of her husband and daughter, eluding the authorities to deliver her own personal brand of justice.",
       "genres": [
         "Acción",
         "Suspense"
@@ -680,7 +733,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/9upArxjNadtS4pCmooHGDI35ZNQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vpuPY4UziUCxv7gYYoaZQ3LX7to.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4x5Fk5EBzz0rwYoPCo5uPbQeTb2.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/cOq6SPb6EaXnM5mbLrUq72FRzXE.png",
       "description": "La vida pacífica de Nikki, ex heroína de guerra, se ve destrozada cuando su hija es secuestrada por una red siniestra de tráfico sexual. Inmersa en el submundo criminal, mientras es perseguida por la policía y el ejército, ella debe luchar por cualquier medio posible para rescatar a su hija.",
+      "description_en": "Nikki's life is shattered when her daughter is kidnapped. Thrust into the criminal underworld while hunted by cops and military, she must fight to rescue her child.",
       "genres": [
         "Acción",
         "Suspense"
@@ -701,7 +756,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/ttPF7duHyOpakOUg8iALzvockdd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xbQv34DdSkWJCLa3SGuLJPw1HYI.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/fPKqk2EDXx9HQGWtPzI53yTvEum.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/zDQlFUwYEObgaMyEvAIT7BydIB6.png",
       "description": "Como oficial de la CIA, Evelyn Salt juró un juramento al deber, honor y país. Su lealtad será probada cuando un desertor la acusa de ser un espía ruso. La sal sale corriendo, usando todas sus habilidades y años de experiencia como agente secreto para eludir la captura. Los esfuerzos de Salt por probar su inocencia sólo",
+      "description_en": "As a CIA officer, Evelyn Salt swore an oath to duty, honor, and country. Her loyalty will be tested when a Russian defector accuses her of being a Russian sleeper spy. She goes on the run, using all her skills and years of experience as a covert operative to elude capture, protect her husband, and stay one step ahead o",
       "genres": [
         "Acción",
         "Misterio",
@@ -724,7 +781,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/regcyuwMtiDV2ZrfF9OWmS6h3aO.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uy2trYgO8MOQfQXlvMaLhBnkUqg.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/4DNnNrHwYoVhlnWde7nUTgK1fUo.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/olv7UNXloW0rl8z17MTjx9P28Nq.png",
       "description": "Bob Lee Swagger es un ex-tirador de élite del ejército de los Estados Unidos que abandona las fuerzas armadas después del fracaso de una misión extraoficial. Cuando le piden que se reincorpore, regresa al servicio a regañadientes, pero vuelven a engañarlo. A pesar de llevar dos balas en el cuerpo y de ser el objetivo d",
+      "description_en": "A top Marine sniper, Bob Lee Swagger, leaves the military after a mission goes horribly awry and disappears, living in seclusion. He is coaxed back into service after a high-profile government official convinces him to help thwart a plot to kill the President of the United States. Ultimately double-crossed and framed f",
       "genres": [
         "Drama",
         "Acción",
@@ -743,7 +802,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/mZJ0K8RGWA4YMCErwN9jJSIP4Ve.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/l7asYmqOad01F2u0oCMM8nQjoEP.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/twdN05h7S7MfQ1NktoO8DCXO6MN.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/8ZQEEyXS8etgigeWrptogslHe41.png",
       "description": "En el Detroit de los años 70, el romántico de clase trabajadora John Miller es incriminado por un despiadado gángster tras enamorarse de su novia. Tras pasar años en prisión, regresa con una única misión: vengarse.",
+      "description_en": "In 1970s Detroit, John Miller falls for a local gangster's girl and lands in prison for a crime he didn't commit. With his life ruined, Miller plots revenge against the man who took his girl away.",
       "genres": [
         "Acción",
         "Suspense",
@@ -763,7 +824,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/l7hlmt6L0CMURJjIU4MZfvvb2v0.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/yhONPgYSsEvEvFxbpzzcj9BANgM.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/vTWwAyfrTYFLHDD4vF94JzBBBpB.png",
       "description": "Latif, un sicario profundamente religioso, lucha por equilibrar su trabajo, su fe y su faceta como padre. Tras la muerte de su esposa, emprende un viaje desesperado a través de Houston para proteger a sus hijos, enfrentándose tanto a las fuerzas que lo acorralan como a las creencias que, en su interior, amenazan con de",
+      "description_en": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within.",
       "genres": [
         "Drama",
         "Acción",
@@ -786,7 +849,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/qlDwhPwaCGXAPCtT2gDgON7AZBr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aHj7d7wSLqrg5cjAcgHhiGr97Ih.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/81qiHzkq7nWSC1TjmcXpBJAcKAm.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/5ZU5wmrsHlJAT3iyOt8Ata2wgcq.png",
       "description": "Un hombre se une a un programa de juegos en el que los concursantes, a los que se les permite ir a cualquier parte del mundo, son perseguidos por cazadores empleados para matarlos.",
+      "description_en": "Desperate to save his sick daughter, working-class Ben Richards is convinced by The Running Man's charming but ruthless producer to enter the deadly competition game as a last resort. But Ben's defiance, instincts, and grit turn him into an unexpected fan favorite — and a threat to the entire system. As ratings skyrock",
       "genres": [
         "Acción",
         "Suspense",
@@ -808,7 +873,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/jOYxV166K7b7HWnswjoZKxi3sux.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7IwBgIwoHtkQ0lYGbBbqKintSWx.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/wZRGb8m28Da6mNIK6iFN158jSv2.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/2fTybzcrh7w1IQ3zPph47NTKbYv.png",
       "description": "Una mujer acepta un trabajo como ama de llaves en un rascacielos de Nueva York, sin conocer el historial de desapariciones del edificio. Pronto se da cuenta de que la comunidad está rodeada de misterio.",
+      "description_en": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult.",
       "genres": [
         "Acción",
         "Comedia",
@@ -830,7 +897,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/wjt1Onul8zde5TF0gjlqgUOzy2g.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8IFCWQ0fQEukqNY7LAljl7DuFZf.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/7vWd2GXi6KvzBPMnYKM5800yydb.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/eZ8lhYTmmUAihIpXlD1zfOtVpbq.png",
       "description": "El Presidente de los EE.UU., James Marshall, regresa de un viaje oficial a Rusia a bordo del Boing 747 Presidencial, el famoso Air Force One. Un grupo terrorista ruso se apodera del avión y toma como rehenes a la familia y a los miembros del equipo presidencial.",
+      "description_en": "When Russian neo-nationalists hijack Air Force One, the world's most secure and extraordinary aircraft, the President is faced with a nearly impossible decision to give in to terrorist demands or sacrifice not only the country's dignity, but the lives of his wife and daughter.",
       "genres": [
         "Acción",
         "Suspense"
@@ -851,7 +920,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/tbsDLmo2Ej8YFM0HKcOGfNMTlyJ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7rKyFSg6SdLoCRCVoWLjL5k658k.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/mf5VdjXXg4SdBpeSD7F1BVw4oQY.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/qammxyQhPXaXqEnPWMmnkllGrI7.png",
       "description": "Cuando un negocio de drogas sale mal, un hastiado policía se abre paso en el submundo criminal de una ciudad corrupta para salvar al hijo de un político.",
+      "description_en": "When a drug heist swerves lethally out of control, a jaded cop fights his way through a corrupt city's criminal underworld to save a politician's son.",
       "genres": [
         "Acción",
         "Crimen",
@@ -874,7 +945,9 @@
       "poster": "https://image.tmdb.org/t/p/w500/fIRbl1stU9HkwBZRAJaYgUW8RWK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2u1YBNBlSwvBReyvI7i5z5ykQXP.jpg",
       "logo": "https://image.tmdb.org/t/p/w500/bR7euLfTue2RPaByfinwx2ZMxDm.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/xoVawJ6i0qDQ8xQ21AjGVYsnSbC.png",
       "description": "Cuando un agente de la CIA descubre comprometedores secretos de la agencia, se enfrenta a un sociópata que lo busca por todo el mundo y que le puso precio a su cabeza.",
+      "description_en": "When a shadowy CIA agent uncovers damning agency secrets, he's hunted across the globe by a sociopathic rogue operative who's put a bounty on his head.",
       "genres": [
         "Acción",
         "Suspense"
