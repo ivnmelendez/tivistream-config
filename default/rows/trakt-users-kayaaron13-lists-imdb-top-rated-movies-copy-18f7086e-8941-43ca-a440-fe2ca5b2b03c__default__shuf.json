@@ -1,902 +1,970 @@
 {
   "items": [
     {
-      "id": "tt0264464",
+      "id": "tt0364569",
       "type": "movie",
-      "title": "Catch Me If You Can",
-      "year": 2002,
-      "tmdb_id": 640,
+      "title": "Oldboy",
+      "year": 2003,
+      "tmdb_id": 670,
       "alt_titles": [
-        "Atrápame si puedes"
+        "Oldboy: Cinco días para vengarse",
+        "올드보이"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/wcWi3xIEzIjDERTZyWoqryQGURA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eS3xZQ1C8lt6mm4K5lTmjbYn2HE.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/7w3bs2ep4yEWJnjm5Us2NnWQk0a.png",
-      "description": "Basada en una historia real. En los años sesenta, Frank W. Abagnale era un joven y escurridizo delincuente que adoptaba diversas identidades (médico, abogado o copiloto de líneas aéreas). Carl Hanratty, un agente del FBI, tenía la misión de seguir su pista y capturarlo para llevarlo ante la justicia, pero Frank siempre",
+      "poster": "https://image.tmdb.org/t/p/w500/kHZPjZi6BVimy4p3EW3Nkpxu1Y0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rwf5SUTiEsmfkXAgy15R0UtJUtv.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6ipkwcs7iXUGcrCGXgYERduuTtV.png",
+      "description": "Min-sik Choi es un hombre de negocios coreano que un día es secuestrado y confinado durante años en una celda en la que sólo hay una televisión. Y, sin embargo, ignora por qué razón está allí...",
+      "description_en": "With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors.",
+      "genres": [
+        "Suspense",
+        "Misterio"
+      ],
+      "runtime": "120 min",
+      "rating": 8.2,
+      "age_rating": "C"
+    },
+    {
+      "id": "tt1675434",
+      "type": "movie",
+      "title": "The Intouchables",
+      "year": 2011,
+      "tmdb_id": 77338,
+      "alt_titles": [
+        "Amigos Intocables",
+        "Intouchables",
+        "Amigos",
+        "Intocable"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/fvX8t8VhUxz1YkYKCJTxSkDiZDY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q6OGlZ1KMEb14AC8KbPCxyNOal6.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pjoVCK0DxYnmmSbujguQOFPF1nJ.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/9G7XvPEjWBjnsQUiX5I1WMM37Qt.png",
+      "description": "Un hombre tetraplégico y millonario contrata como cuidador a domicilio a Driss, un inmigrante de un barrio marginal recién salido de la cárcel. Aunque no parece la persona más indicada, congenian hasta forjar una amistad tan sólida como inesperada.",
+      "description_en": "A true story of two men who should never have met – a quadriplegic aristocrat who was injured in a paragliding accident and a young man from the projects.",
       "genres": [
         "Drama",
-        "Crimen"
+        "Comedia"
       ],
-      "runtime": "141 min",
-      "rating": 8.0,
+      "runtime": "112 min",
+      "rating": 8.3,
       "age_rating": "B"
     },
     {
-      "id": "tt0325980",
+      "id": "tt0107290",
       "type": "movie",
-      "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
-      "year": 2003,
-      "tmdb_id": 22,
+      "title": "Jurassic Park",
+      "year": 1993,
+      "tmdb_id": 329,
       "alt_titles": [
-        "Piratas del Caribe: La Maldición del Perla Negra"
+        "Parque Jurásico",
+        "Parque Jurásico (Jurassic Park)",
+        "Jurassic Park 3D"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/8zHnkTGyAImBcI49a1xFJHUjbaK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/bgH4fgvP0nyw1BprzXmguT3an7v.png",
-      "description": "Cuando el astuto pirata Capitán Barbossa se apodera del amado barco de Jack Sparrow, la Perla Negra, y secuestra a la hija del gobernador, Elizabeth Swann, el herrero Will Turner se une a regañadientes al impredecible pirata Jack para rescatarla, solo para descubrir una aterradora maldición que convierte a la tripulaci",
+      "poster": "https://image.tmdb.org/t/p/w500/h831eszSFmEyr94WKcgscqPIRbh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f082quUW2kAtZXFZVGEfhwacZoG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zej50ECKl9otrLX78RMcnnPRoIb.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/lThzYhRgeiwo3FrEof7ORltEwAv.png",
+      "description": "El multimillonario John Hammond tiene una idea para un espectacular parque temático: una isla retirada donde los visitantes puedan observar dinosaurios reales. Con la última tecnología en el desarrollo de DNA, los científicos pueden clonar braquiosaurios, triceratops, velociraptors y un tiranosaurio rex, utilizando par",
+      "description_en": "A wealthy entrepreneur secretly creates a theme park featuring living dinosaurs drawn from prehistoric DNA. Before opening day, he invites a team of experts and his two eager grandchildren to experience the park and help calm anxious investors. However, the park is anything but amusing as the security systems go off-li",
+      "genres": [
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "runtime": "127 min",
+      "rating": 8.0,
+      "age_rating": "B-15"
+    },
+    {
+      "id": "tt0208092",
+      "type": "movie",
+      "title": "Snatch",
+      "year": 2000,
+      "tmdb_id": 107,
+      "alt_titles": [
+        "Snatch: Cerdos y diamantes",
+        "Diamonds"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ziWecvSRGjqeNKPx3kMqlYwssDo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/32V4uHVRU2fbDsQl1dsYsZm3uba.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jwzpAN8vYGr9pC0dTKR8k7Zi6KH.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/7NhHRiPG3t2JWI1NQwimmiBkC8y.png",
+      "description": "Franky es un ladrón de diamantes que tiene que entregar un valioso ejemplar a su jefe Avi, pero, antes de hacerlo, se deja convencer por un tal Boris para apostar en un combate ilegal de boxeo. En realidad, se trata de una trampa para arrebatarle el diamante. Cuando Avi se entera, contrata a Tony para encontrar a Frank",
+      "description_en": "Unscrupulous boxing promoters, violent bookies, a Russian gangster, incompetent amateur robbers, and supposedly Jewish jewellers fight to track down a priceless stolen diamond.",
+      "genres": [
+        "Crimen",
+        "Comedia"
+      ],
+      "runtime": "104 min",
+      "rating": 7.8,
+      "age_rating": "18"
+    },
+    {
+      "id": "tt0102926",
+      "type": "movie",
+      "title": "The Silence of the Lambs",
+      "year": 1991,
+      "tmdb_id": 274,
+      "alt_titles": [
+        "El Silencio de los Inocentes"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/jrzX7TCmoD5gedFeqb1iB9sBaSn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mbOx1wxMLikzwWUO9TKAcFIy6op.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hOy9ZfuWxZ7tM2i0GyCBVDNSbAa.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/6dR8wDGToUpEfPg9GVynSrOSemz.png",
+      "description": "Clarice Starling, del FBI, se aventura a una prisión de máxima seguridad para analizar el cerebro enfermo de Hannibal Lecter, un psiquiatra convertido en caníbal.",
+      "description_en": "Clarice Starling is a top student at the FBI's training academy.  Jack Crawford wants Clarice to interview Dr. Hannibal Lecter, a brilliant psychiatrist who is also a violent psychopath, serving life behind bars for various acts of murder and cannibalism.  Crawford believes that Lecter may have insight into a case and ",
+      "genres": [
+        "Crimen",
+        "Suspense",
+        "Drama"
+      ],
+      "runtime": "119 min",
+      "rating": 8.3,
+      "age_rating": "C"
+    },
+    {
+      "id": "tt0052618",
+      "type": "movie",
+      "title": "Ben-Hur",
+      "year": 1959,
+      "tmdb_id": 665,
+      "alt_titles": [
+        "Ben-Hur: A Tale of the Christ"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/bG0yaRTC7N0bWhlaPXsyi3ZnbMo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nk5gq5rNLBJiHvNGMRT6I9VRQX7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/inG5Ud96LcOWCIPuH1ASJnOtu4r.png",
+      "description": "Judah Ben-Hur, un príncipe judío, es traicionado por su amigo de la infancia, Messala, y condenado a la esclavitud. Después de años de sufrimiento, Ben-Hur se convierte en un héroe y busca venganza en una carrera de cuadrigas épica que cambiará su destino para siempre.",
+      "description_en": "In ancient Judea, a Jewish aristocrat opposing Roman occupation of his homeland reunites with his childhood friend, now a Roman commander — setting in motion a saga of betrayal, adventure, tragedy, revenge, and faith.",
+      "genres": [
+        "Historia",
+        "Drama",
+        "Aventura",
+        "Acción"
+      ],
+      "runtime": "212 min",
+      "rating": 7.9,
+      "age_rating": "A"
+    },
+    {
+      "id": "tt0112573",
+      "type": "movie",
+      "title": "Braveheart",
+      "year": 1995,
+      "tmdb_id": 197,
+      "alt_titles": [
+        "Corazón Valiente"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/6snCuOuKwWnATAOTTumAtRImuoo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1m1c5gIWWkb1FEC9lzsoXHhhs7b.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pcGknK3xkl3uPsy6zA1szaBFxEW.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/qkh7u6JaZaj5ZI3pZBsQaBSoIjy.png",
+      "description": "Drama histórico que narra la vida de William Wallace, un héroe escocés del siglo XIII que lidera una rebelión contra el dominio inglés. Wallace lucha por la libertad de su pueblo y se convierte en un símbolo de resistencia y valentía en la lucha por la independencia de Escocia.",
+      "description_en": "Enraged at the slaughter of Murron, his new bride and childhood love, Scottish warrior William Wallace slays a platoon of the local English lord's soldiers. This leads the village to revolt and, eventually, the entire country to rise up against English rule.",
+      "genres": [
+        "Historia",
+        "Drama",
+        "Bélica",
+        "Acción"
+      ],
+      "runtime": "178 min",
+      "rating": 7.9,
+      "age_rating": "C"
+    },
+    {
+      "id": "tt1454029",
+      "type": "movie",
+      "title": "The Help",
+      "year": 2011,
+      "tmdb_id": 50014,
+      "alt_titles": [
+        "Historias Cruzadas",
+        "Criadas y Señoras"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/4YPCRHjHkEx76TpbKvhCOpBexIU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yDwL5qAHeSyaozgXXcYnAOp4AUF.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4UAe2BJe4eXQ4Pgzv4JiH04cx4W.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/yWIG053Q2bohGIcAhrFEdcHgC6t.png",
+      "description": "Mississippi, años 60. Skeeter es una joven sureña que regresa de la universidad decidida a convertirse en escritora. Su llegada altera la vida de la ciudad e incluso la de sus amigos porque se ha propuesto entrevistar a las mujeres negras que se han pasado la vida al servicio de las grandes familias sufriendo todas las",
+      "description_en": "Aibileen Clark is a middle-aged African-American maid who has spent her life raising white children and has recently lost her only son; Minny Jackson is an African-American maid who has often offended her employers despite her family's struggles with money and her desperate need for jobs; and Eugenia \"Skeeter\" Phelan i",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "146 min",
+      "rating": 8.2,
+      "age_rating": "APTA"
+    },
+    {
+      "id": "tt0120737",
+      "type": "movie",
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": 2001,
+      "tmdb_id": 120,
+      "alt_titles": [
+        "El señor de los anillos: La comunidad del anillo",
+        "The Lord of the Rings I"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/9xtH1RmAzQ0rrMBNUMXstb2s3er.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/5So9eyA4VfVKsFLXlJHbvU2S4a1.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/87sl6r7n7Qx0fALtLZFxM3mU3KM.png",
+      "description": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a",
+      "description_en": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only p",
       "genres": [
         "Aventura",
         "Fantasía",
         "Acción"
       ],
-      "runtime": "143 min",
-      "rating": 7.8,
+      "runtime": "179 min",
+      "rating": 8.5,
       "age_rating": "B"
     },
     {
-      "id": "tt0043014",
+      "id": "tt0120586",
       "type": "movie",
-      "title": "Sunset Boulevard",
-      "year": 1950,
-      "tmdb_id": 599,
+      "title": "American History X",
+      "year": 1998,
+      "tmdb_id": 73,
       "alt_titles": [
-        "El ocaso de una vida",
-        "El ocaso de una estrella",
-        "Sunset Blvd."
+        "Historia Americana X",
+        "América X"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/lVoG8Af1mh9ewRMeAYbRq2djhBJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p47ihFj4A7EpBjmPHdTj4ipyq1S.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wAY9J07Rt8bIpe0rxMboREtmlOd.png",
-      "description": "Joe Gillis es un joven escritor de segunda fila que, acosado por sus acreedores, se refugia casualmente en la mansión de Norma Desmond, antigua estrella del cine mudo, que vive fuera de la realidad, acompañada únicamente de su fiel criado Max. A partir de ese momento, la actriz pretende que Joe corrija un guión que ell",
+      "poster": "https://image.tmdb.org/t/p/w500/m6QFnFxQZvUsCW1pQpF4Q7c5m3Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6qHI1IYj7QlLSCwHRzkL62X175s.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vf3wG3XOkIaaZ4NefXUIcRdF8Ct.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/oWlah6rcT3M5ZxGKQSWdcIpQ0iW.png",
+      "description": "Derek, un joven «skin head» californiano de ideología neonazi, es encarcelado por asesinar a un negro que pretendía robarle su furgoneta. Cuando sale de prisión y regresa a su barrio dispuesto a alejarse del mundo de la violencia, se encuentra con que su hermano pequeño, para quien Derek es el modelo a seguir, sigue el",
+      "description_en": "Derek Vineyard is paroled after serving 3 years in prison for killing two African-American men. Through his brother, Danny Vineyard's narration, we learn that before going to prison, Derek was a skinhead and the leader of a violent white supremacist gang that committed acts of racial crime throughout L.A. and his actio",
       "genres": [
         "Drama"
       ],
-      "runtime": "110 min",
+      "runtime": "119 min",
       "rating": 8.3,
-      "age_rating": "NR"
-    },
-    {
-      "id": "tt0112641",
-      "type": "movie",
-      "title": "Casino",
-      "year": 1995,
-      "tmdb_id": 524,
-      "alt_titles": [
-        "Scorcese's Casino"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/7x8lsyTB0G7OrLzQ7qxt3ywQ4OY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iZGiMD0p1M2AOmzKknFo5bkuz94.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uMZHu14lCEx5bjV2Sak87yO0OhB.png",
-      "description": "Las Vegas, 1973. Sam \"Ace\" Rothstein, un profesional de las apuestas, es el eficaz director de un importante casino que pertenece a un grupo de mafiosos. Su misión es controlar el funcionamiento del negocio y garantizar que la corriente de dinero que va a parar a manos de sus jefes siga fluyendo. Las Vegas es un lugar ",
-      "genres": [
-        "Crimen",
-        "Drama"
-      ],
-      "runtime": "173 min",
-      "rating": 8.0,
       "age_rating": "C"
     },
     {
-      "id": "tt2267998",
+      "id": "tt0109830",
       "type": "movie",
-      "title": "Gone Girl",
-      "year": 2014,
-      "tmdb_id": 210577,
-      "alt_titles": [
-        "Perdida"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/bkIhygnbv9ydlDo4SEsOcqGgQD4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iWak7wT0j6ycCc8lKr4NBz9c7n5.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4SQBPeL24vtjmviI8j0r0uH5FYl.png",
-      "description": "El día de su quinto aniversario de boda, Nick Dunne informa de que su esposa Amy ha desaparecido misteriosamente. Pronto la presión policial y mediática hace que el retrato de felicidad doméstica que ofrece Nick empiece a tambalearse. Además, su extraña conducta lo convierte en sospechoso, y todo el mundo comienza a pr",
+      "title": "Forrest Gump",
+      "year": 1994,
+      "tmdb_id": 13,
+      "poster": "https://image.tmdb.org/t/p/w500/oiqKEhEfxl9knzWXvWecJKN3aj6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tcEgFz24Evw3CPdPTBi1EQv7IyC.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/as10mpHSWebQVXwMbwQfWYfR27F.png",
+      "description": "Forrest Gump (Tom Hanks) sufre desde pequeño un cierto retraso mental. A pesar de todo, gracias a su tenacidad y a su buen corazón será protagonista de acontecimientos cruciales de su país durante varias décadas. Mientras pasan por su vida multitud de cosas en su mente siempre está presente la bella Jenny (Robin Wright",
+      "description_en": "A man with a low IQ has accomplished great things in his life and been present during significant historic events—in each case, far exceeding what anyone imagined he could do. But despite all he has achieved, his one true love eludes him.",
       "genres": [
-        "Misterio",
-        "Suspense",
-        "Drama"
-      ],
-      "runtime": "149 min",
-      "rating": 7.9,
-      "age_rating": "16"
-    },
-    {
-      "id": "tt0117951",
-      "type": "movie",
-      "title": "Trainspotting",
-      "year": 1996,
-      "tmdb_id": 627,
-      "alt_titles": [
-        "Trainspotting: La Vida en el Abismo"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/qSG5r7pympUa2urtblJrpKQGb2q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/Aw0z8bUhGljT0ots6udf1MTLEMi.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/4zY2iILBbtNF8sHLi3j6sUgj84B.png",
-      "description": "Mark Renton, un joven escocés de Edimburgo, y sus amigos son adictos a la heroína, lo que significa que viven fuera de la realidad, en un mundo aparte. Dentro del grupo hay un psicópata alcohólico y violento, un joven desesperado, un mujeriego con un conocimiento enciclopédico sobre Sean Connery y un entusiasta de las ",
-      "genres": [
+        "Comedia",
         "Drama",
-        "Crimen"
-      ],
-      "runtime": "94 min",
-      "rating": 8.0,
-      "age_rating": "18"
-    },
-    {
-      "id": "tt0091251",
-      "type": "movie",
-      "title": "Come and See",
-      "year": 1985,
-      "tmdb_id": 25237,
-      "alt_titles": [
-        "Ven y mira",
-        "Иди и смотри",
-        "Ven y mira (Masacre)",
-        "Masacre: Venga y vea..."
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/j2hzNkmwYT184eP9qYdjViiYxCO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kDoXlPyZsfuFjZ2JSPjdbgz4dBE.png",
-      "description": "Película de encargo para celebrar el 40 aniversario de la victoria aliada en la Segunda Guerra Mundial. Relata, a través de los ojos de un niño progresivamente endurecido por el sufrimiento, la matanza sistemática de los habitantes de las aldeas bielorrusas durante la guerra.",
-      "genres": [
-        "Drama",
-        "Bélica",
-        "Terror",
-        "Historia"
+        "Romance"
       ],
       "runtime": "142 min",
-      "rating": 8.2,
-      "age_rating": "18"
-    },
-    {
-      "id": "tt0110912",
-      "type": "movie",
-      "title": "Pulp Fiction",
-      "year": 1994,
-      "tmdb_id": 680,
-      "alt_titles": [
-        "Tiempos Violentos",
-        "Black Mask"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/sjb1KYPp57GhG96Sc6WJDddP3f7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/wfHK380gK8XNKY7Xps4X1IhDE71.png",
-      "description": "Jules y Vincent, dos asesinos a sueldo con muy pocas luces, trabajan para Marsellus Wallace. Vincent le confiesa a Jules que Marsellus le ha pedido que cuide de Mia, su mujer. Jules le recomienda prudencia porque es muy peligroso sobrepasarse con la novia del jefe. Cuando llega la hora de trabajar, ambos deben ponerse ",
-      "genres": [
-        "Suspense",
-        "Crimen",
-        "Comedia"
-      ],
-      "runtime": "154 min",
       "rating": 8.5,
-      "age_rating": "C"
-    },
-    {
-      "id": "tt0032138",
-      "type": "movie",
-      "title": "The Wizard of Oz",
-      "year": 1939,
-      "tmdb_id": 630,
-      "alt_titles": [
-        "El mago de Oz"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/ymUY2iIm8IuSYuIX1SsABgPyB48.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g1OvTd1eF346vmx8qsJnjaiooZ6.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/9sMH0Dl6DYv1Nq8e6bhvsBDIeaP.png",
-      "description": "Dorothy Gale es arrastrada de una granja en Kansas a una tierra mágica de Oz en un tornado y se embarca en una búsqueda con sus nuevos amigos para ver al Mago que puede ayudarla a volver a casa en Kansas y ayudar a sus amigos también.",
-      "genres": [
-        "Aventura",
-        "Fantasía",
-        "Familia"
-      ],
-      "runtime": "102 min",
-      "rating": 7.6,
-      "age_rating": "B-15"
-    },
-    {
-      "id": "tt0080678",
-      "type": "movie",
-      "title": "The Elephant Man",
-      "year": 1980,
-      "tmdb_id": 1955,
-      "alt_titles": [
-        "El Hombre Elefante"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/zMjOG3SagxhVkbKkf4rklI5pwim.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6huSptAsqYg3wbsi1jbMognSgmp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/toPJ35TCE4cfZejf7A2vGe0iJ2X.png",
-      "description": "Un cirujano victoriano rescata a un hombre muy desfigurado y maltratado por su \"dueño\" como un fanático de los espectáculos secundarios. Detrás de su fachada monstruosa, se revela a una persona de gran inteligencia y sensibilidad. Basado en la historia real de Joseph Merrick (llamado John Merrick en la película), un ho",
-      "genres": [
-        "Drama",
-        "Historia"
-      ],
-      "runtime": "124 min",
-      "rating": 8.1,
       "age_rating": "B"
     },
     {
-      "id": "tt0042192",
+      "id": "tt0034583",
       "type": "movie",
-      "title": "All About Eve",
-      "year": 1950,
-      "tmdb_id": 705,
+      "title": "Casablanca",
+      "year": 1943,
+      "tmdb_id": 289,
       "alt_titles": [
-        "La malvada",
-        "Hablemos de Eva",
-        "Tot sobre Eva"
+        "Everybody Comes to Rick's"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/gntxvMoGoDzlVu6Uulm2Fg87ujA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zAL3LOswagN9onjN8DPcNFTqKuD.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oqEKCHQR6zvV8tidqnAVIgE0eZ5.png",
-      "description": "La joven Eva (Anne Baxter), que aspira a convertirse en actriz y triunfar en los escenarios, se las ingenia para introducirse en un grupo de actores de teatro y hacerse amiga y confidente de la famosa y veterana actriz Margo Channing (Bette Davis), gran dama de la escena neoyorquina. El deseo de actuar y los celos la c",
+      "poster": "https://image.tmdb.org/t/p/w500/a7EjycGNSYw6QqJqDooD9eQGZ4r.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/87wqeMeUeMRLjsE1IWNKJcPlpuC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yUDMx9u3v93Yu8S4Aqj9IDmciUq.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/jQwYsh4DyPZEb5xJmEpnMeVOKMk.png",
+      "description": "Durante la Segunda Guerra Mundial, Casablanca era una ciudad a la que llegaban huyendo del nazismo gentes de todas partes: llegar era fácil, pero salir era casi imposible, especialmente si el nombre del fugitivo figuraba en las listas de la Gestapo. En esta ocasión el principal objetivo de la policía secreta alemana es",
+      "description_en": "In Casablanca, Morocco in December 1941, a cynical American expatriate meets a former lover, with unforeseen complications.",
       "genres": [
-        "Drama"
+        "Drama",
+        "Romance"
       ],
-      "runtime": "139 min",
+      "runtime": "102 min",
       "rating": 8.1,
       "age_rating": "A"
     },
     {
-      "id": "tt0078788",
+      "id": "tt0031679",
       "type": "movie",
-      "title": "Apocalypse Now",
-      "year": 1979,
-      "tmdb_id": 28,
+      "title": "Mr. Smith Goes to Washington",
+      "year": 1939,
+      "tmdb_id": 3083,
       "alt_titles": [
-        "Apocalipsis Ahora",
-        "Apocalypse Now: The Workprint"
+        "Caballero sin espada",
+        "Frank Capra's Mr. Smith Goes to Washington"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/6H4KLXvam8f5tihmU80yRSfj5Fl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/49fzLedFVKgGgFChLMuulDJBY1c.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sTNxftxEvrVPt6S5EhxvxNjpv4i.png",
-      "description": "Con un reparto de lujo, cuenta la historia de un capitán del Ejército norteamericano que es enviado en misión secreta por la peligrosa e hipnótica Camboya, con el fin de asesinar a un misterioso coronel renegado llamado Kurtz, que ha sucumbido a los horrores de la guerra y vive apartado en un poblado remoto.",
+      "poster": "https://image.tmdb.org/t/p/w500/ywTpPCVvKCXBEKdS0eyP2isDhuE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/letCnM0ahMs6TgWgLfIaHT7KtSK.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1PhG880s3tEWh6cWOUvsAlVARcZ.png",
+      "description": "Jefferson Smith (James Stewart), un joven ingenuo e idealista, que parece fácilmente manipulable, es nombrado senador. Ignora que en Washington tendrá que vérselas con políticos y empresarios sin escrúpulos que le harán perder la fe. Sin embargo, gracias a su secretaria, una joven que conoce muy bien los entresijos de ",
+      "description_en": "After the death of a United States Senator, the idealistic Jefferson Smith is appointed as his replacement in Washington. The naive and earnest new senator soon finds himself battling political corruption.",
       "genres": [
-        "Drama",
-        "Bélica"
-      ],
-      "runtime": "147 min",
-      "rating": 8.3,
-      "age_rating": "C"
-    },
-    {
-      "id": "tt0910970",
-      "type": "movie",
-      "title": "WALL·E",
-      "year": 2008,
-      "tmdb_id": 10681,
-      "alt_titles": [
-        "WALL-E",
-        "Waste Allocation Load Lifter: Earth-Class"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/m3gKwcubqhN8J7pLcMcCDY1YJLJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/hYeoW9SW7EHzvAsA5HcVEJmNsuY.png",
-      "description": "En un futuro lejano, un pequeño robot recolector de residuos se embarca inadvertidamente en un viaje espacial que decidirá en última instancia el destino de la humanidad.",
-      "genres": [
-        "Animación",
-        "Familia",
-        "Ciencia ficción"
-      ],
-      "runtime": "103 min",
-      "rating": 8.1,
-      "age_rating": "AA"
-    },
-    {
-      "id": "tt0477348",
-      "type": "movie",
-      "title": "No Country for Old Men",
-      "year": 2007,
-      "tmdb_id": 6977,
-      "alt_titles": [
-        "Sin lugar para los débiles",
-        "No es país para viejos"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/zEPHUBFa7mFsF9xO5Vzx6mjZ1JE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/zlBQtRXKCGmyqcVMNFYLw1eLPfd.png",
-      "description": "Un cazador de tesoros se encuentra en una espiral de violencia después de tropezar con una bolsa de dinero en medio del desierto texano. Perseguido por un despiadado asesino, se desencadena una serie de eventos mortales que ponen a prueba su astucia y su supervivencia en un juego donde cada decisión tiene consecuencias",
-      "genres": [
-        "Crimen",
-        "Suspense",
-        "Western"
-      ],
-      "runtime": "122 min",
-      "rating": 8.0,
-      "age_rating": "C"
-    },
-    {
-      "id": "tt0338013",
-      "type": "movie",
-      "title": "Eternal Sunshine of the Spotless Mind",
-      "year": 2004,
-      "tmdb_id": 38,
-      "alt_titles": [
-        "Eterno resplandor de una mente sin recuerdos",
-        "¡Olvídate de mí!"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/pQXtf7v3j7TQMIVTf4SqrWXPE1n.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/lnCHPBafPTztZ3OFt3axPNqGjhE.png",
-      "description": "Cuando descubre que su novia, Clementine, ha hecho que borren de su memoria todos los recuerdos de su tormentosa relación, Joel Barish se pone en contacto con el creador del proceso para que borre a Clementine de su memoria.",
-      "genres": [
-        "Ciencia ficción",
-        "Drama",
-        "Romance"
-      ],
-      "runtime": "108 min",
-      "rating": 8.1,
-      "age_rating": "B-15"
-    },
-    {
-      "id": "tt0892769",
-      "type": "movie",
-      "title": "How to Train Your Dragon",
-      "year": 2010,
-      "tmdb_id": 10191,
-      "alt_titles": [
-        "Cómo Entrenar A Tu Dragón"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/vUF9bN3pT99IgdRMSInG0YSqPCN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/59vDC1BuEQvti24OMr0ZvtAK6R1.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/kApyKGMzbhUybpdBZf2GUZJC4my.png",
-      "description": "Un desventurado joven vikingo que aspira a cazar dragones se convierte en el improbable amigo de un joven dragón, y aprende que puede haber más en las criaturas de lo que suponía.",
-      "genres": [
-        "Fantasía",
-        "Aventura",
-        "Animación",
-        "Familia"
-      ],
-      "runtime": "98 min",
-      "rating": 7.9,
-      "age_rating": "AA"
-    },
-    {
-      "id": "tt0074958",
-      "type": "movie",
-      "title": "Network",
-      "year": 1976,
-      "tmdb_id": 10774,
-      "alt_titles": [
-        "Poder que mata"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/a9eCHfSgQz2NqmcKZws7bjAuhfS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m4Iyzh9YVOh0ra7UwdMoJcrjxkx.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/1QNxrbX9Rd6nr1Yl5fgmW7rpb2A.png",
-      "genres": [
+        "Comedia",
         "Drama"
       ],
-      "runtime": "122 min",
+      "runtime": "130 min",
       "rating": 7.8,
+      "age_rating": "APTA"
+    },
+    {
+      "id": "tt1201607",
+      "type": "movie",
+      "title": "Harry Potter and the Deathly Hallows: Part 2",
+      "year": 2011,
+      "tmdb_id": 12445,
+      "alt_titles": [
+        "Harry Potter y las reliquias de la muerte: Parte 2",
+        "Harry Potter and the Deathly Hallows։ Part 2 3D"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/dsRYGblfqESNNpujHRDc0HJsUCM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/sAQfRcQZZizy9IJcknSg6n5FWHW.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/gBrlHtCEOljXlJiVme4YfbsAk4k.png",
+      "description": "Harry, Ron y Hermione continúan su búsqueda para derrotar al malvado Voldemort de una vez por todas. Sin embargo, Harry descubre tres objetos mágicos que le otorgan poderes que rivalizan con las formidables habilidades de Voldemort.",
+      "description_en": "Harry, Ron and Hermione continue their quest to vanquish the evil Voldemort once and for all. Just as things begin to look hopeless for the young wizards, Harry discovers a trio of magical objects that endow him with powers to rival Voldemort's formidable skills.",
+      "genres": [
+        "Aventura",
+        "Fantasía"
+      ],
+      "runtime": "130 min",
+      "rating": 8.1,
+      "age_rating": "B"
+    },
+    {
+      "id": "tt0105695",
+      "type": "movie",
+      "title": "Unforgiven",
+      "year": 1992,
+      "tmdb_id": 33,
+      "alt_titles": [
+        "Los imperdonables",
+        "Sin perdón"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wA2pdk52nKCkHBPiVqRNIioYHPr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rvRGFevvZK48onX0PYI1eQLbuJd.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/68SVakAGEqw6B5MBf7tcI4r6d23.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/btqmI69IZwfdIVKxys3UhkW7coZ.png",
+      "description": "William Munny es un pistolero retirado, viudo y padre de familia, que tiene dificultades económicas para sacar adelante a su hijos. Su única salida es hacer un último trabajo. En compañía de un viejo colega y de un joven inexperto, Munny tendrá que matar a dos hombres que cortaron la cara a una prostituta.",
+      "description_en": "William Munny is a retired, once-ruthless killer turned gentle widower and hog farmer. To help support his two motherless children, he accepts one last bounty-hunter mission to find the men who brutalized a prostitute. Joined by his former partner and a cocky greenhorn, he takes on a corrupt sheriff.",
+      "genres": [
+        "Western"
+      ],
+      "runtime": "130 min",
+      "rating": 7.9,
       "age_rating": "18"
     },
     {
-      "id": "tt0050212",
+      "id": "tt0059742",
       "type": "movie",
-      "title": "The Bridge on the River Kwai",
-      "year": 1957,
-      "tmdb_id": 826,
+      "title": "The Sound of Music",
+      "year": 1965,
+      "tmdb_id": 15121,
       "alt_titles": [
-        "El puente sobre el río Kwai",
-        "El Puente Sobre el Río Kwai"
+        "La novicia rebelde"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/z5uKyonXIGiVub5RtJKaPgGevlI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cGi9obHiooPoNR4JX72L9RooeOY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gJvoshKyD80Y2LeKiC5ctVOTV72.png",
-      "description": "Durante la Segunda Guerra Mundial (1939-1945), un grupo de prisioneros británicos son obligados por los japoneses a construir un puente. Los oficiales, capitaneados por su flemático coronel, se opondrán a toda orden que viole la Convención de Ginebra sobre los derechos y las condiciones de vida de los prisioneros de gu",
+      "poster": "https://image.tmdb.org/t/p/w500/Ff95tiYsCASDMcO6KITh4NFIik.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ioQYjcRnU54ir5ltgyS7k53zw5x.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hZ3HrMaz0nSXyXTRv982PLgZe46.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/yNCx157JCiTt7SKU0RuzglMqyUY.png",
+      "description": "Austria, 1938. María es una alegre novicia que abandona la abadía para convertirse en la institutriz de los siete hijos de un militar retirado, el capitán von Trapp, viudo desde hace poco tiempo. La casa de los von Trapp funciona como un cuartel, pero María consigue devolver la alegría a los niños y ganarse su respeto ",
+      "description_en": "In the years before World War II, a tomboyish postulant at an Austrian abbey is hired as a governess in the home of a widowed naval captain with seven children and brings a new love of life and music into the home.",
+      "genres": [
+        "Drama",
+        "Familia",
+        "Música",
+        "Romance"
+      ],
+      "runtime": "174 min",
+      "rating": 7.7,
+      "age_rating": "A"
+    },
+    {
+      "id": "tt0395169",
+      "type": "movie",
+      "title": "Hotel Rwanda",
+      "year": 2004,
+      "tmdb_id": 205,
+      "poster": "https://image.tmdb.org/t/p/w500/p3pHw85UMZPegfMZBA6dZ06yarm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jkvvXaN7FPVKGlk8oj9PL0FHNtj.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jUBOqBRMGmDJ4MCZ1e2Lday7sTx.png",
+      "description": "1994, guerra civil de Ruanda. Los odios ancestrales entre los hutu (la etnia dominante) y los tutsi provocan el asesinato del presidente del país, disturbios en las calles y, finalmente, una terrible matanza de los tutsi. Paul, que es hutu, trabaja como gerente de un hotel de lujo de Kigali y, cuando empiezan los distu",
+      "description_en": "Inspired by true events, this film takes place in Rwanda in the 1990s when more than a million Tutsis were killed in a genocide that went mostly unnoticed by the rest of the world. Hotel owner Paul Rusesabagina houses over a thousand refuges in his hotel in attempt to save their lives.",
       "genres": [
         "Drama",
         "Historia",
         "Bélica"
       ],
-      "runtime": "161 min",
-      "rating": 7.8,
-      "age_rating": "A"
+      "runtime": "121 min",
+      "rating": 7.7,
+      "age_rating": "B-15"
     },
     {
-      "id": "tt0087843",
+      "id": "tt0111161",
       "type": "movie",
-      "title": "Once Upon a Time in America",
-      "year": 1984,
-      "tmdb_id": 311,
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "tmdb_id": 278,
       "alt_titles": [
-        "Érase una vez en América"
+        "Sueño de fuga",
+        "Sueños de Libertad",
+        "Cadena Perpetua"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/u4VnqaxINtKVscmdldZsBojU6jm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xlDUjb0Q5Dv6jPQRF5VE4IMjIy.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/2XxLPfF4GEA4rTpfT8oIbnTsTtY.png",
-      "description": "Principios del siglo XX. David Aaronson, un pobre chaval judío, conoce en los suburbios de Manhattan a Max, otro joven de origen hebreo dispuesto a llegar lejos por cualquier método. Entre ellos nace una gran amistad y, con otros colegas, forman una banda que prospera rápidamente, llegando a convertirse, en los tiempos",
+      "poster": "https://image.tmdb.org/t/p/w500/l6V3TEoJlGh3ztAFxK2hemHfDJ2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v8xVDqt8uCul3c3mgx4VpGCwxJC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kWaSYmbGzkuln9nK4tmJBLEV0Tt.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/1K53E8WXQW76Scg8upBObXSrbgN.png",
+      "description": "Andy Dufresne es un banquero injustamente encarcelado en la prisión de Shawshank por el asesinato de su esposa y su amante. Dentro de prisión, Andy entabla una amistad con Red, un prisionero con habilidades para conseguir cosas. Estos dos hombres encarcelados se unirán durante años, encontrando consuelo y eventual rede",
+      "description_en": "Imprisoned in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison, where he puts his accounting skills to work for an amoral warden. During his long stretch in prison, Dufresne comes to be admired by the other inmates -- including an older",
       "genres": [
         "Drama",
         "Crimen"
       ],
-      "runtime": "139 min",
-      "rating": 8.4,
-      "age_rating": "C"
+      "runtime": "143 min",
+      "rating": 8.7,
+      "age_rating": "B"
     },
     {
-      "id": "tt0057115",
+      "id": "tt0071315",
       "type": "movie",
-      "title": "The Great Escape",
-      "year": 1963,
-      "tmdb_id": 5925,
+      "title": "Chinatown",
+      "year": 1974,
+      "tmdb_id": 829,
       "alt_titles": [
-        "El gran escape",
-        "La gran evasión"
+        "Barrio Chino"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/jnhVaT1lMB9dXkHnELCiehTDudc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zlg0d4pnq1xDOU4cQxqGG8bX5l0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/sK80RQ7OHOO6iIEpKmY9HOnlWnT.png",
-      "description": "Segunda Guerra Mundial (1939-1945). Un grupo de oficiales ingleses y norteamericanos que están prisioneros en un campo de concentración nazi, se proponen organizar una fuga en la que se verán implicados doscientos cincuenta presos. Para llevar a cabo su plan comienzan a excavar tres túneles.",
+      "poster": "https://image.tmdb.org/t/p/w500/aohWIzG32eLyS8xuLdIWefZexlw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pyvkujOZ5qvY2NlQVC71flfgVWE.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/jA2oXE8y8FtUyjEpfBz0CPvLoJT.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/os83qvlIUOhU8wjajznIlv4v9tC.png",
+      "description": "Los Ángeles, 1937. El detective Gittes, especializado en divorcios, recibe la visita de la esposa de Mulwray, el jefe del Servicio de Aguas de la ciudad, que sospecha que su marido la engaña. Al mismo tiempo, Gittes descubre que los agricultores acusan a Mulwray de corrupción por su negativa a construir un pantano que ",
+      "description_en": "Private eye Jake Gittes lives off of the murky moral climate of sunbaked, pre-World War II Southern California. Hired by a beautiful socialite to investigate her husband's extra-marital affair, Gittes is swept into a maelstrom of double dealings and deadly deceits, uncovering a web of personal and political scandals th",
       "genres": [
-        "Aventura",
-        "Drama",
-        "Bélica"
+        "Crimen",
+        "Misterio",
+        "Suspense"
       ],
-      "runtime": "168 min",
+      "runtime": "131 min",
       "rating": 7.9,
       "age_rating": "C"
     },
     {
-      "id": "tt5311514",
+      "id": "tt3011894",
       "type": "movie",
-      "title": "Your Name.",
-      "year": 2016,
-      "tmdb_id": 372058,
+      "title": "Wild Tales",
+      "year": 2014,
+      "tmdb_id": 265195,
       "alt_titles": [
-        "Tu nombre",
-        "君の名は。",
-        "Your Name"
+        "Relatos salvajes"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/6qt4boe1IWfoffBF2P0QKOCSYUr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mMtUybQ6hL24FXo0F3Z4j2KG7kZ.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/j3cPRV8oivK8RGuv6qYKRc7CXTG.png",
-      "description": "Taki y Mitsuha descubren un día que durante el sueño sus cuerpos se intercambian, y comienzan a comunicarse por medio de notas. A medida que consiguen superar torpemente un reto tras otro, se va creando entre los dos un vínculo que poco a poco se convierte en algo más romántico.",
+      "poster": "https://image.tmdb.org/t/p/w500/vimbRR5XdkMj7CqnzVN92Cla8jN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dHnki2Dh6lbOtfksrh8H5lg08f5.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xOyvu8n3bAKEbMZwdze7IzqCcmv.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/hSIqsECmB3hlljPq8tgMkzmgjh8.png",
+      "description": "Seis episodios que alternan la intriga, la comedia y la violencia. Sus personajes se verán empujados hacia el abismo y hacia el innegable placer de perder el control, cruzando la delgada línea que separa la civilización de la barbarie.",
+      "description_en": "Injustice and the demands of the world can cause stress for many people. Some of them, however, explode. This includes a waitress serving a grouchy loan shark, an altercation between two motorists, an ill-fated wedding reception, and a wealthy businessman who tries to buy his family out of trouble.",
       "genres": [
-        "Animación",
-        "Romance",
-        "Drama"
-      ],
-      "runtime": "106 min",
-      "rating": 8.5,
-      "age_rating": "A"
-    },
-    {
-      "id": "tt0113277",
-      "type": "movie",
-      "title": "Heat",
-      "year": 1995,
-      "tmdb_id": 949,
-      "alt_titles": [
-        "Fuego contra Fuego"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/c1qMPl0takx8I4JFxDXMAEEOKXg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/yZNW4ukVeazN1U37XKRUWTWgnTw.png",
-      "description": "Neil McCauley es un experto ladrón. Su filosofía consiste en vivir sin ataduras que puedan constituir un obstáculo, si las cosas se complican. Su banda la forman criminales profesionales tan cualificados que pueden impresionar incluso al detective Vincent Hanna. Pero Hannah vive tan obsesionado con su trabajo que llega",
-      "genres": [
-        "Crimen",
         "Drama",
-        "Acción"
+        "Suspense",
+        "Comedia"
       ],
-      "runtime": "170 min",
-      "rating": 8.0,
+      "runtime": "122 min",
+      "rating": 7.9,
       "age_rating": "C"
     },
     {
-      "id": "tt0019254",
+      "id": "tt0119698",
       "type": "movie",
-      "title": "The Passion of Joan of Arc",
-      "year": 1928,
-      "tmdb_id": 780,
+      "title": "Princess Mononoke",
+      "year": 1997,
+      "tmdb_id": 128,
       "alt_titles": [
-        "La pasión de Juana de Arco",
-        "La Passion de Jeanne d'Arc"
+        "La princesa Mononoke",
+        "もののけ姫"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/yhuXslS2FumUzpsd7qNxQEMDsnC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uyYwhxRnXGuGWoCxiAdINlRExud.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pQUvPaQJQ6mXKTF673coGatal3g.png",
-      "description": "Guerra de los Cien Años, siglos XIV y XV. En 1431, la joven Juana de Arco, después de haber conducido a las tropas francesas a la victoria, es arrestada y acusada de brujería. Ella declara haber recibido de Dios la misión de salvar a Francia, pero es procesada y condenada a morir en la hoguera.",
+      "poster": "https://image.tmdb.org/t/p/w500/ceLYqyBe93J4lKcR1wEug3Rfkwc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gl0jzn4BupSbL2qMVeqrjKkF9Js.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/slZ0Iwg0uUaMII7nMwXajmJ2hUs.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/zmLS3kmBxLlVS1yxRY4x9WiLMrw.png",
+      "description": "Tras sufrir el ataque de un monstruoso jabalí maldito, el joven Ashitaka emprende el camino en busca de la cura que detenga la infección. Mientras, los humanos están acabando con los bosques y los dioses convertidos en temibles bestias hacen todo lo posible por protegerlo encabezados por Mononoke, una princesa guerrera",
+      "description_en": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this confl",
       "genres": [
-        "Drama",
-        "Historia"
+        "Aventura",
+        "Fantasía",
+        "Animación"
       ],
-      "runtime": "81 min",
-      "rating": 8.0,
-      "age_rating": "16"
+      "runtime": "134 min",
+      "rating": 8.3,
+      "age_rating": "B"
     },
     {
-      "id": "tt0091763",
+      "id": "tt0022100",
       "type": "movie",
-      "title": "Platoon",
-      "year": 1986,
-      "tmdb_id": 792,
+      "title": "M",
+      "year": 1931,
+      "tmdb_id": 832,
       "alt_titles": [
-        "Pelotón"
+        "M: El maldito",
+        "M - Eine Stadt sucht einen Mörder",
+        "El vampiro de Düsseldorf",
+        "M, un assassí entre nosaltres"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/sh1dRGFjbjwWMA6YfNms5N7OqIv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5hRvPi8z7XaGQJi1OZ3QKyJiAaA.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/pqEOGF6Pg5eBUoSBAhZEhWr0eHD.png",
-      "description": "Un joven soldado norteamericano es enviado a la frontera entre Vietnam y Camboya para incorporarse a un pelotón. Además de la crueldad de la guerra, tendrá que sufrir las difíciles relaciones con sus camaradas.",
+      "poster": "https://image.tmdb.org/t/p/w500/drwll2kXZpmRYBEtWMWZbHcFkJF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5Pk1rGAtyblh9Xaq72T7ARCQSDQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/htWrYKB4IMvqQ5zG4PJq3Q4jgy1.png",
+      "description": "En este clásico thriller alemán, Hans Beckert, un asesino en serie que se alimenta de niños, se convierte en el centro de una enorme persecución policial de Berlín. Los atroces crímenes de Beckert son tan repugnantes y perturbadores para la vida de la ciudad que incluso es blanco de otros en la sórdida red del inframun",
+      "description_en": "In this classic German thriller, Hans Beckert, a serial killer who preys on children, becomes the focus of a massive Berlin police manhunt. Beckert's heinous crimes are so repellant and disruptive to city life that he is even targeted by others in the seedy underworld network. With both cops and criminals in pursuit, t",
       "genres": [
         "Drama",
-        "Bélica",
-        "Acción"
+        "Suspense",
+        "Crimen"
       ],
-      "runtime": "120 min",
-      "rating": 7.7,
-      "age_rating": "18"
+      "runtime": "117 min",
+      "rating": 8.1,
+      "age_rating": "PG"
     },
     {
-      "id": "tt0198781",
+      "id": "tt0099685",
       "type": "movie",
-      "title": "Monsters, Inc.",
-      "year": 2001,
-      "tmdb_id": 585,
+      "title": "GoodFellas",
+      "year": 1990,
+      "tmdb_id": 769,
       "alt_titles": [
-        "Monstruos S.A.",
-        "Hidden City"
+        "Buenos Muchachos",
+        "Uno de los nuestros",
+        "Wise Guys"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/w4EJRJNyKcMQns8dUbBeKayi9DT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c7VbRPlev1bRfKvTxr98erw5T7B.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/AjXCJ8VGSdhQdLmHzKH2VTNnJmv.png",
-      "description": "Para alimentar la ciudad, los monstruos tienen que asustar a los niños para que griten. Sin embargo, los niños son tóxicos para los monstruos, y después de que un niño pasa, dos monstruos se dan cuenta de que las cosas pueden no ser lo que ellos piensan.",
+      "poster": "https://image.tmdb.org/t/p/w500/nocvbyxKR5b1vxagy46SfEiMK3P.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zDaNBOixW4EzEsX3MEhd2AJQpfC.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/jsRyKKKYLPU4vUmlRJPlRFrKNN0.png",
+      "description": "Henry Hill, hijo de padre irlandés y madre siciliana, vive en Brooklyn y se siente fascinado por la vida que llevan los gángsters de su barrio, donde la mayoría de los vecinos son inmigrantes. Paul Cicero, el patriarca de la familia Pauline, es el protector del barrio. A los trece años, Henry decide abandonar la escuel",
+      "description_en": "The true story of Henry Hill, a half-Irish, half-Sicilian Brooklyn kid who is adopted by neighbourhood gangsters at an early age and climbs the ranks of a Mafia family under the guidance of Jimmy Conway.",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "runtime": "145 min",
+      "rating": 8.5,
+      "age_rating": "C"
+    },
+    {
+      "id": "tt1049413",
+      "type": "movie",
+      "title": "Up",
+      "year": 2009,
+      "tmdb_id": 14160,
+      "alt_titles": [
+        "Up: Una Aventura de Altura",
+        "Up - Una aventura de altura",
+        "Up, Una aventura de altura Pixar"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/vSdpOU6rDK7IpmOD7iAvlZdMUCc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iZQ49BuiUEjY2JsneLXjUkiD1YU.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/xi23eSwoibr5XeuZWBkTIBcA8O2.png",
+      "description": "El vendedor de globos de 78 años, Carl Fredricksen, lleva a cabo el sueño de su vida al enganchar miles de globos a su casa y salir volando rumbo a Sudamérica. Sin embargo, descubre más tarde que no va solo, ya que también se ha embarcado en el viaje Russell, un optimista explorador de 8 años.",
+      "description_en": "Carl Fredricksen spent his entire life dreaming of exploring the globe and experiencing life to its fullest. But at age 78, life seems to have passed him by, until a twist of fate (and a persistent 8-year old Wilderness Explorer named Russell) gives him a new lease on life.",
       "genres": [
         "Animación",
         "Comedia",
         "Familia",
-        "Fantasía"
+        "Aventura"
       ],
-      "runtime": "92 min",
-      "rating": 7.9,
+      "runtime": "96 min",
+      "rating": 8.0,
       "age_rating": "AA"
     },
     {
-      "id": "tt1187043",
+      "id": "tt2582802",
       "type": "movie",
-      "title": "3 Idiots",
-      "year": 2009,
-      "tmdb_id": 20453,
+      "title": "Whiplash",
+      "year": 2014,
+      "tmdb_id": 244786,
       "alt_titles": [
-        "3 Idiotas"
+        "Whiplash: Música y Obsesión",
+        "Whiplash - Musica y obsesion",
+        "Whiplash. Música y obsesión"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/gmSRHU1Wtiatj8KoyVt8rT9ockx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u7kuUaySqXBVAtqEl9vkTkAzHV9.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/v6Hihdrx8TajNEbWSDD8cxi5er1.png",
-      "description": "Cuenta la historia de Rancho. Un chico con una pasión por estudiar y aprender. En la escuela de ingenieros, entablará amistad con Raju y Farham que acabarán por convertirse en sus dos mejores amigos. Pero al graduarse pierden el contacto y sus dos amigos deciden ir en su búsqueda.",
+      "poster": "https://image.tmdb.org/t/p/w500/uy36CPy5ARuC8qrH8Esg2ndFyJ5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kTmh3W4iWQnNUcnYNgxgOVhpzCe.png",
+      "description": "El objetivo de Andrew Neiman, un joven y ambicioso baterista de jazz, es triunfar en el elitista Conservatorio de Música de la Costa Este en el que estudia. Marcado por el fracaso de la carrera literaria de su padre, Andrew alberga sueños de grandeza. Terence Fletcher, un profesor conocido tanto por su talento como por",
+      "description_en": "Under the direction of a ruthless instructor, a talented young drummer begins to pursue perfection at any cost, even his humanity.",
       "genres": [
         "Drama",
-        "Comedia"
+        "Música",
+        "Suspense"
       ],
-      "runtime": "171 min",
+      "runtime": "107 min",
+      "rating": 8.4,
+      "age_rating": "12"
+    },
+    {
+      "id": "tt0112471",
+      "type": "movie",
+      "title": "Before Sunrise",
+      "year": 1995,
+      "tmdb_id": 76,
+      "alt_titles": [
+        "Antes del Amanecer"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/uw9vx5M0qwkU1QnBNG4CXCgwYB3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qA2TyqPldTtoTVY3LKrNIG5g6bH.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/binMNGPOJXSt8CBCRyBLhmbPAfi.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/s0ZtQGTep8vRo0zhRevsxEQJhKY.png",
+      "description": "Dos viajeros, un joven estadounidense y una mujer francesa, se conocen en un tren y pasan un día romántico en Viena, Austria.",
+      "description_en": "An unexpected meeting on a train leads two travelers to spend an evening wandering through Vienna. As the night unfolds, they share stories and conversations about life and love, exploring new ideas while a quiet intimacy grows between them, knowing it may be their only night together.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtime": "101 min",
       "rating": 8.0,
       "age_rating": "A"
     },
     {
-      "id": "tt0025316",
+      "id": "tt0017136",
       "type": "movie",
-      "title": "It Happened One Night",
-      "year": 1934,
-      "tmdb_id": 3078,
+      "title": "Metropolis",
+      "year": 1927,
+      "tmdb_id": 19,
       "alt_titles": [
-        "Sucedió una noche",
-        "Lo que sucedió aquella noche",
-        "Night Bus"
+        "Metrópolis"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/yFpfjnVzKhUhw29OW3iF5d0ANN1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hmiC0MsI0PDd1TJXC62xyw0tX0s.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/oP3Yn2R7HKCk6q73TP0QqXWNxVV.png",
-      "description": "Ellie Andrews, una joven y caprichosa heredera, consigue escapar del yate de su padre, que la había encerrado para evitar su boda con un hombre poco recomendable. En el autobús que coge, con destino a Nueva York, conoce a Peter Warne, un simpático y atractivo reportero, que busca una buena historia. El azar y las circu",
+      "poster": "https://image.tmdb.org/t/p/w500/fCWd45ybxghuvaeSMcBsLFKY6PG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eeMoFKxjjiCi6iep2GEZtSAMYIr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/3srvDKIA2pGj4zVwQO860f0Os4q.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/pX38CPax1TCfk8vlC1xafRpfU1I.png",
+      "description": "En una megalópolis del año 2000, los obreros están condenados a vivir recluidos en un gueto subterráneo, donde se encuentra el corazón industrial de la ciudad. Sin embargo, incitados por un robot, se rebelan contra la clase dominante y amenazan con destruir la ciudad exterior. Freder (Gustav Frölich), el hijo del sober",
+      "description_en": "In a futuristic city sharply divided between the rich and the poor, the son of the city's mastermind meets a prophet who predicts the coming of a savior to mediate their differences.",
       "genres": [
-        "Comedia",
-        "Romance"
-      ],
-      "runtime": "105 min",
-      "rating": 7.8,
-      "age_rating": "12"
-    },
-    {
-      "id": "tt0050083",
-      "type": "movie",
-      "title": "12 Angry Men",
-      "year": 1957,
-      "tmdb_id": 389,
-      "alt_titles": [
-        "12 Hombres en Pugna",
-        "Doce hombres sin piedad",
-        "Doce hombres en pugna",
-        "Twelve Angry Men"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/andXPjcmwHstD4zFccFlOKMgoBh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qjZjRv255J1D8Ggc1biFaJnwyoq.png",
-      "description": "Doce miembros de un jurado deliberan sobre el veredicto de un caso de homicidio. A medida que discuten, los prejuicios personales y las opiniones en conflicto emergen, desafiando la justicia y revelando la complejidad del sistema legal.",
-      "genres": [
-        "Drama"
-      ],
-      "runtime": "96 min",
-      "rating": 8.6,
-      "age_rating": "A"
-    },
-    {
-      "id": "tt0816692",
-      "type": "movie",
-      "title": "Interstellar",
-      "year": 2014,
-      "tmdb_id": 157336,
-      "alt_titles": [
-        "Interestelar"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/oBvINgU5r10WHvG6VSopCOlWtJP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/xBmWKbXWEgRn69x7qma4uiPgE1N.png",
-      "description": "Cooper y un grupo de exploradores utilizan un agujero de gusano recién descubierto para superar las limitaciones de los viajes espaciales humanos y conquistar las vastas distancias que implica un viaje interestelar.",
-      "genres": [
-        "Aventura",
         "Drama",
         "Ciencia ficción"
       ],
-      "runtime": "169 min",
+      "runtime": "123 min",
+      "rating": 8.1,
+      "age_rating": "A"
+    },
+    {
+      "id": "tt0050976",
+      "type": "movie",
+      "title": "The Seventh Seal",
+      "year": 1957,
+      "tmdb_id": 490,
+      "alt_titles": [
+        "El séptimo sello",
+        "Det sjunde inseglet",
+        "El setè segell"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/qo3JypyrkPvH8Na3Ir0IpjCwOCS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6s2BqtDvp1BMiP70zCDU5OW6hMy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8inVVZwX6EtsQxoQpocOb4FOsWm.png",
+      "description": "Cuando el desilusionado caballero sueco Antonius Block regresa a casa de las Cruzadas para encontrar a su país en las garras de la Muerte Negra, desafía a la Muerte a una partida de ajedrez por su vida. Atormentado por la creencia de que Dios no existe, Block emprende un viaje, se encuentra con los jugadores itinerante",
+      "description_en": "When disillusioned Swedish knight Antonius Block returns home from the Crusades to find his country in the grips of the Black Death, he challenges Death to a chess match for his life. Tormented by the belief that God does not exist, Block sets off on a journey, meeting up with traveling players Jof and his wife, Mia, a",
+      "genres": [
+        "Fantasía",
+        "Drama"
+      ],
+      "runtime": "96 min",
+      "rating": 8.1,
+      "age_rating": "12"
+    },
+    {
+      "id": "tt0015864",
+      "type": "movie",
+      "title": "The Gold Rush",
+      "year": 1925,
+      "tmdb_id": 962,
+      "alt_titles": [
+        "La quimera del oro",
+        "La quimera de l'or",
+        "Lucky Strike"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/jU1KhFlRm7UTURXjW4vQNzQ4GQj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/66h0ReXG6DVOKtdVCRwMduAia9P.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/uVOBXk1rD0FHIfrixdcKFfO0lcp.png",
+      "description": "Venturas de un solitario buscador de oro en Alaska, donde se topa con varios personajes rudos y se enamora de la hermosa Georgia, a la que trata de conquistar.",
+      "description_en": "A gold prospector in Alaska struggles to survive the elements and win the heart of a dance hall girl.",
+      "genres": [
+        "Aventura",
+        "Comedia",
+        "Drama"
+      ],
+      "runtime": "73 min",
+      "rating": 8.0,
+      "age_rating": "B"
+    },
+    {
+      "id": "tt0081398",
+      "type": "movie",
+      "title": "Raging Bull",
+      "year": 1980,
+      "tmdb_id": 1578,
+      "alt_titles": [
+        "Toro Salvaje"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/uTrGbVJMcINTZaMW3J6PJ7kZlV6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tvNuhRlpRozDgsX1zR9gQ2aHv1X.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yGbKxCDQJk2iPvLjMxWKdySUlHO.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/x3nWKOKCIoZkuUz0T1SfcrZ7eb8.png",
+      "description": "Jake la Motta es un joven boxeador que se entrena duramente con la ayuda de su hermano y mánager Joey. Su sueño es convertirse en el campeón de los pesos medios. Pero Jake es un paranoico muy violento que descarga su agresividad tanto dentro como fuera del ring. Incluso su hermano es víctima de su enfermizo carácter. C",
+      "description_en": "The life of boxer Jake LaMotta, whose violence and temper that led him to the top in the ring destroyed his life outside of it.",
+      "genres": [
+        "Drama",
+        "Historia"
+      ],
+      "runtime": "124 min",
+      "rating": 7.9,
+      "age_rating": "C"
+    },
+    {
+      "id": "tt0317248",
+      "type": "movie",
+      "title": "City of God",
+      "year": 2002,
+      "tmdb_id": 598,
+      "alt_titles": [
+        "Ciudad de Dios",
+        "Cidade de Deus",
+        "Cuidad de Dios"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zYjngc6yGUO1IEuAwk0yAhg8CKh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uvitbjFU4JqvMwIkMWHp69bmUzG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/j1R4361UQLWCVCOVOXVY5uKhHvm.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/jTgUNDqwWIpzqqLliFENRRKLHRp.png",
+      "description": "Buscapé, de 11 años, vive en la famosa favela \"Ciudad de Dios\" y sueña con ser fotógrafo. Mientras Dadinho, de su edad, quiere ser un criminal. Sus vidas se cruzan entre los años 60 y a los 80, cuando el narcotráfico y la violencia dictaban las leyes.",
+      "description_en": "In the poverty-stricken favelas of Rio de Janeiro in the 1970s, two young men choose different paths. Rocket is a budding photographer who documents the increasing drug-related violence of his neighborhood, while José “Zé” Pequeno is an ambitious drug dealer diving into a dangerous life of crime.",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "runtime": "130 min",
+      "rating": 8.4,
+      "age_rating": "C"
+    },
+    {
+      "id": "tt0167260",
+      "type": "movie",
+      "title": "The Lord of the Rings: The Return of the King",
+      "year": 2003,
+      "tmdb_id": 122,
+      "alt_titles": [
+        "El señor de los anillos: El retorno del rey",
+        "LOTR3 - The Return of the King"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/vvxufoFLVxdA8JoCqjUGjHlTs5V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hZiZ67GMVkOamuHZ7Z5vcJzH1bM.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/mZtF6SOsVddoK3I3VLi2oTZ5BR2.png",
+      "description": "Las fuerzas de Saruman han sido destruidas, y su fortaleza sitiada. Ha llegado el momento de que se decida el destino de la Tierra Media, y por primera vez en mucho tiempo, parece que hay una pequeña esperanza. La atención del señor oscuro Sauron se centra ahora en Gondor, el último reducto de los hombres, y del cual A",
+      "description_en": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave ",
+      "genres": [
+        "Aventura",
+        "Fantasía",
+        "Acción"
+      ],
+      "runtime": "202 min",
       "rating": 8.5,
       "age_rating": "B"
     },
     {
-      "id": "tt2106476",
+      "id": "tt0086250",
       "type": "movie",
-      "title": "The Hunt",
-      "year": 2012,
-      "tmdb_id": 103663,
+      "title": "Scarface",
+      "year": 1983,
+      "tmdb_id": 111,
       "alt_titles": [
-        "La caza",
-        "Jagten",
-        "La cacería"
+        "Caracortada",
+        "Scarface El precio del poder"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/8lDIdAJb1IaC6qA48sTv62HlZZM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jmVWlCZ8hRtmrQGbKXXFHsrSohp.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/8JQDpf2SCypnwJLqg4zBpwJqQmj.png",
-      "description": "Tras un divorcio difícil, Lucas, un hombre de cuarenta años, ha encontrado una nueva novia, un nuevo trabajo y trata de reconstruir su relación con Marcus, su hijo adolescente. Pero algo empieza a ir mal: un detalle cualquiera, un comentario inocente y una mentira insignificante que se extiende como un virus invisible ",
+      "poster": "https://image.tmdb.org/t/p/w500/wemlYqPEbPXmolbv2I9tPwIrD3C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cCvp5Sni75agCtyJkNOMapORUQV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/cqicmDZG6mh6lE3w2hFbYta9c0H.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/zQGDFzjfXC47foVucagHYIxRUfW.png",
+      "description": "Tony Montana es un emigrante cubano frío e implacable que se instala en Miami con el propósito de convertirse en un gángster importante, y poder así ganar dinero y posición. Con la colaboración de su amigo Manny Rivera inicia una fulgurante carrera delictiva, como traficante de cocaína, con el objetivo de acceder a la ",
+      "description_en": "After getting a green card in exchange for assassinating a Cuban government official, Tony Montana stakes a claim on the drug trade in Miami. Viciously murdering anyone who stands in his way, Tony eventually becomes the biggest drug lord in the state, controlling nearly all the cocaine that comes through Miami. But inc",
       "genres": [
+        "Acción",
+        "Crimen",
         "Drama"
       ],
-      "runtime": "110 min",
-      "rating": 8.1,
+      "runtime": "170 min",
+      "rating": 8.2,
+      "age_rating": "C"
+    },
+    {
+      "id": "tt0076759",
+      "type": "movie",
+      "title": "Star Wars",
+      "year": 1977,
+      "tmdb_id": 11,
+      "alt_titles": [
+        "La guerra de las galaxias",
+        "Star Wars Episodio IV: Una nueva esperanza",
+        "Star Wars. Episodi IV: Una nova esperança",
+        "The Adventures of Luke Starkiller, as taken from the Journal of the Whills, Saga I: The Star Wars"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/ahT4ObS7XKedQkOSpGr1wQ97aKA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/dLgwXopLDtvZ3pn7GbMbSsckKuc.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/vswPivs3yuUsk5aW6DbnyeNQ4GX.png",
+      "description": "La princesa Leia es capturada y retenida como rehén por las malvadas fuerzas imperiales en su afán por apoderarse del Imperio Galáctico. El audaz Luke Skywalker y el audaz capitán Han Solo se unen al encantador dúo de robots R2-D2 y C-3PO para rescatar a la bella princesa y restaurar la paz y la justicia en el Imperio.",
+      "description_en": "Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire.",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "runtime": "121 min",
+      "rating": 8.2,
+      "age_rating": "AA"
+    },
+    {
+      "id": "tt0082971",
+      "type": "movie",
+      "title": "Raiders of the Lost Ark",
+      "year": 1981,
+      "tmdb_id": 85,
+      "alt_titles": [
+        "Los cazadores del arca perdida",
+        "Indiana Jones en busca del arca perdida",
+        "Indiana Jones and the Raiders of the Lost Ark"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/1bEjZuGCNAkbWY6fqSyDsn46cen.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/ql6eKGJhaovo0QnJLnwtebddSGq.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/yCZMIJaNriW79rR8NL4Kiq1mvWr.png",
+      "description": "Año 1936. Indiana Jones es un profesor de arqueología, dispuesto a correr peligrosas aventuras con tal de conseguir valiosas reliquias históricas. Después de una infructuosa misión en Sudamérica, el gobierno estadounidense le encarga la búsqueda del Arca de la Alianza, donde se conservan las Tablas de la Ley que Dios e",
+      "description_en": "When Dr. Indiana Jones – the tweed-suited professor who just happens to be a celebrated archaeologist – is hired by the government to locate the legendary Ark of the Covenant, he finds himself up against the entire Nazi regime.",
+      "genres": [
+        "Aventura",
+        "Acción"
+      ],
+      "runtime": "115 min",
+      "rating": 7.9,
       "age_rating": "B"
     },
     {
-      "id": "tt0347149",
+      "id": "tt1255953",
       "type": "movie",
-      "title": "Howl's Moving Castle",
-      "year": 2004,
-      "tmdb_id": 4935,
+      "title": "Incendies",
+      "year": 2010,
+      "tmdb_id": 46738,
       "alt_titles": [
-        "El increíble castillo vagabundo",
-        "ハウルの動く城"
+        "Incendios"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/dq8l9NgP8thupFNgyPpwqEHFoJM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nv5wwZou159v5OC61i4ElR7OqyY.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/t1RgdiMy3vvwYTWrpqWPHOKeoEJ.png",
-      "description": "Sophie es una joven de 18 años que trabaja sin descanso en la tienda de sombreros de la familia. En uno de sus frecuentes paseos conoce al enigmático mago Howl, lo que despierta la ira de la Bruja Calamidad, que odia a Howl con todas sus fuerzas. Cuando Sophie vuelve a la tienda, la Bruja se hace pasar por una clienta ",
-      "genres": [
-        "Fantasía",
-        "Animación",
-        "Aventura"
-      ],
-      "runtime": "120 min",
-      "rating": 8.4,
-      "age_rating": "A"
-    },
-    {
-      "id": "tt0053125",
-      "type": "movie",
-      "title": "North by Northwest",
-      "year": 1959,
-      "tmdb_id": 213,
-      "alt_titles": [
-        "Intriga internacional",
-        "Norte ta nord-ueste",
-        "Alfred Hitchcock's North by Northwest"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/OUkFttTfVZBkJ2fV7x78a9Tus9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/OR8oloCZ3klJtB7Y0i8pSqWw5a.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/3c2zl2W85Oc3Cu02DvG1QGIAfkz.png",
-      "description": "Este clásico filme de suspenso muestra al ejecutivo de publicidad de la Ciudad de Nueva York, Roger O. Thornhill siendo perseguido por el espía Phillip Vandamm después de que Thornhill es confundido con un agente gubernamental. Acechado por los socios de Vandamm, el fugitivo Thornhill termina en un viaje a través del p",
-      "genres": [
-        "Suspense",
-        "Aventura"
-      ],
-      "runtime": "137 min",
-      "rating": 8.0,
-      "age_rating": "A"
-    },
-    {
-      "id": "tt0031381",
-      "type": "movie",
-      "title": "Gone with the Wind",
-      "year": 1939,
-      "tmdb_id": 770,
-      "alt_titles": [
-        "Lo que el viento se llevó",
-        "Foise co vento"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/eMhl1f11c5sA5oaOu3vUo5B0IBh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4FHcxMtVruMr7ltU2cItWssLjTP.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/uon7FTKu8dliJhTfBy9gRXO0hpn.png",
-      "description": "Georgia, 1861. En la elegante mansión sureña de Tara, vive Scarlett O'Hara, la joven más bella, caprichosa y egoísta de la región. Ella suspira por el amor de Ashley, pero él está prometido con su prima, la dulce y bondadosa Melanie. En la última fiesta antes del estallido de la Guerra de Secesión (1861-1865), Scarlett",
+      "poster": "https://image.tmdb.org/t/p/w500/9NFEihPYnclTAQov0Z4RL01LSvQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f3ATwil5vmUeTsogBaMEKbBYBth.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/1CaM9Z0U2KrBSns6hixWQkTzpyQ.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/jDADVUZdWCTArACWXIdiedbfi1i.png",
+      "description": "Jeanne y Simon Marwan son dos gemelos que viven en Canadá cuya madre Nawal, tras pasar sus últimos días sin hablar, acaba de fallecer. En el acto de apertura del testamento, el notario les da dos cartas que deben ser entregadas a un padre al que creían muerto y a un hermano cuya existencia desconocían. Jeanne decide en",
+      "description_en": "A mother's last wishes send twins Jeanne and Simon on a journey to Middle East in search of their tangled roots. Adapted from Wajdi Mouawad's acclaimed play, Incendies tells the powerful and moving tale of two young adults' voyage to the core of deep-rooted hatred, never-ending wars and enduring love.",
       "genres": [
         "Drama",
         "Bélica",
-        "Romance"
-      ],
-      "runtime": "238 min",
-      "rating": 7.9,
-      "age_rating": "B-15"
-    },
-    {
-      "id": "tt0353969",
-      "type": "movie",
-      "title": "Memories of Murder",
-      "year": 2003,
-      "tmdb_id": 11423,
-      "alt_titles": [
-        "Memorias de un Asesino",
-        "살인의 추억",
-        "Crónica de un asesino en serie"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/eq4oNv2fcDw8murQ9RYyCVbhPHC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6Kn6qW3an3DkPl3MahWemTzrjCt.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/niLURXAXr6I6Z5b6fcUzz5LpH4c.png",
-      "description": "Corea del Sur, 1986. Una joven aparece brutalmente violada y asesinada. Dos meses después, se producen una serie de violaciones y asesinatos en circunstancias similares. Para buscar al asesino, se organiza un destacamento especial, encabezado por un detective de la policía local (Park Doo-man) y un detective de la poli",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Suspense"
+        "Misterio"
       ],
       "runtime": "131 min",
       "rating": 8.1,
-      "age_rating": "18"
+      "age_rating": "12"
     },
     {
-      "id": "tt0053291",
+      "id": "tt0266543",
       "type": "movie",
-      "title": "Some Like It Hot",
-      "year": 1959,
-      "tmdb_id": 239,
+      "title": "Finding Nemo",
+      "year": 2003,
+      "tmdb_id": 12,
       "alt_titles": [
-        "Una Eva y dos Adanes",
-        "Ningú no és perfecte",
-        "Not Tonight, Josephine!"
+        "Buscando a Nemo",
+        "Disney Pixar Finding Nemo"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/hpof6QbIMFwScOBD9Oe2gorpbKc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sv2VnbZmgy2rkrtkA2nz7rzH0VK.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/mVHcX1vWs9CpOplalsLINigCexF.png",
-      "description": "Época de la Ley Seca (1920-1933). Joe y Jerry son dos músicos del montón que se ven obligados a huir después de ser testigos de un ajuste de cuentas entre dos bandas rivales. Como no encuentran trabajo y la mafia los persigue, deciden vestirse de mujeres y tocar en una orquesta femenina. Joe (Curtis) para conquistar a ",
+      "poster": "https://image.tmdb.org/t/p/w500/kffFhbSRF20sY7DiqWcFWAxi58K.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qTQug3WnJk9DLAbxoXLGqfagwIX.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/gRweHvOoM7hKg3q8iExsXzAhsBv.png",
+      "description": "El pececillo Nemo, que es hijo único, es muy querido y protegido por su padre. Pero después de ser capturado en un arrecife australiano va a parar a la pecera de la oficina de un dentista de Sidney, su tímido padre emprenderá una peligrosa aventura para rescatarlo.",
+      "description_en": "Nemo, an adventurous young clownfish, is unexpectedly taken from his Great Barrier Reef home to a dentist's office aquarium. It's up to his worrisome father Marlin and a friendly but forgetful fish Dory to bring Nemo home -- meeting vegetarian sharks, surfer dude turtles, hypnotic jellyfish, hungry seagulls, and more a",
       "genres": [
-        "Comedia",
-        "Romance",
-        "Crimen"
+        "Animación",
+        "Familia",
+        "Aventura"
       ],
-      "runtime": "122 min",
-      "rating": 8.1,
+      "runtime": "100 min",
+      "rating": 7.8,
+      "age_rating": "AA"
+    },
+    {
+      "id": "tt0050825",
+      "type": "movie",
+      "title": "Paths of Glory",
+      "year": 1957,
+      "tmdb_id": 975,
+      "alt_titles": [
+        "La Patrulla Infernal"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/io2Jvff3mZKryN0wDgfU4pMipsf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nbMY2UcNnaAr3jrrowzN0NaxQyr.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mhDRJuAwLe77aDpsJcKMQLm32a2.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/4qFgkxNibQIJHCEB4nsXsca3RU2.png",
+      "description": "Primera Guerra Mundial (1914-1918). En 1916, en Francia, el general Boulard ordena la conquista de una inexpugnable posición alemana y encarga esa misión al ambicioso general Mireau. El encargado de dirigir el ataque será el coronel Dax. La toma de la colina resulta un infierno, y el regimiento emprende la retirada hac",
+      "description_en": "A commanding officer defends three scapegoats on trial for a failed offensive that occurred within the French Army in 1916.",
+      "genres": [
+        "Bélica",
+        "Drama"
+      ],
+      "runtime": "86 min",
+      "rating": 8.3,
       "age_rating": "A"
     },
     {
-      "id": "tt3315342",
+      "id": "tt0036868",
       "type": "movie",
-      "title": "Logan",
-      "year": 2017,
-      "tmdb_id": 263115,
+      "title": "The Best Years of Our Lives",
+      "year": 1946,
+      "tmdb_id": 887,
       "alt_titles": [
-        "Logan: Wolverine",
-        "X-Men 10: Logan"
+        "Lo mejor de nuestra vida",
+        "Samuel Goldwyn's The Best Years of Our Lives"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/d0ktjN9eKww26HhM8or8iUB1I68.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4DZxWNSAyksN6N3JkvpJ53Yq6zU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qDbxobWA4J2xVqwuDl71vg8JZxX.png",
-      "description": "Sin sus poderes, por primera vez, Wolverine es verdaderamente vulnerable. Después de una vida de dolor y angustia, sin rumbo y perdido en el mundo donde los X-Men son leyenda, su mentor Charles Xavier lo convence de asumir una última misión: proteger a una joven que será la única esperanza para la raza mutante… Tercera",
-      "genres": [
-        "Acción",
-        "Drama",
-        "Ciencia ficción"
-      ],
-      "runtime": "138 min",
-      "rating": 7.8,
-      "age_rating": "C"
-    },
-    {
-      "id": "tt1392214",
-      "type": "movie",
-      "title": "Prisoners",
-      "year": 2013,
-      "tmdb_id": 146233,
-      "alt_titles": [
-        "Intriga",
-        "Prisioneros",
-        "La sospecha"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/sxNRj5VftRw0Vu5nhoJuAkDEpBm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3RFmTz5h2UuFWEV4oH00XICBR9y.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qGqq5zwljVKv8KIWpAwCZh5h52H.png",
-      "description": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
+      "poster": "https://image.tmdb.org/t/p/w500/go8vB0DsCStVvr6vc1kv8LVmEep.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n0og4mDtl08x9RLTWXt8zUKpqXQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/4bMMUtFBFiYZl3XkG2rpmZzr1vW.png",
+      "logo_en": "https://image.tmdb.org/t/p/w500/8goWEuJMc7s5b285iO7iLpMrpnk.png",
+      "description": "Tras la Segunda Guerra Mundial (1939-1945), los soldados supervivientes, algunos con taras físicas, regresan a los Estados Unidos. Aunque al principio se les trata como héroes, poco tiempo después comienzan a verse marginados.",
+      "description_en": "It's the hope that sustains the spirit of every GI: the dream of the day when he will finally return home. For three WWII veterans, the day has arrived. But for each man, the dream is about to become a nightmare.",
       "genres": [
         "Drama",
-        "Suspense",
-        "Crimen"
+        "Romance",
+        "Bélica"
       ],
-      "runtime": "153 min",
-      "rating": 8.1,
-      "age_rating": "B15"
+      "runtime": "172 min",
+      "rating": 7.7,
+      "age_rating": "APTA"
     },
     {
-      "id": "tt0041959",
+      "id": "tt8503618",
       "type": "movie",
-      "title": "The Third Man",
-      "year": 1949,
-      "tmdb_id": 1092,
+      "title": "Hamilton",
+      "year": 2020,
+      "tmdb_id": 556574,
       "alt_titles": [
-        "El tercer hombre",
-        "The 3rd Man"
+        "Hamilton: An American Musical"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/trsJPVYVnZMPhBrFhAx0jPEVrqa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rLLhOCgAjuvlKmjUqVb7P1UAbUI.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/qTxswH6csxeiy6Hh4XXd7Jvavr7.png",
-      "description": "Comienzos de la Guerra Fría, en Viena, 1947. El norteamericano Holly Martins, un mediocre escritor de novelas del Oeste, llega a la capital austríaca cuando la ciudad está dividida en cuatro zonas ocupadas por los estados aliados de la II Guerra Mundial. Holly va a visitar a Harry Lime, un amigo de la infancia que le h",
+      "poster": "https://image.tmdb.org/t/p/w500/h1B7tW0t399VDjAcWJh8m87469b.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uWVkEo9PWHu9algZsiLPi6sRU64.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pNTdjDZWFqJ6XdPSZCoXlxImknY.png",
+      "description": "La historia gira en torno a los padres fundadores de los Estados Unidos, como George Washington y Thomas Jefferson, y a las experiencias vividas por Alexander Hamilton a lo largo de su vida, en la que se codeó con personajes históricos como Aaron Burr y John Laurens. A través de este musical en clave de hip hop, se pue",
+      "description_en": "Presenting the tale of American founding father Alexander Hamilton, this filmed version of the original Broadway smash hit is the story of America then, told by America now.",
       "genres": [
-        "Suspense",
-        "Misterio"
+        "Historia",
+        "Drama"
       ],
-      "runtime": "105 min",
+      "runtime": "160 min",
       "rating": 7.9,
-      "age_rating": "NR"
-    },
-    {
-      "id": "tt0993846",
-      "type": "movie",
-      "title": "The Wolf of Wall Street",
-      "year": 2013,
-      "tmdb_id": 106646,
-      "alt_titles": [
-        "El Lobo de Wall Street",
-        "El llobu de Wall Streeet"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/7E14ZPR7SehW7Tpm2cVCkR6k3l7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7Nwnmyzrtd0FkcRyPqmdzTPppQa.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/gOhYHh1qdjqa2cOTjuN3t09Q9gW.png",
-      "description": "Película basada en hechos reales del corredor de bolsa neoyorquino Jordan Belfort (Leonardo DiCaprio). A mediados de los años 80, Belfort era un joven honrado que perseguía el sueño americano, pero pronto en la agencia de valores aprendió que lo más importante no era hacer ganar a sus clientes, sino ser ambicioso y gan",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Comedia"
-      ],
-      "runtime": "180 min",
-      "rating": 8.0,
-      "age_rating": "C"
-    },
-    {
-      "id": "tt1979320",
-      "type": "movie",
-      "title": "Rush",
-      "year": 2013,
-      "tmdb_id": 96721,
-      "alt_titles": [
-        "Rush: Pasión y Gloria"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/ugGzANRCNrfeCWosvdIijhIsy9l.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/caKZWDGmv5iW2U99skHs75MmOmU.jpg",
-      "logo": "https://image.tmdb.org/t/p/w500/owYCYPikfAS0lI4MmAoe6IvM607.png",
-      "description": "Ambientada en los años 70, durante la glamourosa y espectacular Edad de Oro de la Fórmula 1, \"RUSH\" retrata la poderosa historia real de los dos mayores rivales que el mundo ha conocido: el apuesto playboy inglés James Hunt, y su metódico y brillante oponente, Niki Lauda. Dentro y fuera de la pista, los dos pilotos se ",
-      "genres": [
-        "Drama",
-        "Acción"
-      ],
-      "runtime": "123 min",
-      "rating": 7.8,
-      "age_rating": "12"
+      "age_rating": "B-15"
     }
   ]
 }
