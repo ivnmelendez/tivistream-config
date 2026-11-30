@@ -8,7 +8,14 @@
       "tmdb_id": 171802,
       "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-      "description": "Cora, una fugitiva convertida en Blade Runner, se asocia con Olwen, una replicante moribunda, para cazar a un fugitivo en un Los Ángeles renacido. Juntos descubren una verdad que amenaza con destruir su frágil ciudad."
+      "logo": "https://image.tmdb.org/t/p/w500/xrnSOdILRxW10kORaO0ynlEV4mm.png",
+      "description": "Cora, una fugitiva convertida en Blade Runner, se asocia con Olwen, una replicante moribunda, para cazar a un fugitivo en un Los Ángeles renacido. Juntos descubren una verdad que amenaza con destruir su frágil ciudad.",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "rating": 5.9,
+      "age_rating": "TV-14"
     },
     {
       "id": "tt36843594",
@@ -18,7 +25,13 @@
       "tmdb_id": 290826,
       "poster": "https://image.tmdb.org/t/p/w500/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/apHJDHRa0LMtZlcMvKK74InRMfc.jpg",
-      "description": "Sigue a cuatro mujeres que trabajan en una excavación arqueológica en Grecia. Cuando el equipo descubre un secreto enterrado hace mucho tiempo, con el potencial de reescribir la historia, se ven envueltas en una conspiración internacional de gran envergadura."
+      "logo": "https://image.tmdb.org/t/p/w500/voT8stLPjCtJxZzytBlhcNezE5J.png",
+      "description": "Sigue a cuatro mujeres que trabajan en una excavación arqueológica en Grecia. Cuando el equipo descubre un secreto enterrado hace mucho tiempo, con el potencial de reescribir la historia, se ven envueltas en una conspiración internacional de gran envergadura.",
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 6.0,
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt33004920",
@@ -27,7 +40,15 @@
       "year": 2026,
       "tmdb_id": 340615,
       "poster": "https://image.tmdb.org/t/p/w500/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yHXSFo0IIJh75JMFNoZwCwIHrIK.png",
+      "genres": [
+        "Crimen",
+        "Documental",
+        "Drama"
+      ],
+      "rating": 5.6,
+      "age_rating": "NC16"
     },
     {
       "id": "tt38336631",
@@ -42,7 +63,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/knb9JmYjCpBfMxFRfGhslV8fzxV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg",
-      "description": "Dos inspectores colaboran tras una oleada de asesinatos brutales y mensajes en clave que trascienden fronteras. La verdad, sin embargo, acecha peligrosamente cerca."
+      "logo": "https://image.tmdb.org/t/p/w500/jjVu38OY11pNEHQrFNWp2kH6TX5.png",
+      "description": "Dos inspectores colaboran tras una oleada de asesinatos brutales y mensajes en clave que trascienden fronteras. La verdad, sin embargo, acecha peligrosamente cerca.",
+      "genres": [
+        "Crimen",
+        "Misterio"
+      ],
+      "rating": 7.7,
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt36786185",
@@ -55,7 +83,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/iRFLTlydFocAEWN2yIoBWGTXyFe.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg",
-      "description": "Jóvenes, idealistas y súbitamente ricos. Intentaron hacer el bien, pero sacaron lo peor del otro. Una historia de amor tóxica inspirada por un fraude real."
+      "logo": "https://image.tmdb.org/t/p/w500/7BCVDv3HYjI4BLI3yNv2sPHONUy.png",
+      "description": "Jóvenes, idealistas y súbitamente ricos. Intentaron hacer el bien, pero sacaron lo peor del otro. Una historia de amor tóxica inspirada por un fraude real.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "rating": 6.5,
+      "age_rating": "C"
     },
     {
       "id": "tt44079238",
@@ -68,8 +103,15 @@
         "Prawo bestii"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/u7hQSvHz05x3Z6avbLDDhGuKgE8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iMvGSFcxzvwLWyHDOLqwDX9JQ27.jpg",
-      "description": "La historia comienza tras el brutal asesinato de cuatro niños en Polonia. El caso sitúa a la comandante e investigadora principal Anna Berz y a la psiquiatra Agnieszka Grabska ante la misión de evaluar la salud mental del principal sospechoso, Mariusz Trynkiewicz. Bajo presión, ambas toman una decisión profesional que "
+      "background": "https://image.tmdb.org/t/p/w1280/9ims6WUxFggBrlmgA9Rew1Co5MD.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/tyHxcXqXV8qCFRwMFoKSL1yxjN7.png",
+      "description": "La historia comienza tras el brutal asesinato de cuatro niños en Polonia. El caso sitúa a la comandante e investigadora principal Anna Berz y a la psiquiatra Agnieszka Grabska ante la misión de evaluar la salud mental del principal sospechoso, Mariusz Trynkiewicz. Bajo presión, ambas toman una decisión profesional que ",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "rating": 6.7,
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt41559886",
@@ -79,7 +121,14 @@
       "tmdb_id": 340280,
       "poster": "https://image.tmdb.org/t/p/w500/yLgl70D5Up0MlvBWP2MJTLAbFAF.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/o8wVY0c4v54KsFQ5IdU2uvOves1.jpg",
-      "description": "Inspirada en hechos reales, sigue la transformación de Aníbal Gordon (Rodrigo de la Serna), un delincuente común que, sin dejar de delinquir, se convirtió en un implacable agente paraestatal en el marco de la violencia política de la década de los setenta en Argentina."
+      "logo": "https://image.tmdb.org/t/p/w500/zTHbENwiYgHlBDJiKKELHMnWceC.png",
+      "description": "Inspirada en hechos reales, sigue la transformación de Aníbal Gordon (Rodrigo de la Serna), un delincuente común que, sin dejar de delinquir, se convirtió en un implacable agente paraestatal en el marco de la violencia política de la década de los setenta en Argentina.",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "rating": 7.2,
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt36329495",
@@ -88,7 +137,13 @@
       "year": 2026,
       "tmdb_id": 287296,
       "poster": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kkLUPFqwi1qBZZg8msPgApv1LM9.png",
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "rating": 7.7
     },
     {
       "id": "tt38707741",
@@ -101,7 +156,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/pk7ewQL2vAxtit0YmDEURmAInS9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
-      "description": "En el tranquilo pueblo de Pazos, Aniceto (Miguel Borines) y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo. Mientras Irene lucha por su vida en el hospital, Elías (Tristán Ulloa), un sargento de la Guardia Civil convencido de que Anicet"
+      "logo": "https://image.tmdb.org/t/p/w500/93KTDcYWWcDmzayWig9qPKq5J9z.png",
+      "description": "En el tranquilo pueblo de Pazos, Aniceto (Miguel Borines) y su mujer Irene parecen ser la pareja perfecta hasta que, una noche, ella sufre un brutal ataque como resultado de un presunto robo. Mientras Irene lucha por su vida en el hospital, Elías (Tristán Ulloa), un sargento de la Guardia Civil convencido de que Anicet",
+      "genres": [
+        "Crimen",
+        "Misterio",
+        "Drama"
+      ],
+      "rating": 6.3,
+      "age_rating": "NC16"
     },
     {
       "id": "tt31842126",
@@ -111,7 +174,15 @@
       "tmdb_id": 249565,
       "poster": "https://image.tmdb.org/t/p/w500/qJPvyo9Pxz3MQndd3tKSocLz1Nt.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nDU6mUk4wVU1EkDkDvcLvT2UWdy.jpg",
-      "description": "Las hermanas Quinn, Samantha y Charlotte (Meghann Fahy y Rose Byrne), llevan veintiocho años intentando recomponer sus vidas que quedaron destrozadas tras una noche de violencia."
+      "logo": "https://image.tmdb.org/t/p/w500/ghwfKIgkBKTUBlFHzEtm04LVQgz.png",
+      "description": "Las hermanas Quinn, Samantha y Charlotte (Meghann Fahy y Rose Byrne), llevan veintiocho años intentando recomponer sus vidas que quedaron destrozadas tras una noche de violencia.",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Misterio"
+      ],
+      "rating": 7.8,
+      "age_rating": "16"
     },
     {
       "id": "tt32375763",
@@ -124,7 +195,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tjy25xpiFeo2gahl7N0hoxbRtG7.jpg",
-      "description": "Planificar un gran golpe lleva 12 meses y ejecutarlo 12 horas; si un ladrón no es capturado en un plazo de 12 días, ya no lo atraparán jamás. A través de tres líneas temporales trepidantes, un agente del FBI y un delincuente profesional se enfrentan en un juego mortal del gato y el ratón por toda Europa."
+      "logo": "https://image.tmdb.org/t/p/w500/pczEboTXvQhnOo0VCAFJrd2Y8E2.png",
+      "description": "Planificar un gran golpe lleva 12 meses y ejecutarlo 12 horas; si un ladrón no es capturado en un plazo de 12 días, ya no lo atraparán jamás. A través de tres líneas temporales trepidantes, un agente del FBI y un delincuente profesional se enfrentan en un juego mortal del gato y el ratón por toda Europa.",
+      "genres": [
+        "Action & Adventure",
+        "Crimen",
+        "Drama"
+      ],
+      "rating": 6.3,
+      "age_rating": "C"
     },
     {
       "id": "tt47021035",
@@ -137,7 +216,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
-      "description": "En esta pícara serie en formato de falso documental, Philomena recorre los grandes éxitos del cine y entrevista a expertos en medio de terribles confusiones."
+      "logo": "https://image.tmdb.org/t/p/w500/wySudlXWMJKwzdlXZIe73Rpz1Pj.png",
+      "description": "En esta pícara serie en formato de falso documental, Philomena recorre los grandes éxitos del cine y entrevista a expertos en medio de terribles confusiones.",
+      "genres": [
+        "Comedia",
+        "Documental"
+      ],
+      "rating": 7.5,
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt8014982",
@@ -150,7 +236,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-      "description": "En la noche de Halloween, un equipo de baile femenino cae en la culpa católica, deseos impíos y visiones fantasmales luego de que una iniciación se va al diablo."
+      "logo": "https://image.tmdb.org/t/p/w500/nkiJKwDncYGcR5sfTKAmWXz2mGo.png",
+      "description": "En la noche de Halloween, un equipo de baile femenino cae en la culpa católica, deseos impíos y visiones fantasmales luego de que una iniciación se va al diablo.",
+      "genres": [
+        "Misterio",
+        "Drama"
+      ],
+      "rating": 8.0,
+      "age_rating": "C"
     },
     {
       "id": "tt37214564",
@@ -163,7 +256,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/m9eZy0jzWCHSUUzbzIpysOrLgFb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wM62vjwgxjQTlXX76xmQS1T49O2.jpg",
-      "description": "Tras hallarse un cadáver en un museo romano, un experto en arte recurre a su instinto y su talento para ayudar a la policía a resolver un misterio relacionado con su pasado."
+      "logo": "https://image.tmdb.org/t/p/w500/qgmaTE4OyoNBdyxIzxg3rnLiPZ9.png",
+      "description": "Tras hallarse un cadáver en un museo romano, un experto en arte recurre a su instinto y su talento para ayudar a la policía a resolver un misterio relacionado con su pasado.",
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "rating": 7.8,
+      "age_rating": "M18"
     },
     {
       "id": "tt37762350",
@@ -176,7 +276,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/ju6k9yjDo4kmGq2nylFtBCSmfML.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4GTqXYOKpd1BbDsSJoYyiM8dUv8.jpg",
-      "description": "Noviembre de 1985: el M-19 se toma el Palacio de Justicia en Bogotá, desatando una jornada de violencia que cambiará a Colombia para siempre. Entre el fuego cruzado, rehenes desesperados, un ejército implacable y una guerrilla dispuesta a perderlo todo, la nación presencia por primera vez la guerra destrozando el coraz"
+      "logo": "https://image.tmdb.org/t/p/w500/mAWMn48DOSq6NNCdc0VBLU4XJFd.png",
+      "description": "Noviembre de 1985: el M-19 se toma el Palacio de Justicia en Bogotá, desatando una jornada de violencia que cambiará a Colombia para siempre. Entre el fuego cruzado, rehenes desesperados, un ejército implacable y una guerrilla dispuesta a perderlo todo, la nación presencia por primera vez la guerra destrozando el coraz",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "rating": 7.2,
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt39943756",
@@ -186,7 +293,13 @@
       "tmdb_id": 303044,
       "poster": "https://image.tmdb.org/t/p/w500/oPltcyfWWfVmxB6lV8JZZJV3m7Q.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/oaWJm4brEMSWBmQIB73DFxsU683.jpg",
-      "description": "Loïs llega a Belrose con Max, el amor de su vida. Lane, el creador de la popular aplicación Campus Drivers, es famoso por su falta de apego. Sus caminos no estaban destinados a entrelazarse, pero hay encuentros que cambian todo y reabren viejas heridas. Cuando el amor llega inesperadamente, las certezas desaparecen."
+      "logo": "https://image.tmdb.org/t/p/w500/yIZq5hr4ztF5ntlGv1QsgwgvBfT.png",
+      "description": "Loïs llega a Belrose con Max, el amor de su vida. Lane, el creador de la popular aplicación Campus Drivers, es famoso por su falta de apego. Sus caminos no estaban destinados a entrelazarse, pero hay encuentros que cambian todo y reabren viejas heridas. Cuando el amor llega inesperadamente, las certezas desaparecen.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.6,
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt36982492",
@@ -199,7 +312,13 @@
         "Today is a sun shower."
       ],
       "poster": "https://image.tmdb.org/t/p/w500/orMW4drEq3eLZKSiF7KKUq1qhvH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/hJmiiC30iBl6yrgb3kfT9BiOzjy.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yfBDoZ0WO4nTZM9hr9vJZcxmM9B.png",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 8.6,
+      "age_rating": "PG13"
     },
     {
       "id": "tt38681812",
@@ -213,7 +332,13 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/h11NvlBzbTF6P2boA65ITdFSSo4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7T59rrJSmQoJatZdq5ytboMsuLI.jpg",
-      "description": "Dr. Dawid Łazarz (interpretado por Leszek Lichota), un brillante neurocirujano de una clínica privada cuya vida y carrera se hunden tras una arriesgada operación fallida. Para rehacer su vida, acepta trabajar en un hospital comarcal con menos recursos y mayor presión asistencial, enfrentándose al choque entre la medici"
+      "logo": "https://image.tmdb.org/t/p/w500/lKINFJTnN78ykv91wcIwAwjBmMI.png",
+      "description": "Dr. Dawid Łazarz (interpretado por Leszek Lichota), un brillante neurocirujano de una clínica privada cuya vida y carrera se hunden tras una arriesgada operación fallida. Para rehacer su vida, acepta trabajar en un hospital comarcal con menos recursos y mayor presión asistencial, enfrentándose al choque entre la medici",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.5,
+      "age_rating": "R21"
     },
     {
       "id": "tt43681696",
@@ -222,7 +347,13 @@
       "year": 2026,
       "tmdb_id": 338684,
       "poster": "https://image.tmdb.org/t/p/w500/rKyjcuSbsDDDcIisa6cx5k5yQNa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ryBFDxselVFSGGNCNIXrc8F6XgY.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/ryBFDxselVFSGGNCNIXrc8F6XgY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hJCaMOD67FhOGsgmnss9iaJdwnk.png",
+      "genres": [
+        "Documental"
+      ],
+      "rating": 7.4,
+      "age_rating": "TV-14"
     },
     {
       "id": "tt39325975",
@@ -236,7 +367,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/7cS90VaWOqQhgmsT0FYXYmIMcRp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg",
-      "description": "Cuando el emperador Sovieshu se enamora de una esclava fugitiva y le pide el divorcio a su esposa, la querida emperatriz Navier, ella lo sorprende con una audaz petición: solo aceptará si le permiten casarse con Heinrey, el príncipe del Reino del Oeste."
+      "logo": "https://image.tmdb.org/t/p/w500/x4zVzZwqMkzAnA4kpgsJmdfmOTt.png",
+      "description": "Cuando el emperador Sovieshu se enamora de una esclava fugitiva y le pide el divorcio a su esposa, la querida emperatriz Navier, ella lo sorprende con una audaz petición: solo aceptará si le permiten casarse con Heinrey, el príncipe del Reino del Oeste.",
+      "genres": [
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "rating": 8.7,
+      "age_rating": "B"
     },
     {
       "id": "tt39957390",
@@ -246,7 +384,15 @@
       "tmdb_id": 314271,
       "poster": "https://image.tmdb.org/t/p/w500/q7eWmFOfdHqm15YrKiYmR8XEVRx.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ygjcwHWhhCaNPaPP965Du7eR2gO.jpg",
-      "description": "En un viejo Oeste retrofuturista plagado de forajidos, máquinas y fuerzas sobrenaturales, un padre se convierte en juez, juzgado y verdugo para proteger a su familia."
+      "logo": "https://image.tmdb.org/t/p/w500/2QuNyg8OaRxhBs395xAn0UdcoEa.png",
+      "description": "En un viejo Oeste retrofuturista plagado de forajidos, máquinas y fuerzas sobrenaturales, un padre se convierte en juez, juzgado y verdugo para proteger a su familia.",
+      "genres": [
+        "Animación",
+        "Western",
+        "Sci-Fi & Fantasy"
+      ],
+      "rating": 7.9,
+      "age_rating": "C"
     },
     {
       "id": "tt36458668",
@@ -261,7 +407,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/vxXNPQjCZkdTWmXZEkgxVVrftex.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gWedDgBsZkuOho2qe3q2sTQmbpO.jpg",
-      "description": "Agobiado por las deudas, un hombre acepta una serie de lucrativos trabajos de medio tiempo, pero sus esfuerzos por ganar dinero desatan una pesadilla."
+      "logo": "https://image.tmdb.org/t/p/w500/rg86wuCkOY2byyJhddoTfiGT6K0.png",
+      "description": "Agobiado por las deudas, un hombre acepta una serie de lucrativos trabajos de medio tiempo, pero sus esfuerzos por ganar dinero desatan una pesadilla.",
+      "genres": [
+        "Misterio",
+        "Drama"
+      ],
+      "rating": 7.5,
+      "age_rating": "C"
     },
     {
       "id": "tt36832423",
@@ -273,7 +426,11 @@
         "Rinnan"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/6uFaEHVmoP88w0RxIOYAjWq2A7W.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/MPr8r8gdkoVDR9rQf57VORhfMQ.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/MPr8r8gdkoVDR9rQf57VORhfMQ.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 5.5
     },
     {
       "id": "tt42767924",
@@ -287,7 +444,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/AzfQUkItsa8ZypO5tYKb2f0yNy.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wzbO83x1CJqhoKYciDNa3aC37qT.jpg",
-      "description": "Durante sus vacaciones, dos parejas en crisis descubren verdades inquietantes sobre su intercambio de casas y sus anfitriones. Thriller basado en la novela de Stefan Ahnhem."
+      "logo": "https://image.tmdb.org/t/p/w500/nAR7OebPspJ7TQyKal8MpD71RNd.png",
+      "description": "Durante sus vacaciones, dos parejas en crisis descubren verdades inquietantes sobre su intercambio de casas y sus anfitriones. Thriller basado en la novela de Stefan Ahnhem.",
+      "genres": [
+        "Drama",
+        "Misterio"
+      ],
+      "rating": 4.9,
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt26598805",
@@ -301,7 +465,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/iyZbDfI9fdHXT92H475wM0d6kRm.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/614k6C9doThoMe6GyH0nTnGgLXt.jpg",
-      "description": "Cuando una víctima del asesino serial Jurek Walter aparece viva, el detective Jonah Lynn corre contra el tiempo para encontrar a una persona desaparecida, mientras su protegida, Saga Bauer, se infiltra para obtener respuestas del asesino."
+      "logo": "https://image.tmdb.org/t/p/w500/dKJeL6j6DQJWNFs08mK92V0IPGs.png",
+      "description": "Cuando una víctima del asesino serial Jurek Walter aparece viva, el detective Jonah Lynn corre contra el tiempo para encontrar a una persona desaparecida, mientras su protegida, Saga Bauer, se infiltra para obtener respuestas del asesino.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "rating": 7.6,
+      "age_rating": "B-15"
     },
     {
       "id": "tt49250618",
@@ -314,7 +486,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/ugzaqDYPrlrV7NnpKrTmaB2YeGC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yiElAOM1OD09YCuCUbim4QMyvtJ.jpg",
-      "description": "Co-fundador del Cártel de Sinaloa, socio de larga data de \"El Chapo\", y un fantasma para las autoridades durante más de tres décadas. El documental que cuenta la historia de su caída."
+      "logo": "https://image.tmdb.org/t/p/w500/ugDvQkcBfDC3UyexA76lSpSEv5K.png",
+      "description": "Co-fundador del Cártel de Sinaloa, socio de larga data de \"El Chapo\", y un fantasma para las autoridades durante más de tres décadas. El documental que cuenta la historia de su caída.",
+      "genres": [
+        "Documental"
+      ],
+      "runtime": "60 min",
+      "rating": 8.4,
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt45854934",
@@ -328,7 +507,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/2xP7n3cQ5cvHaoMqmpAKt86feBl.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gSlWzjRk1QarsB2PrJemCd88wJc.jpg",
-      "description": "Desesperada por encontrar una cura para la enfermedad desconocida que afecta a su hija, la coleccionista de arte Lúcia Rossetti recurre a una sanadora espiritual. Cuando Lúcia cae víctima de una estafa, se revela una serie de secretos que entrelazan a dos familias marcadas por el amor."
+      "logo": "https://image.tmdb.org/t/p/w500/doYguy09hxYtlWyQn79To069H6n.png",
+      "description": "Desesperada por encontrar una cura para la enfermedad desconocida que afecta a su hija, la coleccionista de arte Lúcia Rossetti recurre a una sanadora espiritual. Cuando Lúcia cae víctima de una estafa, se revela una serie de secretos que entrelazan a dos familias marcadas por el amor.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "45 min",
+      "rating": 6.8,
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt44941753",
@@ -341,7 +527,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/zDSjGvywwyWUqnMIpYYwFDyA7Az.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3nJL65FgsUpmBEIMXc0kt0h5uay.jpg",
-      "description": "Serie documental que narra el éxito, el activismo público y la trágica muerte de la querida estrella de «Friends» mediante testimonios de sus seres cercanos."
+      "logo": "https://image.tmdb.org/t/p/w500/zHtVdACVp0Skq17w1lU9BSJ7rhO.png",
+      "description": "Serie documental que narra el éxito, el activismo público y la trágica muerte de la querida estrella de «Friends» mediante testimonios de sus seres cercanos.",
+      "genres": [
+        "Documental"
+      ],
+      "runtime": "60 min",
+      "rating": 7.3,
+      "age_rating": "C"
     },
     {
       "id": "tt42220724",
@@ -354,7 +547,13 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/neEKHIaWcyhwuvv0HXF5Ig6RmXH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tJSM9kwCWHXgoYbrfmJ2vwiizWq.jpg",
-      "description": "Un grupo de jóvenes intentan sacar adelante una pizzería mientras lidian con la escuela y la autoridad. Basada en la popular miniserie web."
+      "logo": "https://image.tmdb.org/t/p/w500/4ixXavDLqHfiVDn26thx1SWhQl2.png",
+      "description": "Un grupo de jóvenes intentan sacar adelante una pizzería mientras lidian con la escuela y la autoridad. Basada en la popular miniserie web.",
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 7.2,
+      "age_rating": "12"
     },
     {
       "id": "tt36119015",
@@ -363,7 +562,12 @@
       "year": 2026,
       "tmdb_id": 338641,
       "poster": "https://image.tmdb.org/t/p/w500/cWo02FdwkVsFhEoZtNUZZa7tahd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5w6OmEcNId5xtwbn8LJ4g25nEry.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/5w6OmEcNId5xtwbn8LJ4g25nEry.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kNV6Wkljsc9Uovz18hVwkdV167N.png",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 5.3
     },
     {
       "id": "tt39469996",
@@ -372,7 +576,13 @@
       "year": 2026,
       "tmdb_id": 322267,
       "poster": "https://image.tmdb.org/t/p/w500/9ZAPU2IRSdI9xdVb42z2F1momJc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n0RJ41WxoROYkKOdJP0NU1hEktJ.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/n0RJ41WxoROYkKOdJP0NU1hEktJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hwMZ5PR4PLnm2pjpQs5SZLKs0fJ.png",
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 5.6,
+      "age_rating": "TV-PG"
     },
     {
       "id": "tt39980704",
@@ -381,7 +591,15 @@
       "year": 2026,
       "tmdb_id": 314360,
       "poster": "https://image.tmdb.org/t/p/w500/kp8xgZ8SrikHQrPn2lC3hb50KD5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mibBJAotkuVoH4vaNrHl8dfvQ5L.png",
+      "genres": [
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Misterio"
+      ],
+      "rating": 6.8,
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt41266040",
@@ -390,7 +608,13 @@
       "year": 2026,
       "tmdb_id": 328674,
       "poster": "https://image.tmdb.org/t/p/w500/eAlM5vJwQs18crVjMyRt3jHmce9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4i43wR5Pabh99fQIs6oYwzjSGRp.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/4i43wR5Pabh99fQIs6oYwzjSGRp.jpg",
+      "genres": [
+        "Misterio",
+        "Crimen"
+      ],
+      "runtime": "42 min",
+      "rating": 3.4
     },
     {
       "id": "tt39387986",
@@ -402,7 +626,14 @@
         "Grande de España"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/76OXBz1TovntN6Ih9HRxWPvTGsL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fyuUkmbcTqH0NEgywaLlsYL720K.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/fyuUkmbcTqH0NEgywaLlsYL720K.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/qP7iVBkIrw0EccVCNEWo84PTM64.png",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "rating": 6.2,
+      "age_rating": "12"
     },
     {
       "id": "tt38337376",
@@ -416,7 +647,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/tJUjCIscL08cVW43kCJ3MKQd8u4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7ctEWkqGMkvo5GMtOejZndTL5Ta.jpg",
-      "description": "En esta comedia, Gen ―quien solía ser el actor más famoso de Japón― de repente cae en el olvido. Impulsado por la necesidad de reconocimiento, lucha por resurgir desde cero."
+      "logo": "https://image.tmdb.org/t/p/w500/fmFO0fvslUOZ9nAjxpdQqHfrLG.png",
+      "description": "En esta comedia, Gen ―quien solía ser el actor más famoso de Japón― de repente cae en el olvido. Impulsado por la necesidad de reconocimiento, lucha por resurgir desde cero.",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "rating": 7.8,
+      "age_rating": "12"
     },
     {
       "id": "tt35926686",
@@ -425,7 +663,14 @@
       "year": 2026,
       "tmdb_id": 334470,
       "poster": "https://image.tmdb.org/t/p/w500/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c5nYh3atmgiUCpvVnS28lYxDopL.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/c5nYh3atmgiUCpvVnS28lYxDopL.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/aFMyQvWsWmmLaMlf6b9RpYvSSRx.png",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "rating": 6.2,
+      "age_rating": "16"
     },
     {
       "id": "tt48356732",
@@ -434,7 +679,14 @@
       "year": 2026,
       "tmdb_id": 337609,
       "poster": "https://image.tmdb.org/t/p/w500/oW8Bz7jYpJ6Z7IktvXMym9hdgci.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u0ySQwafNWcUswOSeHU5dGOn8sf.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/u0ySQwafNWcUswOSeHU5dGOn8sf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6be27XnXM6yNk63W4C4NLkYZmrS.png",
+      "genres": [
+        "Documental",
+        "Crimen"
+      ],
+      "rating": 7.0,
+      "age_rating": "M18"
     },
     {
       "id": "tt21952924",
@@ -447,7 +699,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/xuZFtTtGfDcphMDur84Cr3EKcc6.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/roUD5m2nj6k88azMFsiqBae29cr.jpg",
-      "description": "Tras despertarse de un extraño accidente automovilístico, Sonny descubre que su madre ha sido sustituida por un impostor."
+      "logo": "https://image.tmdb.org/t/p/w500/4HAwYxni0ZiisQXmcQRRJITyhDK.png",
+      "description": "Tras despertarse de un extraño accidente automovilístico, Sonny descubre que su madre ha sido sustituida por un impostor.",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Misterio"
+      ],
+      "rating": 7.3,
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt45246384",
@@ -462,7 +722,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/I91Lf9144zcXXpTsKrEuGCq3nt.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg",
-      "description": "El heredero del Grupo Taekang, Yoon Yi-jun, es el sospechoso principal de un impactante asesinato. Para descubrir la verdad, Kang Jae-hee se hace pasar por hombre para ser el secretario de Yi-jun. Cuanto más cerca están de dar con la verdad, más se acercan Yi-jun y Jae-hee. ¿Podrán Jae-hee, que esconde su identidad, y "
+      "logo": "https://image.tmdb.org/t/p/w500/tXbtAby9cNNuGOtRXKRVQvoFQBD.png",
+      "description": "El heredero del Grupo Taekang, Yoon Yi-jun, es el sospechoso principal de un impactante asesinato. Para descubrir la verdad, Kang Jae-hee se hace pasar por hombre para ser el secretario de Yi-jun. Cuanto más cerca están de dar con la verdad, más se acercan Yi-jun y Jae-hee. ¿Podrán Jae-hee, que esconde su identidad, y ",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Crimen"
+      ],
+      "rating": 8.8,
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt37180305",
@@ -475,7 +743,13 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/2XVAJEE6FGUPei4yaFYnMR5TU09.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/geSUajSeWBu14vLk0NyuR1OnrX7.jpg",
-      "description": "Cuatro parejas. Un juego sexy. El primer amor de Anna volvió. En una reunión, el grupo decide jugar el juego de las llaves: deben elegir una y pasar la noche con el dueño de la llave. Sin compromisos. Sin sentimientos. ¿Es posible? Confianza, celos, deseos ocultos, momentos graciosos y sexo caliente. El juego desata má"
+      "logo": "https://image.tmdb.org/t/p/w500/4hKl9oWlyRVJ1FHmMQPULfTAqT4.png",
+      "description": "Cuatro parejas. Un juego sexy. El primer amor de Anna volvió. En una reunión, el grupo decide jugar el juego de las llaves: deben elegir una y pasar la noche con el dueño de la llave. Sin compromisos. Sin sentimientos. ¿Es posible? Confianza, celos, deseos ocultos, momentos graciosos y sexo caliente. El juego desata má",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.5,
+      "age_rating": "TV-MA"
     }
   ]
 }
