@@ -21,6 +21,9 @@
       "genres": [
         "Comedia"
       ],
+      "genres_en": [
+        "Comedy"
+      ],
       "runtime": "97 min",
       "rating": 7.2,
       "age_rating": "PG-13"
@@ -43,6 +46,10 @@
         "Comedia",
         "Familia"
       ],
+      "genres_en": [
+        "Comedy",
+        "Family"
+      ],
       "runtime": "98 min",
       "rating": 7.2,
       "age_rating": "PG"
@@ -63,6 +70,9 @@
       "description_en": "The original traditional one-hundred-percent red-blooded two-fisted all-American Christmas continues five years later with Ralphie, Randy, mom and the old man. This time Ralphie has his eyes fixed on a car. But trouble is sure to follow.",
       "genres": [
         "Comedia"
+      ],
+      "genres_en": [
+        "Comedy"
       ],
       "runtime": "85 min",
       "rating": 5.3,
@@ -85,9 +95,12 @@
         "Fantasía",
         "Familia"
       ],
+      "genres_en": [
+        "Fantasy",
+        "Family"
+      ],
       "runtime": "83 min",
-      "rating": 7.2,
-      "age_rating": "6"
+      "rating": 7.2
     },
     {
       "id": "tt1067106",
@@ -112,9 +125,16 @@
         "Fantasía",
         "Drama"
       ],
+      "genres_en": [
+        "Animation",
+        "Family",
+        "Fantasy",
+        "Drama"
+      ],
       "runtime": "96 min",
       "rating": 6.9,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt0038650",
@@ -138,9 +158,15 @@
         "Familia",
         "Fantasía"
       ],
+      "genres_en": [
+        "Drama",
+        "Family",
+        "Fantasy"
+      ],
       "runtime": "130 min",
       "rating": 8.3,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt0099785",
@@ -161,9 +187,14 @@
         "Comedia",
         "Familia"
       ],
+      "genres_en": [
+        "Comedy",
+        "Family"
+      ],
       "runtime": "103 min",
       "rating": 7.5,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt0104431",
@@ -186,9 +217,15 @@
         "Familia",
         "Aventura"
       ],
+      "genres_en": [
+        "Comedy",
+        "Family",
+        "Adventure"
+      ],
       "runtime": "121 min",
       "rating": 6.8,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt0059026",
@@ -210,9 +247,16 @@
         "Comedia",
         "Película de TV"
       ],
+      "genres_en": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "TV Movie"
+      ],
       "runtime": "25 min",
       "rating": 7.7,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "NR"
     },
     {
       "id": "tt0319343",
@@ -233,6 +277,11 @@
         "Comedia",
         "Familia",
         "Fantasía"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family",
+        "Fantasy"
       ],
       "runtime": "97 min",
       "rating": 6.7,
@@ -261,9 +310,15 @@
         "Familia",
         "Fantasía"
       ],
+      "genres_en": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
       "runtime": "85 min",
       "rating": 6.9,
-      "age_rating": "A"
+      "age_rating": "PG"
     },
     {
       "id": "tt0170016",
@@ -286,9 +341,15 @@
         "Comedia",
         "Fantasía"
       ],
+      "genres_en": [
+        "Family",
+        "Comedy",
+        "Fantasy"
+      ],
       "runtime": "104 min",
       "rating": 6.8,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt0058536",
@@ -309,6 +370,12 @@
         "Familia",
         "Aventura",
         "Fantasía"
+      ],
+      "genres_en": [
+        "Animation",
+        "Family",
+        "Adventure",
+        "Fantasy"
       ],
       "runtime": "47 min",
       "rating": 7.4,
@@ -336,9 +403,15 @@
         "Comedia",
         "Familia"
       ],
+      "genres_en": [
+        "Fantasy",
+        "Drama",
+        "Comedy",
+        "Family"
+      ],
       "runtime": "97 min",
       "rating": 6.5,
-      "age_rating": "APTA"
+      "age_rating": "PG"
     },
     {
       "id": "tt0096061",
@@ -359,9 +432,14 @@
         "Comedia",
         "Drama"
       ],
+      "genres_en": [
+        "Fantasy",
+        "Comedy",
+        "Drama"
+      ],
       "runtime": "101 min",
       "rating": 6.8,
-      "age_rating": "A"
+      "age_rating": "PG-13"
     },
     {
       "id": "tt0095016",
@@ -383,9 +461,14 @@
         "Acción",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller"
+      ],
       "runtime": "132 min",
       "rating": 7.8,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0064349",
@@ -404,6 +487,11 @@
         "Familia",
         "Animación",
         "Película de TV"
+      ],
+      "genres_en": [
+        "Family",
+        "Animation",
+        "TV Movie"
       ],
       "runtime": "25 min",
       "rating": 6.9,
@@ -427,6 +515,11 @@
       "genres": [
         "Comedia",
         "Música",
+        "Romance"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Music",
         "Romance"
       ],
       "runtime": "120 min",
@@ -454,9 +547,15 @@
         "Animación",
         "Familia"
       ],
+      "genres_en": [
+        "Fantasy",
+        "Animation",
+        "Family"
+      ],
       "runtime": "79 min",
       "rating": 7.9,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt0338348",
@@ -480,9 +579,16 @@
         "Familia",
         "Fantasía"
       ],
+      "genres_en": [
+        "Adventure",
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
       "runtime": "97 min",
       "rating": 6.7,
-      "age_rating": "AA"
+      "age_rating": "AA",
+      "age_rating_us": "G"
     },
     {
       "id": "tt0104940",
@@ -506,9 +612,15 @@
         "Familia",
         "Fantasía"
       ],
+      "genres_en": [
+        "Music",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
       "runtime": "86 min",
       "rating": 7.5,
-      "age_rating": "APTA"
+      "age_rating": "G"
     },
     {
       "id": "tt0066327",
@@ -529,6 +641,12 @@
         "Familia",
         "Fantasía",
         "Película de TV"
+      ],
+      "genres_en": [
+        "Animation",
+        "Family",
+        "Fantasy",
+        "TV Movie"
       ],
       "runtime": "51 min",
       "rating": 7.2,
@@ -554,9 +672,15 @@
         "Terror",
         "Comedia"
       ],
+      "genres_en": [
+        "Fantasy",
+        "Horror",
+        "Comedy"
+      ],
       "runtime": "106 min",
       "rating": 7.1,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt0116705",
@@ -578,9 +702,14 @@
         "Aventura",
         "Comedia"
       ],
+      "genres_en": [
+        "Family",
+        "Adventure",
+        "Comedy"
+      ],
       "runtime": "94 min",
       "rating": 6.1,
-      "age_rating": "A"
+      "age_rating": "PG"
     },
     {
       "id": "tt0085936",
@@ -601,6 +730,10 @@
       "genres": [
         "Familia",
         "Animación"
+      ],
+      "genres_en": [
+        "Family",
+        "Animation"
       ],
       "runtime": "24 min",
       "rating": 7.7,
@@ -625,6 +758,11 @@
         "Drama",
         "Comedia",
         "Crimen"
+      ],
+      "genres_en": [
+        "Drama",
+        "Comedy",
+        "Crime"
       ],
       "runtime": "92 min",
       "rating": 6.6,
@@ -651,6 +789,11 @@
         "Comedia",
         "Familia"
       ],
+      "genres_en": [
+        "Fantasy",
+        "Comedy",
+        "Family"
+      ],
       "runtime": "105 min",
       "rating": 6.0,
       "age_rating": "G"
@@ -675,9 +818,15 @@
         "Drama",
         "Familia"
       ],
+      "genres_en": [
+        "Fantasy",
+        "Drama",
+        "Family"
+      ],
       "runtime": "114 min",
       "rating": 6.8,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt0087056",
@@ -699,6 +848,12 @@
         "Fantasía",
         "Película de TV",
         "Familia"
+      ],
+      "genres_en": [
+        "Drama",
+        "Fantasy",
+        "TV Movie",
+        "Family"
       ],
       "runtime": "101 min",
       "rating": 7.5,
@@ -724,9 +879,14 @@
         "Romance",
         "Drama"
       ],
+      "genres_en": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
       "runtime": "135 min",
       "rating": 7.1,
-      "age_rating": "A"
+      "age_rating": "R"
     },
     {
       "id": "tt0034862",
@@ -745,6 +905,11 @@
       "description_en": "Lovely Linda Mason has crooner Jim Hardy head over heels, but suave stepper Ted Hanover wants her for his new dance partner after fickle Lila Dixon gives him the brush. Jim's supper club, Holiday Inn, is the setting for the chase by Hanover and his manager.",
       "genres": [
         "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "genres_en": [
+        "Comedy",
         "Drama",
         "Romance"
       ],
@@ -770,6 +935,11 @@
         "Familia",
         "Fantasía"
       ],
+      "genres_en": [
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
       "runtime": "8 min",
       "rating": 6.1
     },
@@ -792,6 +962,12 @@
         "Drama",
         "Familia",
         "Película de TV"
+      ],
+      "genres_en": [
+        "Animation",
+        "Drama",
+        "Family",
+        "TV Movie"
       ],
       "runtime": "25 min",
       "rating": 6.6,
@@ -819,6 +995,12 @@
         "Película de TV",
         "Fantasía"
       ],
+      "genres_en": [
+        "Animation",
+        "Family",
+        "TV Movie",
+        "Fantasy"
+      ],
       "runtime": "51 min",
       "rating": 7.2,
       "age_rating": "G"
@@ -844,9 +1026,14 @@
         "Drama",
         "Romance"
       ],
+      "genres_en": [
+        "Fantasy",
+        "Drama",
+        "Romance"
+      ],
       "runtime": "105 min",
       "rating": 7.7,
-      "age_rating": "7"
+      "age_rating": "PG-13"
     },
     {
       "id": "tt0099423",
@@ -869,9 +1056,14 @@
         "Acción",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller"
+      ],
       "runtime": "124 min",
       "rating": 7.0,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0141109",
@@ -893,6 +1085,12 @@
         "Familia",
         "Drama",
         "Fantasía"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Family",
+        "Drama",
+        "Fantasy"
       ],
       "runtime": "96 min",
       "rating": 6.0,
@@ -918,9 +1116,15 @@
         "Suspense",
         "Crimen"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
       "runtime": "110 min",
       "rating": 7.3,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0762121",
@@ -939,6 +1143,9 @@
       "description": "Historia de una joven llamada María y del designio divino que cambió para siempre su vida y la historia de la humanidad. Relata su vida en Nazaret, su compromiso con su esposo José, la visita del Ángel Gabriel, un embarazo milagroso y el arduo camino al que ella y José tuvieron que hacer frente desde Nazaret hasta Belé",
       "description_en": "Mary and Joseph make the hard journey to Bethlehem for a blessed event in this retelling of the Nativity story. This meticulously researched and visually lush adaptation of the biblical tale follows the pair on their arduous path to their arrival in a small village, where they find shelter in a quiet manger and Jesus i",
       "genres": [
+        "Drama"
+      ],
+      "genres_en": [
         "Drama"
       ],
       "runtime": "101 min",
@@ -964,6 +1171,11 @@
         "Drama",
         "Fantasía",
         "Familia"
+      ],
+      "genres_en": [
+        "Drama",
+        "Fantasy",
+        "Family"
       ],
       "runtime": "69 min",
       "rating": 7.0,
