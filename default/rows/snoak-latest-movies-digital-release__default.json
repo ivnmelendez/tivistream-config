@@ -12,9 +12,11 @@
       "genres": [
         "Comedia"
       ],
+      "genres_en": [
+        "Comedy"
+      ],
       "runtime": "96 min",
-      "rating": 4.3,
-      "age_rating": "12"
+      "rating": 4.3
     },
     {
       "id": "tt27419420",
@@ -31,9 +33,14 @@
         "Acción",
         "Fantasía"
       ],
+      "genres_en": [
+        "Action",
+        "Fantasy"
+      ],
       "runtime": "120 min",
       "rating": 6.4,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt36413910",
@@ -53,6 +60,10 @@
       "description_en": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
       "genres": [
         "Bélica",
+        "Drama"
+      ],
+      "genres_en": [
+        "War",
         "Drama"
       ],
       "runtime": "129 min",
@@ -78,9 +89,14 @@
         "Fantasía",
         "Comedia"
       ],
+      "genres_en": [
+        "Romance",
+        "Fantasy",
+        "Comedy"
+      ],
       "runtime": "105 min",
       "rating": 7.5,
-      "age_rating": "16"
+      "age_rating": "R"
     },
     {
       "id": "tt32213169",
@@ -100,9 +116,13 @@
       "genres": [
         "Drama"
       ],
+      "genres_en": [
+        "Drama"
+      ],
       "runtime": "107 min",
       "rating": 8.0,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt37510326",
@@ -125,9 +145,14 @@
         "Drama",
         "Suspense"
       ],
+      "genres_en": [
+        "Drama",
+        "Thriller"
+      ],
       "runtime": "113 min",
       "rating": 6.9,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "R"
     },
     {
       "id": "tt35410859",
@@ -145,9 +170,13 @@
       "genres": [
         "Drama"
       ],
+      "genres_en": [
+        "Drama"
+      ],
       "runtime": "146 min",
       "rating": 7.2,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt9213874",
@@ -166,6 +195,10 @@
       "genres": [
         "Terror",
         "Suspense"
+      ],
+      "genres_en": [
+        "Horror",
+        "Thriller"
       ],
       "runtime": "97 min",
       "rating": 7.1,
@@ -191,6 +224,10 @@
         "Romance",
         "Comedia"
       ],
+      "genres_en": [
+        "Romance",
+        "Comedy"
+      ],
       "runtime": "110 min",
       "rating": 6.1,
       "age_rating": "PG-13"
@@ -215,9 +252,13 @@
         "Romance",
         "Suspense"
       ],
+      "genres_en": [
+        "Drama",
+        "Romance",
+        "Thriller"
+      ],
       "runtime": "108 min",
-      "rating": 7.1,
-      "age_rating": "14"
+      "rating": 7.1
     },
     {
       "id": "tt14413964",
@@ -240,9 +281,15 @@
         "Comedia",
         "Aventura"
       ],
+      "genres_en": [
+        "Animation",
+        "Family",
+        "Comedy",
+        "Adventure"
+      ],
       "runtime": "107 min",
       "rating": 7.2,
-      "age_rating": "7"
+      "age_rating": "PG"
     },
     {
       "id": "tt38258118",
@@ -258,6 +305,11 @@
         "Acción",
         "Suspense",
         "Crimen"
+      ],
+      "genres_en": [
+        "Action",
+        "Thriller",
+        "Crime"
       ],
       "runtime": "91 min",
       "rating": 6.2
@@ -278,9 +330,11 @@
       "genres": [
         "Drama"
       ],
+      "genres_en": [
+        "Drama"
+      ],
       "runtime": "114 min",
-      "rating": 6.9,
-      "age_rating": "19"
+      "rating": 6.9
     },
     {
       "id": "tt24818230",
@@ -297,6 +351,11 @@
         "Drama",
         "Historia",
         "Comedia"
+      ],
+      "genres_en": [
+        "Drama",
+        "History",
+        "Comedy"
       ],
       "runtime": "112 min",
       "rating": 6.5,
@@ -320,9 +379,13 @@
         "Drama",
         "Suspense"
       ],
+      "genres_en": [
+        "Drama",
+        "Thriller"
+      ],
       "runtime": "115 min",
       "rating": 6.8,
-      "age_rating": "16"
+      "age_rating": "R"
     },
     {
       "id": "tt6611324",
@@ -342,6 +405,10 @@
       "genres": [
         "Romance",
         "Comedia"
+      ],
+      "genres_en": [
+        "Romance",
+        "Comedy"
       ],
       "runtime": "109 min",
       "rating": 6.8,
@@ -367,6 +434,11 @@
         "Drama",
         "Crimen"
       ],
+      "genres_en": [
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
       "runtime": "106 min",
       "rating": 7.2,
       "age_rating": "R"
@@ -385,6 +457,9 @@
       "logo": "https://image.tmdb.org/t/p/w500/veW9f6aVLLBmdKu5rndxBpLY8gd.png",
       "description_en": "Herbert Heller keeps his experience as a teenage boy surviving in Auschwitz hidden from his family. Until he meets Abby, a young teenager whose own brush with pain and death inspires him to open up as well, leading the two of them to exchange their stories as a meaningful and healing friendship is born.",
       "genres": [
+        "Drama"
+      ],
+      "genres_en": [
         "Drama"
       ],
       "runtime": "102 min",
@@ -409,6 +484,10 @@
         "Acción",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller"
+      ],
       "runtime": "99 min",
       "rating": 5.2,
       "age_rating": "R"
@@ -428,6 +507,9 @@
       "description_en": "Desperate to reconnect with his distant son, a father secretly takes him to the chaos of Rolling Loud, only to plunge into a wild, frantic search across the massive hip-hop festival when the 13-year-old vanishes into the crowd.",
       "genres": [
         "Comedia"
+      ],
+      "genres_en": [
+        "Comedy"
       ],
       "runtime": "99 min",
       "rating": 8.0,
@@ -454,9 +536,15 @@
         "Acción",
         "Fantasía"
       ],
+      "genres_en": [
+        "Adventure",
+        "Action",
+        "Fantasy"
+      ],
       "runtime": "173 min",
       "rating": 8.0,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "R"
     },
     {
       "id": "tt29870331",
@@ -471,6 +559,10 @@
       "genres": [
         "Terror",
         "Suspense"
+      ],
+      "genres_en": [
+        "Horror",
+        "Thriller"
       ],
       "runtime": "91 min",
       "rating": 5.8,
@@ -489,9 +581,11 @@
       "genres": [
         "Bélica"
       ],
+      "genres_en": [
+        "War"
+      ],
       "runtime": "89 min",
-      "rating": 6.4,
-      "age_rating": "15"
+      "rating": 6.4
     },
     {
       "id": "tt36842933",
@@ -509,9 +603,12 @@
         "Comedia",
         "Drama"
       ],
+      "genres_en": [
+        "Comedy",
+        "Drama"
+      ],
       "runtime": "119 min",
-      "rating": 7.3,
-      "age_rating": "ATP"
+      "rating": 7.3
     },
     {
       "id": "tt37495239",
@@ -530,9 +627,12 @@
         "Aventura",
         "Familia"
       ],
+      "genres_en": [
+        "Adventure",
+        "Family"
+      ],
       "runtime": "92 min",
-      "rating": 7.3,
-      "age_rating": "6"
+      "rating": 7.3
     },
     {
       "id": "tt34798706",
@@ -549,9 +649,13 @@
         "Drama",
         "Romance"
       ],
+      "genres_en": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
       "runtime": "94 min",
-      "rating": 6.7,
-      "age_rating": "15"
+      "rating": 6.7
     },
     {
       "id": "tt38213251",
@@ -570,6 +674,10 @@
       "genres": [
         "Suspense",
         "Misterio"
+      ],
+      "genres_en": [
+        "Thriller",
+        "Mystery"
       ],
       "runtime": "114 min",
       "rating": 6.2,
@@ -595,9 +703,14 @@
         "Drama",
         "Historia"
       ],
+      "genres_en": [
+        "Drama",
+        "History"
+      ],
       "runtime": "127 min",
       "rating": 6.8,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt37675123",
@@ -614,6 +727,11 @@
         "Ciencia ficción",
         "Aventura",
         "Comedia"
+      ],
+      "genres_en": [
+        "Science Fiction",
+        "Adventure",
+        "Comedy"
       ],
       "runtime": "107 min",
       "rating": 6.3,
@@ -635,9 +753,12 @@
         "Acción",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller"
+      ],
       "runtime": "96 min",
-      "rating": 7.2,
-      "age_rating": "15"
+      "rating": 7.2
     },
     {
       "id": "tt39313557",
@@ -659,9 +780,14 @@
         "Romance",
         "Comedia"
       ],
+      "genres_en": [
+        "Romance",
+        "Comedy"
+      ],
       "runtime": "103 min",
       "rating": 6.6,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt38420997",
@@ -683,6 +809,11 @@
         "Familia",
         "Drama"
       ],
+      "genres_en": [
+        "Music",
+        "Family",
+        "Drama"
+      ],
       "runtime": "103 min",
       "rating": 6.9,
       "age_rating": "PG"
@@ -698,6 +829,9 @@
       "logo": "https://image.tmdb.org/t/p/w500/zcTwep9Y5MvJmN9N6EmnZ5DxmrV.png",
       "description_en": "In 1938, in Stalin's Moscow, a disillusioned professor, Alexei, faces brutal interrogation by his former student, Vladimir, in Lubyanka Prison. Refusing to confess, he confronts his past sins and finds redemption through faith, sacrificing himself to save others in a haunting tale of morality and resistance.",
       "genres": [
+        "Drama"
+      ],
+      "genres_en": [
         "Drama"
       ],
       "runtime": "132 min",
@@ -723,9 +857,14 @@
         "Aventura",
         "Suspense"
       ],
+      "genres_en": [
+        "Adventure",
+        "Thriller"
+      ],
       "runtime": "101 min",
       "rating": 7.9,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt36586020",
@@ -747,9 +886,13 @@
       "genres": [
         "Terror"
       ],
+      "genres_en": [
+        "Horror"
+      ],
       "runtime": "93 min",
       "rating": 6.6,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "R"
     },
     {
       "id": "tt32329539",
@@ -765,6 +908,10 @@
       "genres": [
         "Terror",
         "Suspense"
+      ],
+      "genres_en": [
+        "Horror",
+        "Thriller"
       ],
       "runtime": "80 min",
       "rating": 6.1,
@@ -790,6 +937,10 @@
         "Suspense",
         "Drama"
       ],
+      "genres_en": [
+        "Thriller",
+        "Drama"
+      ],
       "runtime": "121 min",
       "rating": 6.6,
       "age_rating": "R"
@@ -811,6 +962,10 @@
       "genres": [
         "Drama",
         "Comedia"
+      ],
+      "genres_en": [
+        "Drama",
+        "Comedy"
       ],
       "runtime": "103 min",
       "rating": 7.0,
@@ -834,9 +989,13 @@
         "Historia",
         "Misterio"
       ],
+      "genres_en": [
+        "Drama",
+        "History",
+        "Mystery"
+      ],
       "runtime": "147 min",
-      "rating": 7.5,
-      "age_rating": "14"
+      "rating": 7.5
     },
     {
       "id": "tt39400541",
@@ -858,6 +1017,11 @@
         "Romance",
         "Drama",
         "Comedia"
+      ],
+      "genres_en": [
+        "Romance",
+        "Drama",
+        "Comedy"
       ],
       "runtime": "109 min",
       "rating": 7.1,
