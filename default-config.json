@@ -3,20 +3,20 @@
   "tabs": {
     "home": [
       {
-        "file": "default/rows/snoak-latest-movies-digital-release__default.json",
         "limit": 40,
         "list": "snoak/latest-movies-digital-release",
         "sort": "default",
         "title": "Últimas Películas en Streaming",
-        "titleEn": "Latest Movies"
+        "titleEn": "Latest Movies",
+        "file": "default/rows/snoak-latest-movies-digital-release__default.json"
       },
       {
-        "file": "default/rows/snoak-latest-tv-shows__default.json",
         "limit": 40,
         "list": "snoak/latest-tv-shows",
         "sort": "default",
         "title": "Últimas Series",
-        "titleEn": "Latest TV Shows"
+        "titleEn": "Latest TV Shows",
+        "file": "default/rows/snoak-latest-tv-shows__default.json"
       },
       {
         "file": "default/rows/snoak-trending-movies__default.json",
