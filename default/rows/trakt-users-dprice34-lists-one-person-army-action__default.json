@@ -21,9 +21,14 @@
         "Drama",
         "Acción"
       ],
+      "genres_en": [
+        "Crime",
+        "Drama",
+        "Action"
+      ],
       "runtime": "93 min",
       "rating": 6.9,
-      "age_rating": "18"
+      "age_rating": "R"
     },
     {
       "id": "tt0105690",
@@ -45,9 +50,14 @@
         "Acción",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller"
+      ],
       "runtime": "120 min",
       "rating": 6.3,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0114576",
@@ -69,6 +79,12 @@
         "Drama",
         "Suspense",
         "Crimen"
+      ],
+      "genres_en": [
+        "Action",
+        "Drama",
+        "Thriller",
+        "Crime"
       ],
       "runtime": "110 min",
       "rating": 6.0,
@@ -97,9 +113,14 @@
         "Suspense",
         "Crimen"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
       "runtime": "101 min",
       "rating": 7.4,
-      "age_rating": "18"
+      "age_rating": "R"
     },
     {
       "id": "tt2140479",
@@ -121,9 +142,15 @@
         "Suspense",
         "Drama"
       ],
+      "genres_en": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
       "runtime": "128 min",
       "rating": 7.1,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt7456310",
@@ -145,9 +172,15 @@
         "Aventura",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
       "runtime": "119 min",
       "rating": 6.7,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0437086",
@@ -171,9 +204,15 @@
         "Ciencia ficción",
         "Aventura"
       ],
+      "genres_en": [
+        "Action",
+        "Science Fiction",
+        "Adventure"
+      ],
       "runtime": "122 min",
       "rating": 7.3,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt2094766",
@@ -195,9 +234,14 @@
         "Aventura",
         "Ciencia ficción"
       ],
+      "genres_en": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
       "runtime": "115 min",
       "rating": 5.4,
-      "age_rating": "12"
+      "age_rating": "PG-13"
     },
     {
       "id": "tt2406566",
@@ -219,9 +263,14 @@
         "Acción",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller"
+      ],
       "runtime": "115 min",
       "rating": 6.4,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt8784956",
@@ -242,9 +291,14 @@
         "Suspense",
         "Crimen"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
       "runtime": "96 min",
       "rating": 5.8,
-      "age_rating": "16"
+      "age_rating": "R"
     },
     {
       "id": "tt3647498",
@@ -263,6 +317,11 @@
       "genres": [
         "Acción",
         "Suspense",
+        "Drama"
+      ],
+      "genres_en": [
+        "Action",
+        "Thriller",
         "Drama"
       ],
       "runtime": "88 min",
@@ -289,9 +348,15 @@
         "Suspense",
         "Acción"
       ],
+      "genres_en": [
+        "Crime",
+        "Thriller",
+        "Action"
+      ],
       "runtime": "111 min",
       "rating": 6.6,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt1657507",
@@ -314,9 +379,16 @@
         "Crimen",
         "Drama"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller",
+        "Crime",
+        "Drama"
+      ],
       "runtime": "111 min",
       "rating": 6.7,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt0804461",
@@ -338,6 +410,12 @@
         "Crimen",
         "Drama",
         "Suspense"
+      ],
+      "genres_en": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Thriller"
       ],
       "runtime": "105 min",
       "rating": 6.8,
@@ -361,9 +439,14 @@
         "Acción",
         "Ciencia ficción"
       ],
+      "genres_en": [
+        "Action",
+        "Science Fiction"
+      ],
       "runtime": "96 min",
       "rating": 6.9,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt8936646",
@@ -385,9 +468,14 @@
         "Acción",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller"
+      ],
       "runtime": "116 min",
       "rating": 7.3,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt12263384",
@@ -410,9 +498,15 @@
         "Suspense",
         "Crimen"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
       "runtime": "123 min",
       "rating": 7.4,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt1433108",
@@ -435,6 +529,12 @@
         "Acción",
         "Suspense"
       ],
+      "genres_en": [
+        "Crime",
+        "Drama",
+        "Action",
+        "Thriller"
+      ],
       "runtime": "98 min",
       "rating": 6.4,
       "age_rating": "R"
@@ -455,9 +555,14 @@
         "Suspense",
         "Aventura"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller",
+        "Adventure"
+      ],
       "runtime": "111 min",
       "rating": 6.6,
-      "age_rating": "12"
+      "age_rating": "PG-13"
     },
     {
       "id": "tt1506999",
@@ -482,9 +587,15 @@
         "Drama",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
       "runtime": "93 min",
       "rating": 5.7,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt3393786",
@@ -508,9 +619,14 @@
         "Suspense",
         "Crimen"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
       "runtime": "118 min",
       "rating": 6.0,
-      "age_rating": "12"
+      "age_rating": "PG-13"
     },
     {
       "id": "tt7737528",
@@ -527,9 +643,13 @@
         "Acción",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller"
+      ],
       "runtime": "106 min",
       "rating": 6.6,
-      "age_rating": "16"
+      "age_rating": "R"
     },
     {
       "id": "tt0266697",
@@ -551,9 +671,14 @@
         "Acción",
         "Crimen"
       ],
+      "genres_en": [
+        "Action",
+        "Crime"
+      ],
       "runtime": "111 min",
       "rating": 8.0,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0378194",
@@ -577,9 +702,15 @@
         "Crimen",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
       "runtime": "136 min",
       "rating": 7.9,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt2872732",
@@ -597,9 +728,14 @@
         "Acción",
         "Ciencia ficción"
       ],
+      "genres_en": [
+        "Action",
+        "Science Fiction"
+      ],
       "runtime": "90 min",
       "rating": 6.5,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt1186367",
@@ -622,9 +758,15 @@
         "Aventura",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
       "runtime": "99 min",
       "rating": 6.8,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt7888964",
@@ -646,9 +788,14 @@
         "Acción",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller"
+      ],
       "runtime": "92 min",
       "rating": 7.8,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt28996126",
@@ -670,9 +817,15 @@
         "Suspense",
         "Crimen"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller",
+        "Crime"
+      ],
       "runtime": "89 min",
       "rating": 6.9,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt29603959",
@@ -694,9 +847,15 @@
         "Comedia",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Comedy",
+        "Thriller"
+      ],
       "runtime": "110 min",
       "rating": 6.7,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt6850820",
@@ -717,9 +876,14 @@
         "Acción",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller"
+      ],
       "runtime": "102 min",
       "rating": 6.7,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt34471850",
@@ -740,9 +904,13 @@
         "Acción",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller"
+      ],
       "runtime": "90 min",
       "rating": 8.4,
-      "age_rating": "16"
+      "age_rating": "R"
     },
     {
       "id": "tt0944835",
@@ -764,9 +932,14 @@
         "Misterio",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Mystery",
+        "Thriller"
+      ],
       "runtime": "100 min",
       "rating": 6.4,
-      "age_rating": "12"
+      "age_rating": "PG-13"
     },
     {
       "id": "tt0822854",
@@ -788,6 +961,11 @@
         "Drama",
         "Acción",
         "Suspense"
+      ],
+      "genres_en": [
+        "Drama",
+        "Action",
+        "Thriller"
       ],
       "runtime": "124 min",
       "rating": 7.1,
@@ -811,9 +989,15 @@
         "Crimen",
         "Drama"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller",
+        "Crime",
+        "Drama"
+      ],
       "runtime": "104 min",
       "rating": 6.4,
-      "age_rating": "18"
+      "age_rating": "R"
     },
     {
       "id": "tt35856037",
@@ -832,6 +1016,12 @@
         "Acción",
         "Crimen",
         "Suspense"
+      ],
+      "genres_en": [
+        "Drama",
+        "Action",
+        "Crime",
+        "Thriller"
       ],
       "runtime": "112 min",
       "rating": 6.6,
@@ -857,9 +1047,15 @@
         "Suspense",
         "Ciencia ficción"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller",
+        "Science Fiction"
+      ],
       "runtime": "136 min",
       "rating": 6.7,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt31728330",
@@ -881,9 +1077,15 @@
         "Comedia",
         "Terror"
       ],
+      "genres_en": [
+        "Action",
+        "Comedy",
+        "Horror"
+      ],
       "runtime": "94 min",
       "rating": 6.9,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0118571",
@@ -904,9 +1106,13 @@
         "Acción",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller"
+      ],
       "runtime": "125 min",
       "rating": 6.5,
-      "age_rating": "18"
+      "age_rating": "R"
     },
     {
       "id": "tt14123284",
@@ -929,9 +1135,15 @@
         "Suspense",
         "Drama"
       ],
+      "genres_en": [
+        "Action",
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
       "runtime": "107 min",
       "rating": 6.4,
-      "age_rating": "16"
+      "age_rating": "R"
     },
     {
       "id": "tt1649418",
@@ -952,9 +1164,13 @@
         "Acción",
         "Suspense"
       ],
+      "genres_en": [
+        "Action",
+        "Thriller"
+      ],
       "runtime": "128 min",
       "rating": 6.9,
-      "age_rating": "16"
+      "age_rating": "PG-13"
     }
   ]
 }
