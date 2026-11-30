@@ -13,8 +13,36 @@
         "The Lord of the Rings - The Rings of Power"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/suvlZfDAoq5vfVUrfb468KJhFlL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/i1phX1JpaqSnHBBGta6LBFYVCZq.jpg",
-      "description": "Comenzando en un tiempo relativamente pacífico, acompañamos a un grupo de personajes mientras enfrentan el resurgimiento del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta el majestuoso bosque de Lindon, la imponente isla de Númenor y los rincones más lejanos del mapa, estos "
+      "background": "https://image.tmdb.org/t/p/w1280/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/bFb2je479dZpxYMFwxX44c0hliD.png",
+      "description": "Comenzando en un tiempo relativamente pacífico, acompañamos a un grupo de personajes mientras enfrentan el resurgimiento del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta el majestuoso bosque de Lindon, la imponente isla de Númenor y los rincones más lejanos del mapa, estos ",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "rating": 7.2,
+      "age_rating": "B"
+    },
+    {
+      "id": "tt33043892",
+      "type": "series",
+      "title": "Dexter: Resurrection",
+      "year": 2025,
+      "tmdb_id": 259909,
+      "alt_titles": [
+        "Dexter: Resurrección"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/t6XuW8n3wM8coN5QLvIbLx1Ayl7.png",
+      "description": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "rating": 8.5,
+      "age_rating": "C"
     },
     {
       "id": "tt16358384",
@@ -26,21 +54,33 @@
         "The Tulsa King"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/yzRnj5GMZEjiW9xTGkz8cVNyzH9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mNHRGO1gFpR2CYZdANe72kcKq7G.jpg",
-      "description": "Después de cumplir 25 años en prisión, Dwight Manfredi es exiliado por su jefe de la mafia para establecer una tienda en Oklahoma. Entonces, Dwight construye lentamente un nuevo imperio criminal en Tulsa."
+      "background": "https://image.tmdb.org/t/p/w1280/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/gZ4nvRFjJZXswKlsD5zCFpHBXv4.png",
+      "description": "Después de cumplir 25 años en prisión, Dwight Manfredi es exiliado por su jefe de la mafia para establecer una tienda en Oklahoma. Entonces, Dwight construye lentamente un nuevo imperio criminal en Tulsa.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Comedia"
+      ],
+      "rating": 8.3,
+      "age_rating": "B-15"
     },
     {
-      "id": "tt33043892",
+      "id": "tt18224594",
       "type": "series",
-      "title": "Dexter: Resurrection",
-      "year": 2025,
-      "tmdb_id": 259909,
-      "alt_titles": [
-        "Dexter: Resurrección"
+      "title": "Blade Runner 2099",
+      "year": 2026,
+      "tmdb_id": 171802,
+      "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xrnSOdILRxW10kORaO0ynlEV4mm.png",
+      "description": "Cora, una fugitiva convertida en Blade Runner, se asocia con Olwen, una replicante moribunda, para cazar a un fugitivo en un Los Ángeles renacido. Juntos descubren una verdad que amenaza con destruir su frágil ciudad.",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/lZyvtYfG6RMJm3B6sjfJvcTVtFw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "description": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar."
+      "rating": 5.9,
+      "age_rating": "TV-14"
     },
     {
       "id": "tt12324366",
@@ -55,17 +95,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/skUMU2JH19gZCgM4384sgzMK4Vt.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-      "description": "Percy Jackson está en una peligrosa misión. Evadiendo monstruos y superando dioses, debe cruzar el país para devolver el rayo maestro de Zeus y evitar una guerra. Con la ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo llevará a responderse cómo encajar en un mundo en el que se siente fuera de"
-    },
-    {
-      "id": "tt18224594",
-      "type": "series",
-      "title": "Blade Runner 2099",
-      "year": 2026,
-      "tmdb_id": 171802,
-      "poster": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-      "description": "Cora, una fugitiva convertida en Blade Runner, se asocia con Olwen, una replicante moribunda, para cazar a un fugitivo en un Los Ángeles renacido. Juntos descubren una verdad que amenaza con destruir su frágil ciudad."
+      "logo": "https://image.tmdb.org/t/p/w500/j3mAw57sf2zI0RzBdcm2M9CEF1e.png",
+      "description": "Percy Jackson está en una peligrosa misión. Evadiendo monstruos y superando dioses, debe cruzar el país para devolver el rayo maestro de Zeus y evitar una guerra. Con la ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo llevará a responderse cómo encajar en un mundo en el que se siente fuera de",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Familia"
+      ],
+      "rating": 7.3,
+      "age_rating": "B"
     },
     {
       "id": "tt31510819",
@@ -79,7 +118,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/s7ye2BFq4HjGMi0dGkzGu5c2fyz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg",
-      "description": "El poder está en juego cuando dos familias criminales rivales se enfrentan y arriesgan sus imperios y sus vidas. En el fuego cruzado está Harry Da Souza, un astuto \"solucionador\" que sabe dónde están las lealtades cuando las fuerzas opuestas chocan."
+      "logo": "https://image.tmdb.org/t/p/w500/eEupFv8QIGVB7Z7a2QvECrlsvzu.png",
+      "description": "El poder está en juego cuando dos familias criminales rivales se enfrentan y arriesgan sus imperios y sus vidas. En el fuego cruzado está Harry Da Souza, un astuto \"solucionador\" que sabe dónde están las lealtades cuando las fuerzas opuestas chocan.",
+      "genres": [
+        "Crimen",
+        "Drama"
+      ],
+      "rating": 8.7,
+      "age_rating": "C"
     },
     {
       "id": "tt0121955",
@@ -92,7 +138,36 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg",
-      "description": "Cuatro niños (Stan, Kyle, Cartman y Kenny) irreverentes de primaria viven grandes y surrealistas desventuras en la tranquila y disfuncional pueblo South Park, Colorado."
+      "logo": "https://image.tmdb.org/t/p/w500/bvxWAJR8Tc3UTMO2h0kP5uRFwDq.png",
+      "description": "Cuatro niños (Stan, Kyle, Cartman y Kenny) irreverentes de primaria viven grandes y surrealistas desventuras en la tranquila y disfuncional pueblo South Park, Colorado.",
+      "genres": [
+        "Comedia",
+        "Animación"
+      ],
+      "rating": 8.3,
+      "age_rating": "C"
+    },
+    {
+      "id": "tt7441658",
+      "type": "series",
+      "title": "Black Clover",
+      "year": 2017,
+      "tmdb_id": 73223,
+      "alt_titles": [
+        "ブラッククローバー"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/j9ZZ7WV5pwLLXbbebyGdMUxbqrc.png",
+      "description": "Asta y Yuno son dos huérfanos que fueron criados juntos desde su nacimiento en una iglesia en las afueras del Reino de Clover. En un mundo donde todos tienen poder mágico, Asta nació sin ningún tipo de poder. A diferencia de él, Yuno nació como un prodigio con inmenso poder mágico y gran talento para controlarlo. La hi",
+      "genres": [
+        "Animación",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "runtime": "24 min",
+      "rating": 8.5,
+      "age_rating": "B-15"
     },
     {
       "id": "tt26598805",
@@ -106,20 +181,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/iyZbDfI9fdHXT92H475wM0d6kRm.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/614k6C9doThoMe6GyH0nTnGgLXt.jpg",
-      "description": "Cuando una víctima del asesino serial Jurek Walter aparece viva, el detective Jonah Lynn corre contra el tiempo para encontrar a una persona desaparecida, mientras su protegida, Saga Bauer, se infiltra para obtener respuestas del asesino."
-    },
-    {
-      "id": "tt7441658",
-      "type": "series",
-      "title": "Black Clover",
-      "year": 2017,
-      "tmdb_id": 73223,
-      "alt_titles": [
-        "ブラッククローバー"
+      "logo": "https://image.tmdb.org/t/p/w500/dKJeL6j6DQJWNFs08mK92V0IPGs.png",
+      "description": "Cuando una víctima del asesino serial Jurek Walter aparece viva, el detective Jonah Lynn corre contra el tiempo para encontrar a una persona desaparecida, mientras su protegida, Saga Bauer, se infiltra para obtener respuestas del asesino.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/zObHoFAX6P7DirR2dybN3cVC1Ms.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
-      "description": "Asta y Yuno son dos huérfanos que fueron criados juntos desde su nacimiento en una iglesia en las afueras del Reino de Clover. En un mundo donde todos tienen poder mágico, Asta nació sin ningún tipo de poder. A diferencia de él, Yuno nació como un prodigio con inmenso poder mágico y gran talento para controlarlo. La hi"
+      "rating": 7.6,
+      "age_rating": "B-15"
     },
     {
       "id": "tt31038430",
@@ -132,17 +202,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/1HaPE9JjSjwQpXunsq5otOA8Hdj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
-      "description": "Sophie O'Neil se traslada al profundo este de Texas y sucumbe a los encantos de Margo, una socialité de la zona. Su vida pronto se ve consumida por la obsesión, la seducción y el asesinato"
-    },
-    {
-      "id": "tt6151526",
-      "type": "series",
-      "title": "The Rainmaker",
-      "year": 2025,
-      "tmdb_id": 256711,
-      "poster": "https://image.tmdb.org/t/p/w500/pvQt3LEajjXmpVZwrlypPcYY0yz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8ZJYKoCmRCdaMDArewEwg3Uy8Bg.jpg",
-      "description": "La trama sigue a Rudy Baylor, un joven y recién graduado abogado que se enfrenta a un poderoso bufete para destapar una conspiración de negligencia médica tras la misteriosa muerte del hijo de su clienta."
+      "logo": "https://image.tmdb.org/t/p/w500/eNFkobOHdFtMvRrCIeGnqzichVT.png",
+      "description": "Sophie O'Neil se traslada al profundo este de Texas y sucumbe a los encantos de Margo, una socialité de la zona. Su vida pronto se ve consumida por la obsesión, la seducción y el asesinato",
+      "genres": [
+        "Drama",
+        "Misterio"
+      ],
+      "rating": 6.9,
+      "age_rating": "16"
     },
     {
       "id": "tt8014982",
@@ -155,7 +222,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-      "description": "En la noche de Halloween, un equipo de baile femenino cae en la culpa católica, deseos impíos y visiones fantasmales luego de que una iniciación se va al diablo."
+      "logo": "https://image.tmdb.org/t/p/w500/nkiJKwDncYGcR5sfTKAmWXz2mGo.png",
+      "description": "En la noche de Halloween, un equipo de baile femenino cae en la culpa católica, deseos impíos y visiones fantasmales luego de que una iniciación se va al diablo.",
+      "genres": [
+        "Misterio",
+        "Drama"
+      ],
+      "rating": 8.0,
+      "age_rating": "C"
     },
     {
       "id": "tt23112594",
@@ -168,7 +242,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/oi9AqvVPEIjuQW3YmoFquoQKllj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
-      "description": "Una versión reiniciada de Visión se ha estado escondiendo de aquellos que pretenden usarlo como un arma. Mientras permanece oculto, consulta a las personalidades de IA integradas en su programación —incluyendo al infame Ultrón— para comprender su verdadero propósito."
+      "logo": "https://image.tmdb.org/t/p/w500/skoYQABun0gdw4VpN85ZbTIclmT.png",
+      "description": "Una versión reiniciada de Visión se ha estado escondiendo de aquellos que pretenden usarlo como un arma. Mientras permanece oculto, consulta a las personalidades de IA integradas en su programación —incluyendo al infame Ultrón— para comprender su verdadero propósito.",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "rating": 8.2,
+      "age_rating": "B"
     },
     {
       "id": "tt11041332",
@@ -178,7 +259,35 @@
       "tmdb_id": 117488,
       "poster": "https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-      "description": "Tras un accidente aéreo, un equipo de fútbol femenino se convierten en las (des)afortunadas supervivientes de una remota zona salvaje del norte, intentando vencer a la muerte. Pero años después, las sobrevivientes lidian el peso de sus terribles desiciones."
+      "logo": "https://image.tmdb.org/t/p/w500/rNTY34G4jfaT7YUiSRFw8vtSOjG.png",
+      "description": "Tras un accidente aéreo, un equipo de fútbol femenino se convierten en las (des)afortunadas supervivientes de una remota zona salvaje del norte, intentando vencer a la muerte. Pero años después, las sobrevivientes lidian el peso de sus terribles desiciones.",
+      "genres": [
+        "Drama",
+        "Misterio"
+      ],
+      "rating": 7.4,
+      "age_rating": "C"
+    },
+    {
+      "id": "tt6151526",
+      "type": "series",
+      "title": "The Rainmaker",
+      "year": 2025,
+      "tmdb_id": 256711,
+      "alt_titles": [
+        "Legítima Defensa"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/pvQt3LEajjXmpVZwrlypPcYY0yz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8ZJYKoCmRCdaMDArewEwg3Uy8Bg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/avur9Jx0zfV4X6aKBmmZQSLiQ6i.png",
+      "description": "La trama sigue a Rudy Baylor, un joven y recién graduado abogado que se enfrenta a un poderoso bufete para destapar una conspiración de negligencia médica tras la misteriosa muerte del hijo de su clienta.",
+      "genres": [
+        "Drama",
+        "Misterio"
+      ],
+      "runtime": "43 min",
+      "rating": 7.8,
+      "age_rating": "12"
     },
     {
       "id": "tt36984433",
@@ -192,7 +301,30 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/769W69oQiOQR4LiTjezF312GmcF.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mNIc5QqjBuXHeeyj6P4WSqTCBu9.jpg",
-      "description": "Tras el fracaso de una misión de alto perfil, Daniel \"Hondo\" Harrelson sale de su retiro forzoso para liderar una unidad experimental de SWAT de última oportunidad, compuesta por jóvenes reclutas impredecibles y sin experiencia. Hondo debe superar una brecha generacional, lidiar con personalidades contrapuestas y conve"
+      "logo": "https://image.tmdb.org/t/p/w500/y7jZZfVNlzunLlh7I0JOFyqukpR.png",
+      "description": "Tras el fracaso de una misión de alto perfil, Daniel \"Hondo\" Harrelson sale de su retiro forzoso para liderar una unidad experimental de SWAT de última oportunidad, compuesta por jóvenes reclutas impredecibles y sin experiencia. Hondo debe superar una brecha generacional, lidiar con personalidades contrapuestas y conve",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "rating": 6.2,
+      "age_rating": "TV-14"
+    },
+    {
+      "id": "tt36843594",
+      "type": "series",
+      "title": "DIG",
+      "year": 2026,
+      "tmdb_id": 290826,
+      "poster": "https://image.tmdb.org/t/p/w500/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/apHJDHRa0LMtZlcMvKK74InRMfc.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/voT8stLPjCtJxZzytBlhcNezE5J.png",
+      "description": "Sigue a cuatro mujeres que trabajan en una excavación arqueológica en Grecia. Cuando el equipo descubre un secreto enterrado hace mucho tiempo, con el potencial de reescribir la historia, se ven envueltas en una conspiración internacional de gran envergadura.",
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 6.0,
+      "age_rating": "TV-MA"
     },
     {
       "id": "tt18332852",
@@ -205,7 +337,77 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/2vEp7mniHlKcK6LKJxCu4hOr56V.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lCnOoI8eYo6sTbnoSI2qwt2ZzVb.jpg",
-      "description": "Es una serie precuela de \"Outlander\" que explora las historias de amor de los padres de Jamie y Claire. La serie se desarrolla en dos líneas temporales: la Escocia del siglo XVIII con los padres de Jamie, Ellen MacKenzie y Brian Fraser, y la Inglaterra de la Primera Guerra Mundial con los padres de Claire, Julia Morist"
+      "logo": "https://image.tmdb.org/t/p/w500/1xjM0FlCjDtAc2eMbCEqzk8pXgv.png",
+      "description": "Es una serie precuela de \"Outlander\" que explora las historias de amor de los padres de Jamie y Claire. La serie se desarrolla en dos líneas temporales: la Escocia del siglo XVIII con los padres de Jamie, Ellen MacKenzie y Brian Fraser, y la Inglaterra de la Primera Guerra Mundial con los padres de Claire, Julia Morist",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 8.7,
+      "age_rating": "16"
+    },
+    {
+      "id": "tt32375763",
+      "type": "series",
+      "title": "12 12 12",
+      "year": 2026,
+      "tmdb_id": 254630,
+      "alt_titles": [
+        "Twelve Twelve Twelve"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tjy25xpiFeo2gahl7N0hoxbRtG7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pczEboTXvQhnOo0VCAFJrd2Y8E2.png",
+      "description": "Planificar un gran golpe lleva 12 meses y ejecutarlo 12 horas; si un ladrón no es capturado en un plazo de 12 días, ya no lo atraparán jamás. A través de tres líneas temporales trepidantes, un agente del FBI y un delincuente profesional se enfrentan en un juego mortal del gato y el ratón por toda Europa.",
+      "genres": [
+        "Action & Adventure",
+        "Crimen",
+        "Drama"
+      ],
+      "rating": 6.3,
+      "age_rating": "C"
+    },
+    {
+      "id": "tt1196946",
+      "type": "series",
+      "title": "The Mentalist",
+      "year": 2008,
+      "tmdb_id": 5920,
+      "alt_titles": [
+        "El mentalista",
+        "Mentalist"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/zZEndCRk5mWKw7LB9kAAO4LcgRh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/f4LBhra2bVZQlb9rg6qlgp4WqAu.png",
+      "description": "Patrick Jane es un hombre que trabaja como médium televisivo hasta que sufre un duro golpe cuando su mujer e hija son asesinadas. A partir de entonces, decide usar sus habilidades para ayudar a resolver casos de asesinato, trabajando como detective en el Departamento de Investigación de Crímenes de California. El agent",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "rating": 8.4,
+      "age_rating": "B-15"
+    },
+    {
+      "id": "tt5875444",
+      "type": "series",
+      "title": "Slow Horses",
+      "year": 2022,
+      "tmdb_id": 95480,
+      "alt_titles": [
+        "Caballos lentos"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/jnbQWjyWxcCf6DaGQXC5AACHCYv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/2ExOV2ooEkf8IjOzqeQ3xu1R4pu.png",
+      "description": "Esta ingeniosa serie de espionaje sigue a un equipo disfuncional de agentes del MI5, y a su insoportable jefe, el famoso Jackson Lamb, mientras exploran el engañoso mundo del espionaje para defender a Inglaterra de perversos enemigos.",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "rating": 8.1,
+      "age_rating": "C"
     },
     {
       "id": "tt26743760",
@@ -220,81 +422,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/bxTW8dYEUZKmee3N9GY0h04039g.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
-      "description": "Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un g"
-    },
-    {
-      "id": "tt36843594",
-      "type": "series",
-      "title": "DIG",
-      "year": 2026,
-      "tmdb_id": 290826,
-      "poster": "https://image.tmdb.org/t/p/w500/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/apHJDHRa0LMtZlcMvKK74InRMfc.jpg",
-      "description": "Sigue a cuatro mujeres que trabajan en una excavación arqueológica en Grecia. Cuando el equipo descubre un secreto enterrado hace mucho tiempo, con el potencial de reescribir la historia, se ven envueltas en una conspiración internacional de gran envergadura."
-    },
-    {
-      "id": "tt32375763",
-      "type": "series",
-      "title": "12 12 12",
-      "year": 2026,
-      "tmdb_id": 254630,
-      "alt_titles": [
-        "Twelve Twelve Twelve"
+      "logo": "https://image.tmdb.org/t/p/w500/oJKTo78TqipTWZEhqNPbB3KlbWG.png",
+      "description": "Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un g",
+      "genres": [
+        "Animación",
+        "Misterio",
+        "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tjy25xpiFeo2gahl7N0hoxbRtG7.jpg",
-      "description": "Planificar un gran golpe lleva 12 meses y ejecutarlo 12 horas; si un ladrón no es capturado en un plazo de 12 días, ya no lo atraparán jamás. A través de tres líneas temporales trepidantes, un agente del FBI y un delincuente profesional se enfrentan en un juego mortal del gato y el ratón por toda Europa."
-    },
-    {
-      "id": "tt1800864",
-      "type": "series",
-      "title": "Gold Rush",
-      "year": 2010,
-      "tmdb_id": 34634,
-      "alt_titles": [
-        "La fiebre del oro",
-        "La ruta del oro con Prker Schnabel",
-        "Gold Rush: Alaska"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/Al6qqKb6F9lBafAZ0k8hIrZPQU8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ReSSC77upQRIZgvaJaPQPCbWaK.jpg",
-      "description": "Con la economía en recesión y viendo a pique sus negocios actuales, seis estadounidenses arriesgan todo y se aventuran a un área de Alaska supuestamente rico en oro."
-    },
-    {
-      "id": "tt1196946",
-      "type": "series",
-      "title": "The Mentalist",
-      "year": 2008,
-      "tmdb_id": 5920,
-      "alt_titles": [
-        "El mentalista",
-        "Mentalist"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/zZEndCRk5mWKw7LB9kAAO4LcgRh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
-      "description": "Patrick Jane es un hombre que trabaja como médium televisivo hasta que sufre un duro golpe cuando su mujer e hija son asesinadas. A partir de entonces, decide usar sus habilidades para ayudar a resolver casos de asesinato, trabajando como detective en el Departamento de Investigación de Crímenes de California. El agent"
-    },
-    {
-      "id": "tt39980704",
-      "type": "series",
-      "title": "YAGA",
-      "year": 2026,
-      "tmdb_id": 314360,
-      "poster": "https://image.tmdb.org/t/p/w500/kp8xgZ8SrikHQrPn2lC3hb50KD5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg"
-    },
-    {
-      "id": "tt5875444",
-      "type": "series",
-      "title": "Slow Horses",
-      "year": 2022,
-      "tmdb_id": 95480,
-      "alt_titles": [
-        "Caballos lentos"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/jnbQWjyWxcCf6DaGQXC5AACHCYv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
-      "description": "Esta ingeniosa serie de espionaje sigue a un equipo disfuncional de agentes del MI5, y a su insoportable jefe, el famoso Jackson Lamb, mientras exploran el engañoso mundo del espionaje para defender a Inglaterra de perversos enemigos."
+      "runtime": "23 min",
+      "rating": 8.7,
+      "age_rating": "B-15"
     },
     {
       "id": "tt0096697",
@@ -307,7 +444,98 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/mpizUstxJmMbgMwc8MDEXQ6kXTP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
-      "description": "La familia Simpson (Homero, Marge, Bart, Lisa y Maggie), y un reparto virtual de miles, viven aventuras cotidianas en Springfield, una ciudad estadounidense promedio."
+      "logo": "https://image.tmdb.org/t/p/w500/pVgWkfmPG26Tz30KI9JEGps2Wew.png",
+      "description": "La familia Simpson (Homero, Marge, Bart, Lisa y Maggie), y un reparto virtual de miles, viven aventuras cotidianas en Springfield, una ciudad estadounidense promedio.",
+      "genres": [
+        "Animación",
+        "Comedia"
+      ],
+      "rating": 8.0,
+      "age_rating": "B"
+    },
+    {
+      "id": "tt27995113",
+      "type": "series",
+      "title": "Black Doves",
+      "year": 2024,
+      "tmdb_id": 225385,
+      "alt_titles": [
+        "Palomas negras"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/3f9jMEug9je89YMT1Pkx7twcgwV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/72KLqnmblntpDJ0GvvNiIzFgTD2.png",
+      "description": "Cuando una espía con una doble vida se entera del asesinato de su amante, se une a un viejo amigo sicario para encontrar la verdad... y cobrar venganza.",
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "Misterio",
+        "Crimen"
+      ],
+      "rating": 7.1,
+      "age_rating": "C"
+    },
+    {
+      "id": "tt39980704",
+      "type": "series",
+      "title": "YAGA",
+      "year": 2026,
+      "tmdb_id": 314360,
+      "poster": "https://image.tmdb.org/t/p/w500/kp8xgZ8SrikHQrPn2lC3hb50KD5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mibBJAotkuVoH4vaNrHl8dfvQ5L.png",
+      "genres": [
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Misterio"
+      ],
+      "rating": 6.8,
+      "age_rating": "TV-MA"
+    },
+    {
+      "id": "tt43613803",
+      "type": "series",
+      "title": "Fool Night",
+      "year": 2026,
+      "tmdb_id": 326247,
+      "alt_titles": [
+        "フールナイト"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/w8LXR83apLBS8YodzovrgpbRkA8.png",
+      "description": "En un futuro sin sol, en el que los humanos se convierten en plantas para fabricar oxígeno, un joven desesperado se somete al cambio y termina desenterrando una conspiración.",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Sci-Fi & Fantasy",
+        "Misterio"
+      ],
+      "runtime": "25 min",
+      "rating": 8.7,
+      "age_rating": "C"
+    },
+    {
+      "id": "tt1800864",
+      "type": "series",
+      "title": "Gold Rush",
+      "year": 2010,
+      "tmdb_id": 34634,
+      "alt_titles": [
+        "La fiebre del oro",
+        "La ruta del oro con Prker Schnabel",
+        "Gold Rush: Alaska"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/f0ISRnSPbJ1H58QCUZbqgomlM6x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7phPrvswZeLQDc0n381q6xmgJGw.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/n7ryjE7wM3Hya1c2Zo18NCmzvCR.png",
+      "description": "Con la economía en recesión y viendo a pique sus negocios actuales, seis estadounidenses arriesgan todo y se aventuran a un área de Alaska supuestamente rico en oro.",
+      "genres": [
+        "Reality"
+      ],
+      "runtime": "41 min",
+      "rating": 7.2,
+      "age_rating": "AA"
     },
     {
       "id": "tt10986410",
@@ -319,8 +547,15 @@
         "Ted Lasso: The Richmond Way"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/6YUzArR2TElmGMj1HmnnfVlgunL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4bG49jVR7NrCNQjahDUsDqvIwle.jpg",
-      "description": "Ted Lasso, un ingenuo entrenador de fútbol americano que decide probar suerte en un club de fútbol inglés aunque no tiene idea de ese deporte. Su inexperiencia despierta recelo y desdén entre jugadores y aficionados. Con un equipo y una ciudad que lo mira con sospecha, ¿Logrará tener éxito?"
+      "background": "https://image.tmdb.org/t/p/w1280/nE94ejEbzNCU48bW1oju0dqBONz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/iNudegFbTBAGBB529k7wGVivqE4.png",
+      "description": "Ted Lasso, un ingenuo entrenador de fútbol americano que decide probar suerte en un club de fútbol inglés aunque no tiene idea de ese deporte. Su inexperiencia despierta recelo y desdén entre jugadores y aficionados. Con un equipo y una ciudad que lo mira con sospecha, ¿Logrará tener éxito?",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "rating": 8.4,
+      "age_rating": "C"
     },
     {
       "id": "tt31710249",
@@ -334,47 +569,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/wcXTqtk5xB7ppnAeCTaXOt0YBem.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-      "description": "Pryce Cahill estaba destinado al éxito cuando un colapso desvió su carrera. Ahora esforzándose por sobrevivir, apuesta todo para entrenar a Santi, un joven talentoso con un inmenso potencial, y así poder enderezar su vida."
-    },
-    {
-      "id": "tt27995113",
-      "type": "series",
-      "title": "Black Doves",
-      "year": 2024,
-      "tmdb_id": 225385,
-      "alt_titles": [
-        "Palomas negras"
+      "logo": "https://image.tmdb.org/t/p/w500/p2sOe4eH0tUnz4lu4c8NvAwxOV4.png",
+      "description": "Pryce Cahill estaba destinado al éxito cuando un colapso desvió su carrera. Ahora esforzándose por sobrevivir, apuesta todo para entrenar a Santi, un joven talentoso con un inmenso potencial, y así poder enderezar su vida.",
+      "genres": [
+        "Comedia",
+        "Drama"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/3f9jMEug9je89YMT1Pkx7twcgwV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
-      "description": "Cuando una espía con una doble vida se entera del asesinato de su amante, se une a un viejo amigo sicario para encontrar la verdad... y cobrar venganza."
-    },
-    {
-      "id": "tt2359704",
-      "type": "series",
-      "title": "JoJo's Bizarre Adventure",
-      "year": 2012,
-      "tmdb_id": 45790,
-      "alt_titles": [
-        "ジョジョの奇妙な冒険",
-        "STEEL BALL RUN JoJo's Bizarre Adventure"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
-      "description": "En la Gran Bretaña de finales del siglo XIX, el joven Jonathan Joestar conoce a su nuevo hermano adoptivo, Dio Brando, quien únicamente quiere usurparle el puesto de heredero de la familia Joestar a Jonathan. No obstante, su plan fracasa y decide usar una máscara de piedra de origen mesoamericano que lo convierte en un"
-    },
-    {
-      "id": "tt43613803",
-      "type": "series",
-      "title": "Fool Night",
-      "year": 2026,
-      "tmdb_id": 326247,
-      "alt_titles": [
-        "フールナイト"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
-      "description": "En un futuro sin sol, en el que los humanos se convierten en plantas para fabricar oxígeno, un joven desesperado se somete al cambio y termina desenterrando una conspiración."
+      "rating": 7.3,
+      "age_rating": "B-15"
     },
     {
       "id": "tt0413573",
@@ -388,7 +590,34 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/zOHJKejyjmfu32PdMlXGZKyy3fq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
-      "description": "La vida de Meredith Grey no es nada fácil. Intenta tomar las riendas de su vida, aunque su trabajo sea de esos que te hacen la vida imposible. Meredith es una cirujana interna de primer año en el Hospital Grace de Seattle, el programa de prácticas más duro de la Facultad de Medicina de Harvard. Y ella lo va a comprobar"
+      "logo": "https://image.tmdb.org/t/p/w500/diEU9IVkTyPrSUQdBDZcpEWu3gi.png",
+      "description": "La vida de Meredith Grey no es nada fácil. Intenta tomar las riendas de su vida, aunque su trabajo sea de esos que te hacen la vida imposible. Meredith es una cirujana interna de primer año en el Hospital Grace de Seattle, el programa de prácticas más duro de la Facultad de Medicina de Harvard. Y ella lo va a comprobar",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 8.2,
+      "age_rating": "B"
+    },
+    {
+      "id": "tt9813792",
+      "type": "series",
+      "title": "FROM",
+      "year": 2022,
+      "tmdb_id": 124364,
+      "alt_titles": [
+        "Origen"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/7H1rEGj8dAhYJKSCpud17m86Ca6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mvqhRHAzZKCVr24OIfK5LHJDSwU.png",
+      "description": "Desvela el misterio de un pueblo de pesadilla en el centro de América que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que sale",
+      "genres": [
+        "Misterio",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "rating": 8.5,
+      "age_rating": "18"
     },
     {
       "id": "tt13875494",
@@ -402,7 +631,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/5PXqBrCQ0FdDDtFCVhUyLDSwZYF.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5C5cMYUlmX6BU5YxBqhp7ZpSd3Q.jpg",
-      "description": "Colter Shaw es un lobo solitario dedicado a la supervivencia que recorre el país en busca de recompensas, usando sus expertas habilidades de rastreo para ayudar a ciudadanos particulares y a las fuerzas del orden a resolver todo tipo de misterios, al tiempo que lidia con su propia familia dividida."
+      "logo": "https://image.tmdb.org/t/p/w500/wX6mesvupLcT7gyMkp215Tm0CuD.png",
+      "description": "Colter Shaw es un lobo solitario dedicado a la supervivencia que recorre el país en busca de recompensas, usando sus expertas habilidades de rastreo para ayudar a ciudadanos particulares y a las fuerzas del orden a resolver todo tipo de misterios, al tiempo que lidia con su propia familia dividida.",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "rating": 7.6,
+      "age_rating": "B"
     },
     {
       "id": "tt36849871",
@@ -416,33 +652,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/dlQIl9xzWcSb3d0Sn56x1bFbOJw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
-      "description": "Tras abandonar el rancho Yellowstone, Kayce Dutton se une a los Marshals Federales. Usa su habilidad como vaquero y agente SEAL para llevar justicia a Montana. Los Marshals son la última línea de defensa en la guerra contra la violencia regional."
-    },
-    {
-      "id": "tt9813792",
-      "type": "series",
-      "title": "FROM",
-      "year": 2022,
-      "tmdb_id": 124364,
-      "alt_titles": [
-        "Origen"
+      "logo": "https://image.tmdb.org/t/p/w500/3AGTImytIOlu807c3VeJpdzIj9f.png",
+      "description": "Tras abandonar el rancho Yellowstone, Kayce Dutton se une a los Marshals Federales. Usa su habilidad como vaquero y agente SEAL para llevar justicia a Montana. Los Marshals son la última línea de defensa en la guerra contra la violencia regional.",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Action & Adventure"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/7H1rEGj8dAhYJKSCpud17m86Ca6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "description": "Desvela el misterio de un pueblo de pesadilla en el centro de América que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que sale"
-    },
-    {
-      "id": "tt0898266",
-      "type": "series",
-      "title": "The Big Bang Theory",
-      "year": 2007,
-      "tmdb_id": 1418,
-      "alt_titles": [
-        "La Teoría del Big Bang"
-      ],
-      "poster": "https://image.tmdb.org/t/p/w500/2bDQWCvFxRGhdvThTJvVxueEoLl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rwYvhVv0vwbulMwxOfEsuAr1JrT.jpg",
-      "description": "Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas."
+      "rating": 8.0,
+      "age_rating": "16"
     },
     {
       "id": "tt0108778",
@@ -452,27 +670,33 @@
       "tmdb_id": 1668,
       "poster": "https://image.tmdb.org/t/p/w500/rkKCSlr8OH5tbKEdgwtzvEiemrl.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
-      "description": "\"Friends\" narra las aventuras y desventuras de seis jóvenes de Nueva York. Rachel (Jennifer Aniston), Monica (Courteney Cox), Phoebe (Lisa Kudrow), Ross (David Schwimmer), Chandler (Matthew Perry) y Joey (Matt LeBlanc) forman una unida pandilla de amigos que viven en Manhattan y que suelen reunirse en sus apartamentos "
+      "logo": "https://image.tmdb.org/t/p/w500/yk1Xj2CdDYtRZfFIDWSvWIXU7WS.png",
+      "description": "\"Friends\" narra las aventuras y desventuras de seis jóvenes de Nueva York. Rachel (Jennifer Aniston), Monica (Courteney Cox), Phoebe (Lisa Kudrow), Ross (David Schwimmer), Chandler (Matthew Perry) y Joey (Matt LeBlanc) forman una unida pandilla de amigos que viven en Manhattan y que suelen reunirse en sus apartamentos ",
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 8.4,
+      "age_rating": "AA"
     },
     {
-      "id": "tt0239195",
+      "id": "tt14688458",
       "type": "series",
-      "title": "Survivor",
-      "year": 2000,
-      "tmdb_id": 14658,
-      "poster": "https://image.tmdb.org/t/p/w500/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1oaj0RL4cM0WuUQJUuarpVWrhb0.jpg",
-      "description": "Un concurso de reality show donde dieciséis o más náufragos divididos entre dos o más \"Tribus\" son llevados a un lugar remoto aislado y se ven obligados a vivir de la tierra con escasos suministros durante aproximadamente 39 días. Los desafíos físicos frecuentes se utilizan para enfrentar a las tribus entre sí para obt"
-    },
-    {
-      "id": "tt11218290",
-      "type": "series",
-      "title": "Sweetpea",
-      "year": 2024,
-      "tmdb_id": 218347,
-      "poster": "https://image.tmdb.org/t/p/w500/mWTC2oovCWN4hzTNB88OZHwC8BX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
-      "description": "Rhiannon Lewis no causa mucha impresión – la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?"
+      "title": "Silo",
+      "year": 2023,
+      "tmdb_id": 125988,
+      "alt_titles": [
+        "Wool"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/s4yRu8IRcMLbfoUsO4q9Yuci4F0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lfxJ4XNXClsJTKhweJtV4644lya.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/orJ5TfInOu5CzgFIDs4avqEg0wu.png",
+      "description": "En un futuro arruinado y tóxico, existe una comunidad en un enorme silo subterráneo cientos de pisos bajo tierra. Ahí, hombres y mujeres viven en una sociedad llena de reglas que creen que están hechas para protegerlos.",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama"
+      ],
+      "rating": 8.2,
+      "age_rating": "B-15"
     },
     {
       "id": "tt1442437",
@@ -486,20 +710,66 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/gabjqvbqXsg4KL5JaBoPKPipiys.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nO7EzksrBzlNpAg5rgv8HzaBIkx.jpg",
-      "description": "Narra el día a día de una gran familias compuesta por Jay Pritchett y su joven mujer Gloria Delgado, madre de Manny, y al mismo tiempo muestra la vida de las dos familias compuestas por sus hijos ya adultos: el abogado gay Mitchell, casado con Cameron Tucker y padres adoptivos de la pequeña Lily, y su hija Claire, casa"
+      "logo": "https://image.tmdb.org/t/p/w500/iAtC7dmE9CKFCWTp4TXV7tc0ig5.png",
+      "description": "Narra el día a día de una gran familias compuesta por Jay Pritchett y su joven mujer Gloria Delgado, madre de Manny, y al mismo tiempo muestra la vida de las dos familias compuestas por sus hijos ya adultos: el abogado gay Mitchell, casado con Cameron Tucker y padres adoptivos de la pequeña Lily, y su hija Claire, casa",
+      "genres": [
+        "Comedia"
+      ],
+      "rating": 7.9,
+      "age_rating": "A"
     },
     {
-      "id": "tt14688458",
+      "id": "tt0898266",
       "type": "series",
-      "title": "Silo",
-      "year": 2023,
-      "tmdb_id": 125988,
+      "title": "The Big Bang Theory",
+      "year": 2007,
+      "tmdb_id": 1418,
       "alt_titles": [
-        "Wool"
+        "La Teoría del Big Bang"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/s4yRu8IRcMLbfoUsO4q9Yuci4F0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4XccmjsOmQZw8S2iW1wvlvmb5v1.jpg",
-      "description": "En un futuro arruinado y tóxico, existe una comunidad en un enorme silo subterráneo cientos de pisos bajo tierra. Ahí, hombres y mujeres viven en una sociedad llena de reglas que creen que están hechas para protegerlos."
+      "poster": "https://image.tmdb.org/t/p/w500/2bDQWCvFxRGhdvThTJvVxueEoLl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rwYvhVv0vwbulMwxOfEsuAr1JrT.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8MpmB30iIozVMw3No2YCe8r0jqL.png",
+      "description": "Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.",
+      "genres": [
+        "Comedia"
+      ],
+      "runtime": "22 min",
+      "rating": 7.9,
+      "age_rating": "B"
+    },
+    {
+      "id": "tt0239195",
+      "type": "series",
+      "title": "Survivor",
+      "year": 2000,
+      "tmdb_id": 14658,
+      "poster": "https://image.tmdb.org/t/p/w500/Ap0qf8VxF9DW4NXLYvMmpg3WkdF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1oaj0RL4cM0WuUQJUuarpVWrhb0.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/rKebE7JhuVrixfQoN695u44hX5F.png",
+      "description": "Un concurso de reality show donde dieciséis o más náufragos divididos entre dos o más \"Tribus\" son llevados a un lugar remoto aislado y se ven obligados a vivir de la tierra con escasos suministros durante aproximadamente 39 días. Los desafíos físicos frecuentes se utilizan para enfrentar a las tribus entre sí para obt",
+      "genres": [
+        "Reality"
+      ],
+      "rating": 7.3,
+      "age_rating": "B"
+    },
+    {
+      "id": "tt11218290",
+      "type": "series",
+      "title": "Sweetpea",
+      "year": 2024,
+      "tmdb_id": 218347,
+      "poster": "https://image.tmdb.org/t/p/w500/mWTC2oovCWN4hzTNB88OZHwC8BX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xE8SLBIwNQ1kkCz45XDaPYzv0wz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vss1gwHi0HuBHuA0yPyjqtFvSZy.png",
+      "description": "Rhiannon Lewis no causa mucha impresión – la gente se cruza con ella y no la mira dos veces hasta que es llevada al extremo y pierde el control. La vida de Rhiannon se transforma, pero ¿puede guardar su secreto mortal?",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "rating": 7.5,
+      "age_rating": "18"
     },
     {
       "id": "tt4406178",
@@ -512,7 +782,34 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/x8nCPbHK5Rk8iVJReal4pi82qpV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-      "description": "1882. Al morir su padre, la joven Marian Brook se muda a Nueva York, una ciudad al borde de la modernidad, donde lo viejo y lo nuevo chocan."
+      "logo": "https://image.tmdb.org/t/p/w500/2TBuHaVDNk3NieIrBbeskgeUurx.png",
+      "description": "1882. Al morir su padre, la joven Marian Brook se muda a Nueva York, una ciudad al borde de la modernidad, donde lo viejo y lo nuevo chocan.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": 7.7,
+      "age_rating": "B-15"
+    },
+    {
+      "id": "tt10946316",
+      "type": "series",
+      "title": "The Institute",
+      "year": 2025,
+      "tmdb_id": 253372,
+      "alt_titles": [
+        "El instituto"
+      ],
+      "poster": "https://image.tmdb.org/t/p/w500/nuJzSRiz3zEbxeRie4ldgkKMm8l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/55sfrCHp0WHxLYtcybFjNnm1qWk.png",
+      "description": "Luke Ellis, un genio de 14 años, es secuestrado en plena noche y trasladado al Instituto, una instalación en el Maine rural que recluye a niños con habilidades psíquicas. Su directora es la Sra. Sigsby, una sádica y firme defensora de la causa que hará cualquier cosa para llevar a cabo su misión. Sigsby y Luke chocan d",
+      "genres": [
+        "Misterio",
+        "Sci-Fi & Fantasy"
+      ],
+      "runtime": "58 min",
+      "rating": 7.5,
+      "age_rating": "16"
     }
   ]
 }
