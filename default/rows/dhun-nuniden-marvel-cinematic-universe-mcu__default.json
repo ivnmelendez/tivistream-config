@@ -13,7 +13,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/bFj7XRg5avQDvuvWaag3IttjEAw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
-      "description": "El multimillonario fabricante de armas Tony Stark (Robert Downey Jr.) debe enfrentarse a su turbio pasado después de sufrir un accidente con una de sus armas. Equipado con una armadura de última generación tecnológica, se convierte en “El hombre de hierro”, un héroe que se dedica a combatir el mal en todo el mundo"
+      "logo": "https://image.tmdb.org/t/p/w500/f1EpI3C6wd1iv7dCxNi3vU5DAX7.png",
+      "description": "El multimillonario fabricante de armas Tony Stark (Robert Downey Jr.) debe enfrentarse a su turbio pasado después de sufrir un accidente con una de sus armas. Equipado con una armadura de última generación tecnológica, se convierte en “El hombre de hierro”, un héroe que se dedica a combatir el mal en todo el mundo",
+      "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "runtime": "126 min",
+      "rating": 7.7,
+      "age_rating": "B"
     },
     {
       "id": "tt1825683",
@@ -28,7 +37,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/7xqinV63L80sdeRELSkchFthEsp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
-      "description": "T’Challa regresa a su hogar en la apartada nación africana de Wakanda para servir como líder de su país. Tras suceder a su padre en el trono, pasa a convertirse en Pantera Negra, una sigilosa criatura de la noche, con agudos sentidos felinos y otras habilidades como súper fuerza e inteligencia, agilidad, estrategia o m"
+      "logo": "https://image.tmdb.org/t/p/w500/ziiBAvzCgF19C6lYZV6mfNzI6B9.png",
+      "description": "T’Challa regresa a su hogar en la apartada nación africana de Wakanda para servir como líder de su país. Tras suceder a su padre en el trono, pasa a convertirse en Pantera Negra, una sigilosa criatura de la noche, con agudos sentidos felinos y otras habilidades como súper fuerza e inteligencia, agilidad, estrategia o m",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "runtime": "134 min",
+      "rating": 7.4,
+      "age_rating": "B"
     },
     {
       "id": "tt4154796",
@@ -43,7 +61,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/uIPTS25whXkAAfRqptuPX4y4XiS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
-      "description": "Después de los devastadores eventos de los Vengadores: Infinity War (2018), el universo está en ruinas. Con la ayuda de los aliados restantes, los Vengadores se reúnen una vez más para revertir las acciones de Thanos y restaurar el equilibrio del universo."
+      "logo": "https://image.tmdb.org/t/p/w500/pfhSNFSTFZyTgl52npRg4eszH5U.png",
+      "description": "Después de los devastadores eventos de los Vengadores: Infinity War (2018), el universo está en ruinas. Con la ayuda de los aliados restantes, los Vengadores se reúnen una vez más para revertir las acciones de Thanos y restaurar el equilibrio del universo.",
+      "genres": [
+        "Aventura",
+        "Ciencia ficción",
+        "Acción"
+      ],
+      "runtime": "180 min",
+      "rating": 8.2,
+      "age_rating": "B"
     },
     {
       "id": "tt10872600",
@@ -59,7 +86,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/9OGkKMnYgSc0TzSIErcOOiKllrK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
-      "description": "Peter Parker es desenmascarado y ya no puede separar su vida normal de los altos riesgos de ser un súper héroe. Cuando pide ayuda al Doctor Strange para recuperar su secreto, el hechizo crea un agujero en su mundo, liberando a los villanos más poderosos que han luchado con cualquier Spider-Man, en cualquier universo. A"
+      "logo": "https://image.tmdb.org/t/p/w500/yu1IfNUAb0VBCt39tJsBAjZ9HlU.png",
+      "description": "Peter Parker es desenmascarado y ya no puede separar su vida normal de los altos riesgos de ser un súper héroe. Cuando pide ayuda al Doctor Strange para recuperar su secreto, el hechizo crea un agujero en su mundo, liberando a los villanos más poderosos que han luchado con cualquier Spider-Man, en cualquier universo. A",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "runtime": "148 min",
+      "rating": 7.9,
+      "age_rating": "B"
     },
     {
       "id": "tt2015381",
@@ -74,7 +110,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/zqZNnuMtrmK99Xux91KiCdnZxgb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uLtVbjvS1O7gXL8lUOwsFOH4man.jpg",
-      "description": "Peter Quill, debe mantener una incomoda alianza con Gamora, Drax, Rocket y Groot para asegurar un artefacto que pone en peligro a toda la galaxia no caiga en las manos del temible Ronan el Acusador."
+      "logo": "https://image.tmdb.org/t/p/w500/yNdPfPqsFgPgPiU35NrRzuLFVM.png",
+      "description": "Peter Quill, debe mantener una incomoda alianza con Gamora, Drax, Rocket y Groot para asegurar un artefacto que pone en peligro a toda la galaxia no caiga en las manos del temible Ronan el Acusador.",
+      "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "runtime": "121 min",
+      "rating": 7.9,
+      "age_rating": "B"
     },
     {
       "id": "tt1843866",
@@ -88,8 +133,17 @@
         "Freezer Burn"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/3Zv12uAqBxj4xAdeHeVySEQzY1o.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aZBZtLCM90QHDCuZFR6oc4NXCWu.jpg",
-      "description": "Mientras Steve Rogers lucha por asumir su papel en el mundo moderno, se une a un compañero Vengador y agente de S.H.I.E.L.D., Viuda Negra, para luchar contra una nueva amenaza de la historia: un asesino conocido como el Soldado de Invierno."
+      "background": "https://image.tmdb.org/t/p/w1280/5YAssBZnyFJ8uAUf6iWNH1o0MjO.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/j3qfatOtBaETO8nme8dLvefD2mx.png",
+      "description": "Mientras Steve Rogers lucha por asumir su papel en el mundo moderno, se une a un compañero Vengador y agente de S.H.I.E.L.D., Viuda Negra, para luchar contra una nueva amenaza de la historia: un asesino conocido como el Soldado de Invierno.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "runtime": "136 min",
+      "rating": 7.7,
+      "age_rating": "B"
     },
     {
       "id": "tt0848228",
@@ -105,7 +159,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/cWNIua1iPA4kGyQxJGvnx7UIzoT.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
-      "description": "Cuando un enemigo inesperado surge como una gran amenaza para la seguridad mundial, Nick Fury, director de la Agencia SHIELD, decide reclutar a un equipo para salvar al mundo de un desastre casi seguro. Adaptación del cómic de Marvel \"Los Vengadores\", el legendario grupo de superhéroes formado por Ironman, Hulk, Thor y"
+      "logo": "https://image.tmdb.org/t/p/w500/41K6Pj56MITowyjsUyENSCtAIJY.png",
+      "description": "Cuando un enemigo inesperado surge como una gran amenaza para la seguridad mundial, Nick Fury, director de la Agencia SHIELD, decide reclutar a un equipo para salvar al mundo de un desastre casi seguro. Adaptación del cómic de Marvel \"Los Vengadores\", el legendario grupo de superhéroes formado por Ironman, Hulk, Thor y",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "runtime": "143 min",
+      "rating": 8.1,
+      "age_rating": "B"
     },
     {
       "id": "tt4154756",
@@ -119,7 +182,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/G7GOAKUjxIjMUVKBhXOviohEB0.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
-      "description": "Los Vengadores y sus aliados deben estar dispuestos a sacrificarlo todo para intentar derrotar al poderoso Thanos antes de que su ataque de devastación y ruina ponga fin al universo."
+      "logo": "https://image.tmdb.org/t/p/w500/6SH4ANv9KvArYxdJ2TDvSJCvGhG.png",
+      "description": "Los Vengadores y sus aliados deben estar dispuestos a sacrificarlo todo para intentar derrotar al poderoso Thanos antes de que su ataque de devastación y ruina ponga fin al universo.",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "runtime": "149 min",
+      "rating": 8.2,
+      "age_rating": "B"
     },
     {
       "id": "tt9376612",
@@ -134,7 +206,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/9VqajJXm29uprSaxOcEh7O0d6E9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg",
-      "description": "Shang-Chi debe enfrentarse al pasado que pensó que había dejado atrás cuando se ve atraído por la red de la misteriosa organización de los Diez Anillos."
+      "logo": "https://image.tmdb.org/t/p/w500/tTk37yTkul9ujyuEleC4L2UMUro.png",
+      "description": "Shang-Chi debe enfrentarse al pasado que pensó que había dejado atrás cuando se ve atraído por la red de la misteriosa organización de los Diez Anillos.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Fantasía"
+      ],
+      "runtime": "132 min",
+      "rating": 7.5,
+      "age_rating": "B"
     },
     {
       "id": "tt22084616",
@@ -147,8 +228,17 @@
         "Spider-Man: (Brand New) Brand New Day"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/fBFjaDWfNslvrs6bJjknmG27wOS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "description": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado."
+      "background": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/fyaOQR7bgacK0BQNgEBDeIHdKhE.png",
+      "description": "A medida qué Spider-Man está en la cima de su carrera protegiendo la ciudad de Nueva York, una serie de crímenes inusuales lo arrastran a una red de misterios más grande de lo que jamás haya enfrentado.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "runtime": "145 min",
+      "rating": 8.5,
+      "age_rating": "B"
     },
     {
       "id": "tt3498820",
@@ -163,7 +253,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/jPPy7tCfglppQo6J9nGwU6UmJ8X.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7FWlcZq3r6525LWOcvO9kNWurN1.jpg",
-      "description": "Después de que otro incidente internacional involucre a Los Vengadores, causando varios daños colaterales, aumentan las presiones políticas para instaurar un sistema que exija más responsabilidades y que determine cuándo deben contratar los servicios del grupo de superhéroes. Esta nueva situación dividirá a Los Vengado"
+      "logo": "https://image.tmdb.org/t/p/w500/1R8GF0PmmIVQyTQu7Czn03VHoUw.png",
+      "description": "Después de que otro incidente internacional involucre a Los Vengadores, causando varios daños colaterales, aumentan las presiones políticas para instaurar un sistema que exija más responsabilidades y que determine cuándo deben contratar los servicios del grupo de superhéroes. Esta nueva situación dividirá a Los Vengado",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "runtime": "147 min",
+      "rating": 7.5,
+      "age_rating": "B"
     },
     {
       "id": "tt3501632",
@@ -176,7 +275,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/rGaayCxGkHZLUyDDB3QQnDg2MHQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vLmHH8jAy8Jq8uBsLucd3592WGh.jpg",
-      "description": "Encarcelado en el planeta Sakaar, Thor debe correr contra el tiempo para volver a Asgard y detener a Ragnarök, la destrucción de su mundo, a manos del poderoso y despiadado villano Hela."
+      "logo": "https://image.tmdb.org/t/p/w500/qmlvTIqxZMb4ED9WB91UuwRSGw.png",
+      "description": "Encarcelado en el planeta Sakaar, Thor debe correr contra el tiempo para volver a Asgard y detener a Ragnarök, la destrucción de su mundo, a manos del poderoso y despiadado villano Hela.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Comedia",
+        "Ciencia ficción"
+      ],
+      "runtime": "131 min",
+      "rating": 7.6,
+      "age_rating": "B"
     },
     {
       "id": "tt6791350",
@@ -192,7 +301,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/6GkKzdNosVAL7UGgwTtCHSxLQ67.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5YZbUmjbMa3ClvSW1Wj3D6XGolb.jpg",
-      "description": "Peter Quill, aún conmocionado por la pérdida de Gamora, debe reunir a su equipo en torno a él para defender el universo junto con la protección de uno de los suyos. Una misión que, si no se lleva a cabo con éxito, podría suponer el fin de los Guardianes tal y como los conocemos."
+      "logo": "https://image.tmdb.org/t/p/w500/Noi3XhX7UKaEPwyIJQKjlzG9Jc.png",
+      "description": "Peter Quill, aún conmocionado por la pérdida de Gamora, debe reunir a su equipo en torno a él para defender el universo junto con la protección de uno de los suyos. Una misión que, si no se lleva a cabo con éxito, podría suponer el fin de los Guardianes tal y como los conocemos.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Acción"
+      ],
+      "runtime": "150 min",
+      "rating": 7.9,
+      "age_rating": "B"
     },
     {
       "id": "tt3896198",
@@ -207,7 +325,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/kdg6Y06jfq9FV7qknWNcKLYtBJn.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aJn9XeesqsrSLKcHfHP4u5985hn.jpg",
-      "description": "Continúan las aventuras del equipo en su travesía por los confines del cosmos. Los Guardianes deberán luchar para mantener unida a su nueva familia mientras intentan resolver el misterio de los verdaderos orígenes de Peter Quill. Viejos rivales se convertirán en nuevos aliados, y queridos personajes de los cómics clási"
+      "logo": "https://image.tmdb.org/t/p/w500/xinjGVN2WSzQQ7HAQ4VItmvRRoH.png",
+      "description": "Continúan las aventuras del equipo en su travesía por los confines del cosmos. Los Guardianes deberán luchar para mantener unida a su nueva familia mientras intentan resolver el misterio de los verdaderos orígenes de Peter Quill. Viejos rivales se convertirán en nuevos aliados, y queridos personajes de los cómics clási",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Acción"
+      ],
+      "runtime": "137 min",
+      "rating": 7.6,
+      "age_rating": "B"
     },
     {
       "id": "tt2250912",
@@ -221,7 +348,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/h1Iq6WfE4RWc9klGvN8sdi5aR6V.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
-      "description": "Peter Parker comienza a experimentar su recién descubierta identidad como el superhéroe Spider-Man (El Hombre Araña). Después de la experiencia vivida con los Vengadores, Peter regresa a casa, donde vive con su tía. Bajo la atenta mirada de su mentor Tony Stark, Peter intenta mantener una vida normal como cualquier jov"
+      "logo": "https://image.tmdb.org/t/p/w500/z1NmlOHGhFOt4cQJpyl9AHUtUsx.png",
+      "description": "Peter Parker comienza a experimentar su recién descubierta identidad como el superhéroe Spider-Man (El Hombre Araña). Después de la experiencia vivida con los Vengadores, Peter regresa a casa, donde vive con su tía. Bajo la atenta mirada de su mentor Tony Stark, Peter intenta mantener una vida normal como cualquier jov",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "runtime": "133 min",
+      "rating": 7.3,
+      "age_rating": "B"
     },
     {
       "id": "tt6320628",
@@ -236,7 +372,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/x4Ldcddhk8jzn3nqeODA8lHNw9M.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vamhMTvh9m9zFHDoR0v1nRtf6T4.jpg",
-      "description": "Peter Parker decide irse junto a MJ, Ned y el resto de sus amigos a pasar unas vacaciones a Europa. Sin embargo, el plan de Parker por dejar de lado sus superpoderes durante unas semanas se ven truncados cuando Nick Fury contacta con él para solicitarle ayuda para frenar el ataque de unas criaturas elementales que está"
+      "logo": "https://image.tmdb.org/t/p/w500/tLyQ8mOujA8Ko5ZIisiMAlcgkcM.png",
+      "description": "Peter Parker decide irse junto a MJ, Ned y el resto de sus amigos a pasar unas vacaciones a Europa. Sin embargo, el plan de Parker por dejar de lado sus superpoderes durante unas semanas se ven truncados cuando Nick Fury contacta con él para solicitarle ayuda para frenar el ataque de unas criaturas elementales que está",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "runtime": "129 min",
+      "rating": 7.4,
+      "age_rating": "B"
     },
     {
       "id": "tt1211837",
@@ -251,7 +396,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/sOsvKTJS0XwtfLsNMO3C0CVWJ4u.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kkoiH8ZWxJ9WSAjOadGtuHUQxbm.jpg",
-      "description": "La historia del famoso neurocirujano Dr. Stephen Strange cuya vida cambia para siempre luego de un accidente automovilístico que lo deja sin poder mover sus manos. Cuando la medicina tradicional falla, se ve obligado a buscar una cura y esperanzas en un lugar impensado: una comunidad aislada y misteriosa llamada Kamar-"
+      "logo": "https://image.tmdb.org/t/p/w500/5wS1ffWgEdA2NcbjZypunACUPDG.png",
+      "description": "La historia del famoso neurocirujano Dr. Stephen Strange cuya vida cambia para siempre luego de un accidente automovilístico que lo deja sin poder mover sus manos. Cuando la medicina tradicional falla, se ve obligado a buscar una cura y esperanzas en un lugar impensado: una comunidad aislada y misteriosa llamada Kamar-",
+      "genres": [
+        "Fantasía",
+        "Aventura",
+        "Acción"
+      ],
+      "runtime": "115 min",
+      "rating": 7.4,
+      "age_rating": "B"
     },
     {
       "id": "tt10676052",
@@ -266,7 +420,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/lESwYExnRVCDscOmdvklWxZgWUp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
-      "description": "Con un estruendoso trasfondo en un mundo retrofuturista inspirado en los años 60, la Primera Familia de Marvel enfrenta su desafío más intimidante hasta ahora. Obligados a equilibrar sus roles como héroes con la fuerza de su vínculo familiar, deben defender la Tierra de un voraz dios espacial llamado Galactus y su enig"
+      "logo": "https://image.tmdb.org/t/p/w500/zNJ0SoPc4ReFx8nrBLgbisNaNbx.png",
+      "description": "Con un estruendoso trasfondo en un mundo retrofuturista inspirado en los años 60, la Primera Familia de Marvel enfrenta su desafío más intimidante hasta ahora. Obligados a equilibrar sus roles como héroes con la fuerza de su vínculo familiar, deben defender la Tierra de un voraz dios espacial llamado Galactus y su enig",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Acción"
+      ],
+      "runtime": "115 min",
+      "rating": 6.9,
+      "age_rating": "B"
     },
     {
       "id": "tt20969586",
@@ -281,7 +444,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/yDWU8YyFkPnlVY627QXPvct8bz9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
-      "description": "Un grupo de supervillanos poco convencional es reclutado para hacer misiones para el gobierno: Yelena Belova, Bucky Barnes, Red Guardian, Ghost, Taskmaster y John Walker. Después de verse atrapados en una trampa mortal urdida por Valentina Allegra de Fontaine, estos marginados deben embarcarse en una peligrosa misión q"
+      "logo": "https://image.tmdb.org/t/p/w500/4sUkCkcG4MPBEJLC7OAhRwKir2.png",
+      "description": "Un grupo de supervillanos poco convencional es reclutado para hacer misiones para el gobierno: Yelena Belova, Bucky Barnes, Red Guardian, Ghost, Taskmaster y John Walker. Después de verse atrapados en una trampa mortal urdida por Valentina Allegra de Fontaine, estos marginados deben embarcarse en una peligrosa misión q",
+      "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "runtime": "127 min",
+      "rating": 7.3,
+      "age_rating": "B"
     },
     {
       "id": "tt0478970",
@@ -295,7 +467,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/tMJ0FBFrYZjo6BNHiYbgqiy8Tf5.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1K3JmSNUN8OpjYsCjc0Hy0SYxAb.jpg",
-      "description": "Armado con un supertraje con la asombrosa habilidad de reducir a escala su tamaño  pero aumentar su fuerza, el ladrón Scott Lang debe abrazar a su héroe interior y ayudar a su mentor, el Dr. Hank Pym, el cual planea y lleva a cabo un atraco necesario que salvará al mundo."
+      "logo": "https://image.tmdb.org/t/p/w500/aDYxTR9IEIPVazrYXtoRTMFZnOY.png",
+      "description": "Armado con un supertraje con la asombrosa habilidad de reducir a escala su tamaño  pero aumentar su fuerza, el ladrón Scott Lang debe abrazar a su héroe interior y ayudar a su mentor, el Dr. Hank Pym, el cual planea y lleva a cabo un atraco necesario que salvará al mundo.",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Acción"
+      ],
+      "runtime": "117 min",
+      "rating": 7.1,
+      "age_rating": "B"
     },
     {
       "id": "tt2395427",
@@ -310,7 +491,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/ggyEm4OkePLo8zEdDm5Pac2fOgz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg",
-      "description": "Cuando Tony Stark y Bruce Banner intentan poner en marcha un inactivo programa de mantenimiento de la paz llamado Ultrón, las cosas van terriblemente mal y depende de los héroes más poderosos de la Tierra evitar que el villano Ultrón lleve a cabo su terrible plan."
+      "logo": "https://image.tmdb.org/t/p/w500/of8hrpd4rumHl8J2GWO2LmWeS3T.png",
+      "description": "Cuando Tony Stark y Bruce Banner intentan poner en marcha un inactivo programa de mantenimiento de la paz llamado Ultrón, las cosas van terriblemente mal y depende de los héroes más poderosos de la Tierra evitar que el villano Ultrón lleve a cabo su terrible plan.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "runtime": "141 min",
+      "rating": 7.3,
+      "age_rating": "B"
     },
     {
       "id": "tt6263850",
@@ -321,11 +511,20 @@
       "alt_titles": [
         "Deadpool y Wolverine",
         "Deadpool y Lobezno de Marvel Studios",
-        "Deadpools & Wolverine"
+        "Deadpool and Friend"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/6aY3OzCIdxoBMYdiH5s17rWFFFA.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
-      "description": "Un Wade Wilson apático se esfuerza en la vida civil. Sus días como el mercenario moralmente flexible Deadpool quedaron atrás. Cuando su mundo natal se enfrenta a una amenaza existencial, Wade debe, a regañadientes, volver a la acción junto a un reacio Wolverine."
+      "logo": "https://image.tmdb.org/t/p/w500/8tM2mDr1dj7eaXYrMdLlop3wypw.png",
+      "description": "Un Wade Wilson apático se esfuerza en la vida civil. Sus días como el mercenario moralmente flexible Deadpool quedaron atrás. Cuando su mundo natal se enfrenta a una amenaza existencial, Wade debe, a regañadientes, volver a la acción junto a un reacio Wolverine.",
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Ciencia ficción"
+      ],
+      "runtime": "128 min",
+      "rating": 7.6,
+      "age_rating": "C"
     },
     {
       "id": "tt5095030",
@@ -341,7 +540,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/bvYI6i9lQ3bsup9PgnMF3YYr8ZR.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iYdgEUE2W2aJkgqfSjf1x3gFfuV.jpg",
-      "description": "Mientras Scott Lang equilibra el ser un superhéroe y un padre, Hope van Dyne y el Dr. Hank Pym presentan una nueva misión urgente que unen al Hombre hormiga junto a La Avispa para luchar juntos y descubrir los secretos de su pasado."
+      "logo": "https://image.tmdb.org/t/p/w500/j5riXPPxbx4fyIRPMan1FK2yGb0.png",
+      "description": "Mientras Scott Lang equilibra el ser un superhéroe y un padre, Hope van Dyne y el Dr. Hank Pym presentan una nueva misión urgente que unen al Hombre hormiga junto a La Avispa para luchar juntos y descubrir los secretos de su pasado.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "runtime": "118 min",
+      "rating": 6.9,
+      "age_rating": "B"
     },
     {
       "id": "tt3480822",
@@ -354,7 +562,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/rjnciyF6Rj2fwZ7mtrj88RB0z8u.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/keIxh0wPr2Ymj0Btjh4gW7JJ89e.jpg",
-      "description": "Natasha Romanoff, también conocida como Black Widow, se enfrenta a lo más oscuro de sus cuentas pendientes cuando surge una peligrosa conspiración que tiene lazos con su pasado. Perseguida por una fuerza que no se detendrá ante nada para derribarla, debe lidiar con su historia como espía y con las relaciones rotas que "
+      "logo": "https://image.tmdb.org/t/p/w500/5Ul80JS1j42Cry67jTYevnO7OJ7.png",
+      "description": "Natasha Romanoff, también conocida como Black Widow, se enfrenta a lo más oscuro de sus cuentas pendientes cuando surge una peligrosa conspiración que tiene lazos con su pasado. Perseguida por una fuerza que no se detendrá ante nada para derribarla, debe lidiar con su historia como espía y con las relaciones rotas que ",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "runtime": "134 min",
+      "rating": 7.1,
+      "age_rating": "B"
     },
     {
       "id": "tt0458339",
@@ -368,7 +585,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/82ucHZ4ioVGiweT1XMl1mUZaodq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yFuKvT4Vm3sKHdFY4eG6I4ldAnn.jpg",
-      "description": "Steve Rogers, un soldado militar rechazado, se transforma en el Capitán América después de tomar una dosis de un «suero de Súper-Soldado». Pero ser el Capitán América tiene un precio cuando intenta acabar con un belicista y una organización terrorista."
+      "logo": "https://image.tmdb.org/t/p/w500/bPz8Dv3aUlgQH6CJz9rVH063Mfm.png",
+      "description": "Steve Rogers, un soldado militar rechazado, se transforma en el Capitán América después de tomar una dosis de un «suero de Súper-Soldado». Pero ser el Capitán América tiene un precio cuando intenta acabar con un belicista y una organización terrorista.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "runtime": "125 min",
+      "rating": 7.0,
+      "age_rating": "B"
     },
     {
       "id": "tt1300854",
@@ -382,7 +608,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/ky38H2S7bWVl46OtAH5kJv6pYAw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iVped1djsF0tvGkvnHbzsE3ZPTF.jpg",
-      "description": "El descarado y brillante empresario Tony Stark/Iron Man se enfrentará a un enemigo cuyo poder no conoce límites. Cuando Stark comprende que su enemigo ha destruido su universo personal, se embarca en una angustiosa búsqueda para encontrar a los responsables. Este viaje pondrá a prueba su entereza una y otra vez. Acorra"
+      "logo": "https://image.tmdb.org/t/p/w500/3Vo0tJwLjkSYhEKLmdEhm4CuRqk.png",
+      "description": "El descarado y brillante empresario Tony Stark/Iron Man se enfrentará a un enemigo cuyo poder no conoce límites. Cuando Stark comprende que su enemigo ha destruido su universo personal, se embarca en una angustiosa búsqueda para encontrar a los responsables. Este viaje pondrá a prueba su entereza una y otra vez. Acorra",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "runtime": "130 min",
+      "rating": 6.9,
+      "age_rating": "B"
     },
     {
       "id": "tt9114286",
@@ -397,7 +632,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/iQ4ydo7nSxIlFyq8sZcu0rCK6AN.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/83H0C66AcvkwpG2738VCTHMY9uv.jpg",
-      "description": "La reina Ramonda, Shuri, M'Baku, Okoye y las Dora Milaje luchan por proteger a su nación de las potencias mundiales que intervienen tras la muerte del Rey T'Challa. Mientras los habitantes de Wakanda se esfuerzan por embarcarse en un nuevo capítulo, los héroes deben unirse con la ayuda de Nakia y Everett Ross y forjar "
+      "logo": "https://image.tmdb.org/t/p/w500/au1WAGowPOKk4J5duTP2CWhwlX5.png",
+      "description": "La reina Ramonda, Shuri, M'Baku, Okoye y las Dora Milaje luchan por proteger a su nación de las potencias mundiales que intervienen tras la muerte del Rey T'Challa. Mientras los habitantes de Wakanda se esfuerzan por embarcarse en un nuevo capítulo, los héroes deben unirse con la ayuda de Nakia y Everett Ross y forjar ",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "runtime": "162 min",
+      "rating": 7.0,
+      "age_rating": "B"
     },
     {
       "id": "tt1228705",
@@ -411,7 +655,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/ayyJVOV5I4MGjti7nIHC3mVCagR.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7lmBufEG7P7Y1HClYK3gCxYrkgS.jpg",
-      "description": "El mundo ya sabe que el multimillonario Tony Stark (Robert Downey Jr.) es Iron Man, el superhéroe enmascarado. A pesar de las presiones del gobierno, la prensa y la opinión pública para que comparta su tecnología con el ejército, Tony es reacio a desvelar los secretos de la armadura de Iron Man, porque teme que esa inf"
+      "logo": "https://image.tmdb.org/t/p/w500/e7jxjQ7zFnCaTSMuZGlMXmmrmA1.png",
+      "description": "El mundo ya sabe que el multimillonario Tony Stark (Robert Downey Jr.) es Iron Man, el superhéroe enmascarado. A pesar de las presiones del gobierno, la prensa y la opinión pública para que comparta su tecnología con el ejército, Tony es reacio a desvelar los secretos de la armadura de Iron Man, porque teme que esa inf",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "runtime": "125 min",
+      "rating": 6.9,
+      "age_rating": "B"
     },
     {
       "id": "tt9419884",
@@ -427,7 +680,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/PnF6nvTRGLWOiLpUYnJSYGOZHx.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/AdyJH8kDm8xT8IKTlgpEC15ny4u.jpg",
-      "description": "Doctor Strange, además de recibir ayuda de aliados místicos nuevos y otros ya conocidos, atraviesa las alucinantes y peligrosas realidades alternativas del Multiverso para enfrentarse a un nuevo y misterioso adversario."
+      "logo": "https://image.tmdb.org/t/p/w500/6PaRKeCVDysn8OuwwCButVJzuh7.png",
+      "description": "Doctor Strange, además de recibir ayuda de aliados místicos nuevos y otros ya conocidos, atraviesa las alucinantes y peligrosas realidades alternativas del Multiverso para enfrentarse a un nuevo y misterioso adversario.",
+      "genres": [
+        "Fantasía",
+        "Acción",
+        "Aventura"
+      ],
+      "runtime": "126 min",
+      "rating": 7.2,
+      "age_rating": "12"
     },
     {
       "id": "tt0800369",
@@ -439,8 +701,17 @@
         "Marvel Studios' Thor"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/qFAVW4XJaxhj7PcpiUI5hhO9bOX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cDJ61O1STtbWNBwefuqVrRe3d7l.jpg",
-      "description": "El poderoso Thor es desterrado del fantástico reino de Asgard por su padre Odin debido a su arrogancia y es enviado a Midgard, la Tierra, para que viva entre los humanos. Ahí conocerá a Jane y sus amigos, y en donde aprenderá para convertirse en un gran defensor de este reino."
+      "background": "https://image.tmdb.org/t/p/w1280/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/41G1yzrJywCiTFTgmCAsQtrvLCA.png",
+      "description": "El poderoso Thor es desterrado del fantástico reino de Asgard por su padre Odin debido a su arrogancia y es enviado a Midgard, la Tierra, para que viva entre los humanos. Ahí conocerá a Jane y sus amigos, y en donde aprenderá para convertirse en un gran defensor de este reino.",
+      "genres": [
+        "Aventura",
+        "Fantasía",
+        "Acción"
+      ],
+      "runtime": "115 min",
+      "rating": 6.8,
+      "age_rating": "B"
     },
     {
       "id": "tt0800080",
@@ -455,7 +726,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/p4NYZXVtgKf6aiH65QzzkUVJcsd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xfBnQ4mgf1jYZsscJGJjr6ce0Ar.jpg",
-      "description": "El científico Bruce Banner (Edward Norton) recorre el mundo en busca de un antídoto que le permita librarse de su Alter Ego. Perseguido por el ejército y dominado por su propia rabia, es incapaz de sacarse de la cabeza a Betty Ross (Liv Tyler), por lo que decide volver a la civilización. Mientras se enfrenta a una extr"
+      "logo": "https://image.tmdb.org/t/p/w500/yDDHsFkHOjAkxgujI4e91msTfnc.png",
+      "description": "El científico Bruce Banner (Edward Norton) recorre el mundo en busca de un antídoto que le permita librarse de su Alter Ego. Perseguido por el ejército y dominado por su propia rabia, es incapaz de sacarse de la cabeza a Betty Ross (Liv Tyler), por lo que decide volver a la civilización. Mientras se enfrenta a una extr",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "runtime": "114 min",
+      "rating": 6.3,
+      "age_rating": "A"
     },
     {
       "id": "tt4154664",
@@ -469,7 +749,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/5SPa7dZ85p54xa7E9tHRmfKq5ce.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qAzYK4YPSWDc7aa4R43LcwRIAyb.jpg",
-      "description": "Capitana Marvel es, en sus orígenes, Carol Susan Jane Danvers, la hermana mayor de tres hermanos criados en una familia tradicional de Boston. Durante años tuvo que soportar el machismo de su padre hasta cumplir los 18, donde se alistó en la Fuerza Aérea de Estados Unidos, para convertirse en piloto."
+      "logo": "https://image.tmdb.org/t/p/w500/bBsiJXs7EZvfguwfpTPc4j13vKa.png",
+      "description": "Capitana Marvel es, en sus orígenes, Carol Susan Jane Danvers, la hermana mayor de tres hermanos criados en una familia tradicional de Boston. Durante años tuvo que soportar el machismo de su padre hasta cumplir los 18, donde se alistó en la Fuerza Aérea de Estados Unidos, para convertirse en piloto.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "runtime": "125 min",
+      "rating": 6.8,
+      "age_rating": "B"
     },
     {
       "id": "tt10648342",
@@ -484,7 +773,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/4gHWDa9hngo4RJy4BImChkMHooi.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jsoz1HlxczSuTx0mDl2h0lxy36l.jpg",
-      "description": "Mucho tiempo después de los eventos sucedidos en Avengers: Endgame, los Guardianes de la Galaxia deben convencer a Thor para que regrese al campo de batalla y se enfrente a un villano empeñado en matar a todas las criaturas divinas en todo el cosmos. Para luchar contra esta amenaza, Thor debe reclutar a sus amigos Valk"
+      "logo": "https://image.tmdb.org/t/p/w500/sR0hyRuXG3xnkC9pKkZvxzORQ4.png",
+      "description": "Mucho tiempo después de los eventos sucedidos en Avengers: Endgame, los Guardianes de la Galaxia deben convencer a Thor para que regrese al campo de batalla y se enfrente a un villano empeñado en matar a todas las criaturas divinas en todo el cosmos. Para luchar contra esta amenaza, Thor debe reclutar a sus amigos Valk",
+      "genres": [
+        "Fantasía",
+        "Acción",
+        "Comedia"
+      ],
+      "runtime": "119 min",
+      "rating": 6.3,
+      "age_rating": "B"
     },
     {
       "id": "tt1981115",
@@ -498,7 +796,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/cs5YLwGBCJBold74avD3NecO5Zc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5o88bbqcV5STn56jqOeovaaWbAE.jpg",
-      "description": "Cuando los Elfos Oscuros intentan hundir el universo en la oscuridad, Thor debe embarcarse en un peligroso y personal viaje que lo reunirá con la doctora Jane Foster."
+      "logo": "https://image.tmdb.org/t/p/w500/dPuqqMnBv3uvFNdxZhlcekFkQ67.png",
+      "description": "Cuando los Elfos Oscuros intentan hundir el universo en la oscuridad, Thor debe embarcarse en un peligroso y personal viaje que lo reunirá con la doctora Jane Foster.",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Fantasía"
+      ],
+      "runtime": "112 min",
+      "rating": 6.5,
+      "age_rating": "B"
     },
     {
       "id": "tt9032400",
@@ -511,7 +818,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/wPZ5n5LlzFFdO5lFJbi2qmaE6w7.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/c6H7Z4u73ir3cIoCteuhJh7UCAR.jpg",
-      "description": "Los Eternos son una raza inmortal de héroes de elite que han vivido en secreto en la Tierra durante años para proteger y formar a las civilizaciones. Una tragedia inesperada los obliga a salir de las sombras para reunirse y enfrentarse al enemigo más antiguo del hombre: los Desviantes."
+      "logo": "https://image.tmdb.org/t/p/w500/yyjTa9D1S4JMQYyUb6lA2oiokph.png",
+      "description": "Los Eternos son una raza inmortal de héroes de elite que han vivido en secreto en la Tierra durante años para proteger y formar a las civilizaciones. Una tragedia inesperada los obliga a salir de las sombras para reunirse y enfrentarse al enemigo más antiguo del hombre: los Desviantes.",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "runtime": "156 min",
+      "rating": 6.7,
+      "age_rating": "B"
     },
     {
       "id": "tt10954600",
@@ -526,7 +842,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/lKHy0ntGPdQeFwvNq8gK1D0anEr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/m8JTwHFwX7I7JY5fPe4SjqejWag.jpg",
-      "description": "Los superhéroes Scott Lang y Hope van Dyne regresan para continuar sus aventuras como Ant-Man y Wasp. Con los padres de Hope, Hank Pym y Janet van Dyne, y con la hija de Scott, Cassie Lang, la familia explora el Reino Quántico, interactúa con extrañas criaturas y se embarca en una aventura que los hará ir más allá de l"
+      "logo": "https://image.tmdb.org/t/p/w500/iY3PUr1nSOdEAhBZMCJn4fD4yJC.png",
+      "description": "Los superhéroes Scott Lang y Hope van Dyne regresan para continuar sus aventuras como Ant-Man y Wasp. Con los padres de Hope, Hank Pym y Janet van Dyne, y con la hija de Scott, Cassie Lang, la familia explora el Reino Quántico, interactúa con extrañas criaturas y se embarca en una aventura que los hará ir más allá de l",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Ciencia ficción"
+      ],
+      "runtime": "125 min",
+      "rating": 6.2,
+      "age_rating": "B"
     },
     {
       "id": "tt10676048",
@@ -541,7 +866,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/vpuuFM032yiX8tox4L84Wl9MGjG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/feSiISwgEpVzR1v3zv2n2AU4ANJ.jpg",
-      "description": "Cuando sus deberes llevan a Carol Danvers, alias Capitana Marvel, a un agujero de gusano anómalo vinculado a un revolucionario Kree, sus poderes se enredan con los de Ms. Marvel y con los de Monica Rambeau, la distanciada sobrina de Carol y astronauta de S.A.B.E.R. Juntas, deberán trabajar en sincronía para salvar al u"
+      "logo": "https://image.tmdb.org/t/p/w500/fLiEU12qHCs2xP73OgLFVVObS1k.png",
+      "description": "Cuando sus deberes llevan a Carol Danvers, alias Capitana Marvel, a un agujero de gusano anómalo vinculado a un revolucionario Kree, sus poderes se enredan con los de Ms. Marvel y con los de Monica Rambeau, la distanciada sobrina de Carol y astronauta de S.A.B.E.R. Juntas, deberán trabajar en sincronía para salvar al u",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Acción"
+      ],
+      "runtime": "105 min",
+      "rating": 5.9,
+      "age_rating": "B"
     },
     {
       "id": "tt14513804",
@@ -556,7 +890,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/pVMSRyAiye7gZ8NtuCt1qgbspY9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ce3prrjh9ZehEl5JinNqr4jIeaB.jpg",
-      "description": "Tras reunirse con el recientemente electo presidente de los Estados Unidos Thaddeus Ross, Sam se encuentra en medio de un conflicto internacional. Debe descubrir la razón de un nefasto complot mundial antes de que el verdadero artífice detrás del mismo haga que el mundo entero entre en caos."
+      "logo": "https://image.tmdb.org/t/p/w500/v1ZqN0k7prhjkSANsiqbzJT5UkU.png",
+      "description": "Tras reunirse con el recientemente electo presidente de los Estados Unidos Thaddeus Ross, Sam se encuentra en medio de un conflicto internacional. Debe descubrir la razón de un nefasto complot mundial antes de que el verdadero artífice detrás del mismo haga que el mundo entero entre en caos.",
+      "genres": [
+        "Acción",
+        "Suspense",
+        "Ciencia ficción"
+      ],
+      "runtime": "119 min",
+      "rating": 5.9,
+      "age_rating": "B"
     },
     {
       "id": "tt21617448",
@@ -568,7 +911,15 @@
         "Marvel's Inhumans: The IMAX Experience"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/cIvgEUM9DjTcgttmDkfi0sk6oxQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zJ4xmyVLYU9Lu3yfYiJNFiLL51D.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/zJ4xmyVLYU9Lu3yfYiJNFiLL51D.jpg",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "runtime": "88 min",
+      "rating": 5.2,
+      "age_rating": "PG-13"
     }
   ]
 }
