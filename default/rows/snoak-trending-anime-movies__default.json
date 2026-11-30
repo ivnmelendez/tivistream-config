@@ -23,9 +23,16 @@
         "Fantasía",
         "Aventura"
       ],
+      "genres_en": [
+        "Animation",
+        "Family",
+        "Fantasy",
+        "Adventure"
+      ],
       "runtime": "125 min",
       "rating": 8.5,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt0095327",
@@ -48,9 +55,15 @@
         "Drama",
         "Bélica"
       ],
+      "genres_en": [
+        "Animation",
+        "Drama",
+        "War"
+      ],
       "runtime": "89 min",
       "rating": 8.4,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "NR"
     },
     {
       "id": "tt0347149",
@@ -73,9 +86,15 @@
         "Animación",
         "Aventura"
       ],
+      "genres_en": [
+        "Fantasy",
+        "Animation",
+        "Adventure"
+      ],
       "runtime": "120 min",
       "rating": 8.4,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt32820897",
@@ -100,9 +119,15 @@
         "Acción",
         "Fantasía"
       ],
+      "genres_en": [
+        "Animation",
+        "Action",
+        "Fantasy"
+      ],
       "runtime": "155 min",
       "rating": 8.8,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt33175825",
@@ -123,6 +148,12 @@
         "Animación",
         "Acción",
         "Aventura",
+        "Drama"
+      ],
+      "genres_en": [
+        "Animation",
+        "Action",
+        "Adventure",
         "Drama"
       ],
       "runtime": "145 min",
@@ -150,9 +181,15 @@
         "Fantasía",
         "Animación"
       ],
+      "genres_en": [
+        "Adventure",
+        "Fantasy",
+        "Animation"
+      ],
       "runtime": "134 min",
       "rating": 8.3,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt30472557",
@@ -177,9 +214,16 @@
         "Romance",
         "Fantasía"
       ],
+      "genres_en": [
+        "Animation",
+        "Action",
+        "Romance",
+        "Fantasy"
+      ],
       "runtime": "100 min",
       "rating": 8.6,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0096283",
@@ -203,9 +247,15 @@
         "Animación",
         "Familia"
       ],
+      "genres_en": [
+        "Fantasy",
+        "Animation",
+        "Family"
+      ],
       "runtime": "86 min",
       "rating": 8.1,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "G"
     },
     {
       "id": "tt5323662",
@@ -229,9 +279,14 @@
         "Drama",
         "Romance"
       ],
+      "genres_en": [
+        "Animation",
+        "Drama",
+        "Romance"
+      ],
       "runtime": "130 min",
       "rating": 8.4,
-      "age_rating": "12"
+      "age_rating": "NR"
     },
     {
       "id": "tt0156887",
@@ -251,9 +306,14 @@
         "Animación",
         "Suspense"
       ],
+      "genres_en": [
+        "Animation",
+        "Thriller"
+      ],
       "runtime": "81 min",
       "rating": 8.3,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0094625",
@@ -273,6 +333,11 @@
         "Animación",
         "Ciencia ficción",
         "Acción"
+      ],
+      "genres_en": [
+        "Animation",
+        "Science Fiction",
+        "Action"
       ],
       "runtime": "124 min",
       "rating": 7.9,
@@ -298,9 +363,15 @@
         "Animación",
         "Ciencia ficción"
       ],
+      "genres_en": [
+        "Action",
+        "Animation",
+        "Science Fiction"
+      ],
       "runtime": "85 min",
       "rating": 7.9,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "NR"
     },
     {
       "id": "tt6587046",
@@ -324,9 +395,15 @@
         "Fantasía",
         "Drama"
       ],
+      "genres_en": [
+        "Animation",
+        "Fantasy",
+        "Drama"
+      ],
       "runtime": "124 min",
       "rating": 7.4,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt0851578",
@@ -349,9 +426,15 @@
         "Ciencia ficción",
         "Suspense"
       ],
+      "genres_en": [
+        "Animation",
+        "Science Fiction",
+        "Thriller"
+      ],
       "runtime": "90 min",
       "rating": 7.8,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0097814",
@@ -375,9 +458,15 @@
         "Familia",
         "Fantasía"
       ],
+      "genres_en": [
+        "Animation",
+        "Family",
+        "Fantasy"
+      ],
       "runtime": "102 min",
       "rating": 7.8,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "G"
     },
     {
       "id": "tt0092067",
@@ -401,9 +490,16 @@
         "Animación",
         "Acción"
       ],
+      "genres_en": [
+        "Adventure",
+        "Fantasy",
+        "Animation",
+        "Action"
+      ],
       "runtime": "126 min",
       "rating": 8.0,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt0876563",
@@ -426,9 +522,15 @@
         "Fantasía",
         "Familia"
       ],
+      "genres_en": [
+        "Animation",
+        "Fantasy",
+        "Family"
+      ],
       "runtime": "103 min",
       "rating": 7.8,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "G"
     },
     {
       "id": "tt0087544",
@@ -451,9 +553,15 @@
         "Animación",
         "Fantasía"
       ],
+      "genres_en": [
+        "Adventure",
+        "Animation",
+        "Fantasy"
+      ],
       "runtime": "116 min",
       "rating": 7.9,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt16428256",
@@ -476,9 +584,16 @@
         "Aventura",
         "Fantasía"
       ],
+      "genres_en": [
+        "Animation",
+        "Drama",
+        "Adventure",
+        "Fantasy"
+      ],
       "runtime": "121 min",
       "rating": 7.9,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt7236034",
@@ -501,9 +616,13 @@
         "Drama",
         "Romance"
       ],
+      "genres_en": [
+        "Animation",
+        "Drama",
+        "Romance"
+      ],
       "runtime": "108 min",
-      "rating": 8.3,
-      "age_rating": "7"
+      "rating": 8.3
     },
     {
       "id": "tt2013293",
@@ -528,9 +647,15 @@
         "Historia",
         "Romance"
       ],
+      "genres_en": [
+        "Animation",
+        "Drama",
+        "History",
+        "Romance"
+      ],
       "runtime": "125 min",
       "rating": 7.8,
-      "age_rating": "7"
+      "age_rating": "PG-13"
     },
     {
       "id": "tt1568921",
@@ -554,9 +679,15 @@
         "Animación",
         "Familia"
       ],
+      "genres_en": [
+        "Fantasy",
+        "Animation",
+        "Family"
+      ],
       "runtime": "95 min",
       "rating": 7.7,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "G"
     },
     {
       "id": "tt0259534",
@@ -576,6 +707,12 @@
         "Acción",
         "Aventura",
         "Fantasía"
+      ],
+      "genres_en": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy"
       ],
       "runtime": "135 min",
       "rating": 8.3,
@@ -603,9 +740,15 @@
         "Fantasía",
         "Romance"
       ],
+      "genres_en": [
+        "Animation",
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
       "runtime": "111 min",
       "rating": 8.0,
-      "age_rating": "APTA"
+      "age_rating": "PG-13"
     },
     {
       "id": "tt0169858",
@@ -628,9 +771,16 @@
         "Drama",
         "Fantasía"
       ],
+      "genres_en": [
+        "Animation",
+        "Science Fiction",
+        "Drama",
+        "Fantasy"
+      ],
       "runtime": "87 min",
       "rating": 8.3,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "NR"
     },
     {
       "id": "tt0193253",
@@ -650,6 +800,11 @@
         "Animación",
         "Suspense",
         "Ciencia ficción"
+      ],
+      "genres_en": [
+        "Animation",
+        "Thriller",
+        "Science Fiction"
       ],
       "runtime": "102 min",
       "rating": 7.4,
@@ -677,9 +832,14 @@
         "Drama",
         "Familia"
       ],
+      "genres_en": [
+        "Animation",
+        "Drama",
+        "Family"
+      ],
       "runtime": "111 min",
       "rating": 7.9,
-      "age_rating": "7"
+      "age_rating": "G"
     },
     {
       "id": "tt2576852",
@@ -704,9 +864,14 @@
         "Drama",
         "Fantasía"
       ],
+      "genres_en": [
+        "Animation",
+        "Drama",
+        "Fantasy"
+      ],
       "runtime": "137 min",
       "rating": 8.1,
-      "age_rating": "APTA"
+      "age_rating": "PG"
     },
     {
       "id": "tt0388473",
@@ -729,9 +894,15 @@
         "Drama",
         "Comedia"
       ],
+      "genres_en": [
+        "Animation",
+        "Drama",
+        "Comedy"
+      ],
       "runtime": "92 min",
       "rating": 7.9,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt0452039",
@@ -754,9 +925,14 @@
         "Comedia",
         "Drama"
       ],
+      "genres_en": [
+        "Animation",
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
       "runtime": "103 min",
-      "rating": 7.5,
-      "age_rating": "R 18+"
+      "rating": 7.5
     },
     {
       "id": "tt0104652",
@@ -779,9 +955,14 @@
         "Aventura",
         "Fantasía"
       ],
+      "genres_en": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
       "runtime": "93 min",
       "rating": 7.8,
-      "age_rating": "A"
+      "age_rating": "PG"
     },
     {
       "id": "tt14521412",
@@ -813,9 +994,16 @@
         "Drama",
         "Ciencia ficción"
       ],
+      "genres_en": [
+        "Fantasy",
+        "Animation",
+        "Drama",
+        "Science Fiction"
+      ],
       "runtime": "104 min",
       "rating": 7.8,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "NR"
     },
     {
       "id": "tt5311514",
@@ -839,9 +1027,15 @@
         "Romance",
         "Drama"
       ],
+      "genres_en": [
+        "Animation",
+        "Romance",
+        "Drama"
+      ],
       "runtime": "106 min",
       "rating": 8.5,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt5595168",
@@ -864,9 +1058,15 @@
         "Ciencia ficción",
         "Acción"
       ],
+      "genres_en": [
+        "Animation",
+        "Science Fiction",
+        "Action"
+      ],
       "runtime": "115 min",
       "rating": 6.8,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt0983213",
@@ -891,9 +1091,14 @@
         "Romance",
         "Drama"
       ],
+      "genres_en": [
+        "Animation",
+        "Romance",
+        "Drama"
+      ],
       "runtime": "63 min",
       "rating": 7.3,
-      "age_rating": "A"
+      "age_rating": "PG"
     },
     {
       "id": "tt2140203",
@@ -916,6 +1121,12 @@
         "Familia",
         "Drama",
         "Fantasía"
+      ],
+      "genres_en": [
+        "Animation",
+        "Family",
+        "Drama",
+        "Fantasy"
       ],
       "runtime": "117 min",
       "rating": 8.2,
@@ -943,9 +1154,15 @@
         "Aventura",
         "Ciencia ficción"
       ],
+      "genres_en": [
+        "Action",
+        "Animation",
+        "Adventure",
+        "Science Fiction"
+      ],
       "runtime": "97 min",
       "rating": 6.9,
-      "age_rating": "16"
+      "age_rating": "R"
     },
     {
       "id": "tt7451284",
@@ -966,9 +1183,14 @@
         "Acción",
         "Ciencia ficción"
       ],
+      "genres_en": [
+        "Animation",
+        "Action",
+        "Science Fiction"
+      ],
       "runtime": "85 min",
       "rating": 5.9,
-      "age_rating": "7"
+      "age_rating": "PG-13"
     },
     {
       "id": "tt0347618",
@@ -992,9 +1214,15 @@
         "Animación",
         "Drama"
       ],
+      "genres_en": [
+        "Adventure",
+        "Fantasy",
+        "Animation",
+        "Drama"
+      ],
       "runtime": "75 min",
       "rating": 7.1,
-      "age_rating": "APTA"
+      "age_rating": "G"
     }
   ]
 }
