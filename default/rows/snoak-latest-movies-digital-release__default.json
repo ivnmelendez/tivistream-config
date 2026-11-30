@@ -7,7 +7,13 @@
       "year": 2026,
       "tmdb_id": 1295722,
       "poster": "https://image.tmdb.org/t/p/w500/zUfJUgBqc5enC4EXQOKrIdkYjba.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1kFyvXG0WEfFfsJh7SL6ZMnksy6.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/1kFyvXG0WEfFfsJh7SL6ZMnksy6.jpg",
+      "genres": [
+        "Comedia"
+      ],
+      "runtime": "96 min",
+      "rating": 4.3,
+      "age_rating": "12"
     },
     {
       "id": "tt27419420",
@@ -17,7 +23,15 @@
       "tmdb_id": 1153576,
       "poster": "https://image.tmdb.org/t/p/w500/j9Ukn1hRqSyv5qhHgDHd1s1Dhsg.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zDE9hd1SG9695YncbZGjSf7Z9Jk.jpg",
-      "description": "En 1993, los distanciados luchadores Ryu y Ken Masters se ven obligados a volver a la acción cuando la misteriosa Chun-Li los recluta para el próximo Torneo Mundial de Guerreros."
+      "logo": "https://image.tmdb.org/t/p/w500/qoyIWgvedhBFmoRFSoCPIFF3as8.png",
+      "description": "En 1993, los distanciados luchadores Ryu y Ken Masters se ven obligados a volver a la acción cuando la misteriosa Chun-Li los recluta para el próximo Torneo Mundial de Guerreros.",
+      "genres": [
+        "Acción",
+        "Fantasía"
+      ],
+      "runtime": "120 min",
+      "rating": 6.4,
+      "age_rating": "B"
     },
     {
       "id": "tt36413910",
@@ -26,10 +40,20 @@
       "year": 2026,
       "tmdb_id": 1458300,
       "alt_titles": [
-        "Mosquito Bowl"
+        "The Mosquito Bowl: Un partido en plena guerra",
+        "The Mosquito Bowl: A Game of Life and Death in World War II"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/zbT4sxoCEeFWlQG4SC5X9Q8v6PC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k2djfMwL3LhpvZMfPN7IFX4DG5N.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/uYjAyQJTsZMyVvAWsjnXQaci4Zj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8bkj7JpmA9q4ir856jxdVIzJo9F.png",
+      "description": "Tras el ataque a Pearl Harbor, cuatro atletas universitarios se unen a la Marina estadounidense y descubren la fuerza de la hermandad y el costo de la guerra.",
+      "genres": [
+        "Bélica",
+        "Drama"
+      ],
+      "runtime": "129 min",
+      "rating": 7.5,
+      "age_rating": "R"
     },
     {
       "id": "tt29611136",
@@ -41,8 +65,17 @@
         "El hombre de mis fantasias"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/rdukIaIVFRrjy51jIdd5PTKwhKv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
-      "description": "Una pescadora vive en la periferia de un pueblo costero; es soltera, apestosa y objeto de burlas constantes. Un día, harta de sus estirados y estrechos vecinos, encarga un marido de mimbre para ella."
+      "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/edYXpYo4TgEirZuMeKTSkOkF96p.png",
+      "description": "Una pescadora vive en la periferia de un pueblo costero; es soltera, apestosa y objeto de burlas constantes. Un día, harta de sus estirados y estrechos vecinos, encarga un marido de mimbre para ella.",
+      "genres": [
+        "Romance",
+        "Fantasía",
+        "Comedia"
+      ],
+      "runtime": "105 min",
+      "rating": 7.5,
+      "age_rating": "16"
     },
     {
       "id": "tt32213169",
@@ -53,9 +86,16 @@
       "alt_titles": [
         "El camino del pequeño guerrero"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/uh9hCepFpB2xvLUeYSZKrjcjnvk.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/90ZboGgICWBdAojHVXyVuMypeko.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
-      "description": "Jake es un SEAL herido que se vuelve el mentor de su tímido sobrino, Marc. Jake usa principios militares para enseñarle a Marc a ser un pequeño guerrero al entrar a la secundaria."
+      "logo": "https://image.tmdb.org/t/p/w500/yunrtP5iXD3PAHbkusldyu28Sjq.png",
+      "description": "Jake es un SEAL herido que se vuelve el mentor de su tímido sobrino, Marc. Jake usa principios militares para enseñarle a Marc a ser un pequeño guerrero al entrar a la secundaria.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "107 min",
+      "rating": 8.0,
+      "age_rating": "B"
     },
     {
       "id": "tt37510326",
@@ -65,11 +105,20 @@
       "tmdb_id": 1281331,
       "alt_titles": [
         "El poder de la red",
+        "El precio de la red",
         "The Social Network Part 2"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/ls1KWflioSJgCcKhDr6ykvYmgbI.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/i1oqIRjI7DKhHBtJkWu1qbPDUoJ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wXTaGcqX3jvdXSKCJAkl5jZyrKp.jpg",
-      "description": "Explora las prácticas internas de Facebook, la difusión de información falsa, el impacto en la salud mental de los adolescentes y la conexión con los eventos del 6 de enero en el Capitolio."
+      "logo": "https://image.tmdb.org/t/p/w500/eb7GpwKOFBpfS3alvE8wGJgYHkt.png",
+      "description": "Explora las prácticas internas de Facebook, la difusión de información falsa, el impacto en la salud mental de los adolescentes y la conexión con los eventos del 6 de enero en el Capitolio.",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "runtime": "113 min",
+      "rating": 6.9,
+      "age_rating": "B"
     },
     {
       "id": "tt35410859",
@@ -82,7 +131,13 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/9L7ND90Rl6RANG5l0Z5ZfsI3RET.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
-      "description": "Los Gheorghiu, una pareja rumano-noruega muy religiosa, se instalan en un pueblo situado en un remoto fiordo, donde entablan una estrecha relación con sus vecinos, los Halberg. Sus hijos se hacen amigos a pesar de las diferencias en su educación. Cuando la adolescente Elia Gheorghiu aparece en el colegio con algunos mo"
+      "description": "Los Gheorghiu, una pareja rumano-noruega muy religiosa, se instalan en un pueblo situado en un remoto fiordo, donde entablan una estrecha relación con sus vecinos, los Halberg. Sus hijos se hacen amigos a pesar de las diferencias en su educación. Cuando la adolescente Elia Gheorghiu aparece en el colegio con algunos mo",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "146 min",
+      "rating": 7.2,
+      "age_rating": "B-15"
     },
     {
       "id": "tt9213874",
@@ -90,8 +145,20 @@
       "title": "Breeder",
       "year": 2026,
       "tmdb_id": 1496696,
+      "alt_titles": [
+        "El criadero"
+      ],
       "poster": "https://image.tmdb.org/t/p/w500/alsb3UC17kxIcytLWvwkmL0STgU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jcM2nzRn8lIi3q3mQPxoWsqOUa8.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yAQ0gAf8ea04FLrKkbZsNmXRqv5.png",
+      "description": "Un estudiante desesperado por financiar su investigación recurre a una adinerada ex criadora de perros. Pero su oferta oculta una retorcida condición.",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "runtime": "97 min",
+      "rating": 7.1,
+      "age_rating": "R"
     },
     {
       "id": "tt39316936",
@@ -104,8 +171,16 @@
         "Bronca Navidad"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/1oljTBjhbuIzd6UDRAhVpvbxxnY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x6kwEsxxqLIoqpIrZOXRV0LORqm.jpg",
-      "description": "Los editores rivales Ryan Mitchell y Hannah Hendricks quedan atrapados en una tormenta de nieve y deben compartir un auto alquilado para ir a Nueva York, donde los espera un contrato que salvará sus carreras. Se acumulan los percances en el camino y las desviaciones obligadas, mas el espíritu navideño derrite su feroz "
+      "background": "https://image.tmdb.org/t/p/w1280/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zXUYAIEO90v1GLvIa7PMaevRxNp.png",
+      "description": "Los editores rivales Ryan Mitchell y Hannah Hendricks quedan atrapados en una tormenta de nieve y deben compartir un auto alquilado para ir a Nueva York, donde los espera un contrato que salvará sus carreras. Se acumulan los percances en el camino y las desviaciones obligadas, mas el espíritu navideño derrite su feroz ",
+      "genres": [
+        "Romance",
+        "Comedia"
+      ],
+      "runtime": "110 min",
+      "rating": 6.1,
+      "age_rating": "PG-13"
     },
     {
       "id": "tt18351090",
@@ -117,8 +192,17 @@
         "Perfectos mentirosos"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/1amYmUeoBi23kGcR2pWQclEzXk2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mdBElS5YjpZPkB9DNYjgxwWgXcv.jpg",
-      "description": "Sigue a Jude Derry en una universidad elitista donde busca desenmascarar los secretos de los poderosos hermanos Cash, mientras se ve envuelta en engaños, tensión y un triángulo amoroso."
+      "background": "https://image.tmdb.org/t/p/w1280/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/vd2CO9DIrwa73eruJ27elB9YWIJ.png",
+      "description": "Sigue a Jude Derry en una universidad elitista donde busca desenmascarar los secretos de los poderosos hermanos Cash, mientras se ve envuelta en engaños, tensión y un triángulo amoroso.",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Suspense"
+      ],
+      "runtime": "108 min",
+      "rating": 7.1,
+      "age_rating": "14"
     },
     {
       "id": "tt14413964",
@@ -131,7 +215,17 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/5f69fuZBiPoa8H1AJ3UHH4AztOb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-      "description": "Culpada de hacer travesuras mágicas en el Royal Ball, la hermanastra Lilith convierte a su hermana en una rana. Debe trabajar con Cenicienta y un troll para salvar el reino y demostrar que los villanos también merecen un final feliz."
+      "logo": "https://image.tmdb.org/t/p/w500/vpTNZP6kboscnBlMJBf1rC27RMx.png",
+      "description": "Culpada de hacer travesuras mágicas en el Royal Ball, la hermanastra Lilith convierte a su hermana en una rana. Debe trabajar con Cenicienta y un troll para salvar el reino y demostrar que los villanos también merecen un final feliz.",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Comedia",
+        "Aventura"
+      ],
+      "runtime": "107 min",
+      "rating": 7.2,
+      "age_rating": "7"
     },
     {
       "id": "tt38258118",
@@ -140,7 +234,15 @@
       "year": 2026,
       "tmdb_id": 1615596,
       "poster": "https://image.tmdb.org/t/p/w500/wXVYDQl2ENk3NhT1ETS4C8cAEOC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/34eWzsWpZa17DqT8KeL5InlvRK7.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/34eWzsWpZa17DqT8KeL5InlvRK7.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zpR8JisFyRjCCtva7hjYyxfELpz.png",
+      "genres": [
+        "Acción",
+        "Suspense",
+        "Crimen"
+      ],
+      "runtime": "91 min",
+      "rating": 6.2
     },
     {
       "id": "tt37096260",
@@ -153,7 +255,13 @@
         "The Things Left Unspoken"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/sK4MZKEzQk5ajgLKI8QnU129UdY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pBeB38aB3FfzPqCrSoxZpvLHxjt.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/pBeB38aB3FfzPqCrSoxZpvLHxjt.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "114 min",
+      "rating": 6.9,
+      "age_rating": "19"
     },
     {
       "id": "tt24818230",
@@ -163,7 +271,16 @@
       "tmdb_id": 1131943,
       "poster": "https://image.tmdb.org/t/p/w500/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
-      "description": "Inspirada en la vida del aclamado ícono, Madden presenta la trayectoria de John Madden, de ganar el Super Bowl con Al Davis y los Raiders a ser una voz reconocida en el fútbol americano y crear el videojuego Madden NFL. Celebra a una mente brillante, cuyo espíritu y personalidad únicos, junto con el ímpetu de su esposa"
+      "logo": "https://image.tmdb.org/t/p/w500/jNbyhCjMpaTuofzIGiUvsjJs2eI.png",
+      "description": "Inspirada en la vida del aclamado ícono, Madden presenta la trayectoria de John Madden, de ganar el Super Bowl con Al Davis y los Raiders a ser una voz reconocida en el fútbol americano y crear el videojuego Madden NFL. Celebra a una mente brillante, cuyo espíritu y personalidad únicos, junto con el ímpetu de su esposa",
+      "genres": [
+        "Drama",
+        "Historia",
+        "Comedia"
+      ],
+      "runtime": "112 min",
+      "rating": 6.5,
+      "age_rating": "R"
     },
     {
       "id": "tt37020296",
@@ -174,9 +291,17 @@
       "alt_titles": [
         "Un monstruo amable"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/rv3PprTMvEf317skaiTeEYAfJcr.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/br2GebsxEsK6cpUgMIQFOBMJcVY.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/A8ZP4aE0gq9FrHydF9HU4LCmrtF.jpg",
-      "description": "Lucy y Philip son felices: acaban de mudarse con su hijo a una casa de campo cerca de Múnich. Una mañana, su vida da un vuelco cuando la policía se presenta en su domicilio para detener a Philip y confiscar sus ordenadores. Conmocionada, Lucy busca la verdad sobre su marido. ¿Quién es realmente? ¿Debe alejarlo de su hi"
+      "logo": "https://image.tmdb.org/t/p/w500/yUZDqNwWMHTeA95pMJqRLQLSxk0.png",
+      "description": "Lucy y Philip son felices: acaban de mudarse con su hijo a una casa de campo cerca de Múnich. Una mañana, su vida da un vuelco cuando la policía se presenta en su domicilio para detener a Philip y confiscar sus ordenadores. Conmocionada, Lucy busca la verdad sobre su marido. ¿Quién es realmente? ¿Debe alejarlo de su hi",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "runtime": "115 min",
+      "rating": 6.8,
+      "age_rating": "16"
     },
     {
       "id": "tt6611324",
@@ -185,11 +310,19 @@
       "year": 2026,
       "tmdb_id": 1551025,
       "alt_titles": [
-        "Como proteger a una estrella"
+        "Cómo proteger a una estrella"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/wQUXEPumBrVJR3Fe9h0xnwcnyFp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-      "description": "En esta comedia romántica llena de acción, una guardaespaldas (Leighton Meester) se enamora del famoso actor (Jared Padalecki) al que debe proteger durante Navidad."
+      "logo": "https://image.tmdb.org/t/p/w500/kehvh3B2V1xJpFHoPAwr3wjbGNp.png",
+      "description": "En esta comedia romántica llena de acción, una guardaespaldas (Leighton Meester) se enamora del famoso actor (Jared Padalecki) al que debe proteger durante Navidad.",
+      "genres": [
+        "Romance",
+        "Comedia"
+      ],
+      "runtime": "109 min",
+      "rating": 6.8,
+      "age_rating": "PG-13"
     },
     {
       "id": "tt14129116",
@@ -201,9 +334,18 @@
         "Maestros Del Crimen",
         "Talento para matar"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/mstDPKNKgSGFvVFVdfzeMNkcyw2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
-      "description": "Un joven viaja de Nueva York a Suiza para intentar convencer a la aclamada autora de novelas de suspense Patricia Highsmith de que escriba una última entrega de su serie sobre Tom Ripley; sus esfuerzos, sin embargo, van tornándose poco a poco más siniestros."
+      "logo": "https://image.tmdb.org/t/p/w500/mtrj1JEaLllN63oLSAXQVLCPvhB.png",
+      "description": "Un joven viaja de Nueva York a Suiza para intentar convencer a la aclamada autora de novelas de suspense Patricia Highsmith de que escriba una última entrega de su serie sobre Tom Ripley; sus esfuerzos, sin embargo, van tornándose poco a poco más siniestros.",
+      "genres": [
+        "Suspense",
+        "Drama",
+        "Crimen"
+      ],
+      "runtime": "106 min",
+      "rating": 7.2,
+      "age_rating": "R"
     },
     {
       "id": "tt27803347",
@@ -215,7 +357,14 @@
         "The Optimist: The Bravest Act Is Truth"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/kQvgYd8GaYkoovQZmE8IkbAMg2d.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d162vjYEHGEGw2XqxH487bnEkfG.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/d162vjYEHGEGw2XqxH487bnEkfG.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/veW9f6aVLLBmdKu5rndxBpLY8gd.png",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "102 min",
+      "rating": 6.4,
+      "age_rating": "NR"
     },
     {
       "id": "tt29256561",
@@ -228,7 +377,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/31Xvjl1aYKd7sBwUmV0VJYiIly2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/r5RYEmZzm1Z6imS7XfiKPnMlyc7.jpg",
-      "description": "Cuando una milicia de hostiles no identificados coordina un golpe de Estado contra Estados Unidos, el presidente debe contraatacar empleando las capacidades ofensivas —altamente clasificadas— de su limusina blindada, apodada «La Bestia»."
+      "logo": "https://image.tmdb.org/t/p/w500/8cnahr30h0364ghPi5WooumtpTe.png",
+      "description": "Cuando una milicia de hostiles no identificados coordina un golpe de Estado contra Estados Unidos, el presidente debe contraatacar empleando las capacidades ofensivas —altamente clasificadas— de su limusina blindada, apodada «La Bestia».",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "runtime": "99 min",
+      "rating": 5.2,
+      "age_rating": "R"
     },
     {
       "id": "tt33184695",
@@ -240,7 +397,14 @@
         "Rolling Loud"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/kx4ippA15v1Qc1xZjsjrb2r8NQZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eQC3h5fyEjNhSULe7yQlFaDkSub.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/eQC3h5fyEjNhSULe7yQlFaDkSub.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/yn2wPM0tE4r85yGPQ74KDb3vT0l.png",
+      "genres": [
+        "Comedia"
+      ],
+      "runtime": "99 min",
+      "rating": 8.0,
+      "age_rating": "R"
     },
     {
       "id": "tt33764258",
@@ -254,7 +418,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/sRxbUe5FB25Gde0e2FnwwSckpXb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
-      "description": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite."
+      "logo": "https://image.tmdb.org/t/p/w500/is9LO2rtFM2T43XOYw2HGQ2ECo2.png",
+      "description": "Odiseo, el legendario rey de Ítaca, emprende un largo y peligroso viaje de regreso a casa tras la guerra de Troya. A lo largo de su travesía, se ve obligado a enfrentarse a los caprichos de los dioses, a monstruos mitológicos y a pruebas que ponen a prueba su astucia y su humanidad hasta el límite.",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Fantasía"
+      ],
+      "runtime": "173 min",
+      "rating": 8.0,
+      "age_rating": "B"
     },
     {
       "id": "tt29870331",
@@ -263,7 +436,15 @@
       "year": 2026,
       "tmdb_id": 1401433,
       "poster": "https://image.tmdb.org/t/p/w500/6uKZM73i8HnR3wmrGWzxHtjmvYb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1SlHgHdWLvGowW91Uy4tfWfrbFf.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/1SlHgHdWLvGowW91Uy4tfWfrbFf.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/xVWVNt8jM4uIQxfq15nM0oztVMC.png",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "runtime": "91 min",
+      "rating": 5.8,
+      "age_rating": "R"
     },
     {
       "id": "tt20564678",
@@ -272,7 +453,14 @@
       "year": 2026,
       "tmdb_id": 1599668,
       "poster": "https://image.tmdb.org/t/p/w500/iYMX7oUGxHn6Z9pSqcAgl5r0E4N.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jdb7kGp1UE1dot7rtCZlPuY4b6W.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/jdb7kGp1UE1dot7rtCZlPuY4b6W.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/kqG7240RVtD9O3q89JYc8TX03fD.png",
+      "genres": [
+        "Bélica"
+      ],
+      "runtime": "89 min",
+      "rating": 6.4,
+      "age_rating": "15"
     },
     {
       "id": "tt36842933",
@@ -284,7 +472,14 @@
         "Juste une illusion"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/ku7zVdj7yUZn71cG6YvCoC3Rxjm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l1fhfzNclQcp4oBz550KMY0CTre.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/l1fhfzNclQcp4oBz550KMY0CTre.jpg",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "runtime": "119 min",
+      "rating": 7.3,
+      "age_rating": "ATP"
     },
     {
       "id": "tt37495239",
@@ -296,7 +491,15 @@
         "L'enfant du désert"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/PODwO3sxLAMU9NyffIdYOzxYVW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/raTby3MY67GCHiF1S0VSwq01fds.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/raTby3MY67GCHiF1S0VSwq01fds.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/mNF5zIqq9d9aqgAaiQyvJAnuSnw.png",
+      "genres": [
+        "Aventura",
+        "Familia"
+      ],
+      "runtime": "92 min",
+      "rating": 7.3,
+      "age_rating": "6"
     },
     {
       "id": "tt34798706",
@@ -305,7 +508,16 @@
       "year": 2026,
       "tmdb_id": 1528830,
       "poster": "https://image.tmdb.org/t/p/w500/yhHRpLhtaFXGYMsE5LuaRvZYs77.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ptLT3O7XmXOLplR8T0e9ykGcw8l.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/ptLT3O7XmXOLplR8T0e9ykGcw8l.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/8X8qgR0bK2CZsUdCyNuuRhG5aty.png",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "runtime": "94 min",
+      "rating": 6.7,
+      "age_rating": "15"
     },
     {
       "id": "tt38213251",
@@ -316,9 +528,17 @@
       "alt_titles": [
         "HTLD"
       ],
-      "poster": "https://image.tmdb.org/t/p/w500/zhxlzxBlO1sWB1rPn7RmAoeQ2na.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
-      "description": "La antigua estrella del country Misty Jones sale de su retiro de 20 años para investigar la desaparición de su sobrina, Charlie Heart, una prometedora cantante, y acaba enfrentándose tanto a su propio pasado como al lado más turbio de Nashville. Su búsqueda la lleva a descubrir una ciudad donde nadie, ni siquiera ella,"
+      "logo": "https://image.tmdb.org/t/p/w500/rKJfXPDkWPsGRuk3axzTAdANZdn.png",
+      "description": "La antigua estrella del country Misty Jones sale de su retiro de 20 años para investigar la desaparición de su sobrina, Charlie Heart, una prometedora cantante, y acaba enfrentándose tanto a su propio pasado como al lado más turbio de Nashville. Su búsqueda la lleva a descubrir una ciudad donde nadie, ni siquiera ella,",
+      "genres": [
+        "Suspense",
+        "Misterio"
+      ],
+      "runtime": "114 min",
+      "rating": 6.2,
+      "age_rating": "R"
     },
     {
       "id": "tt15095848",
@@ -332,7 +552,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/bFw3y0v6xl24qxG36ve1ZjNnufo.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
-      "description": "La valiente Judy Heumann convierte su indignación en revolución. En 1977, manifestantes por los derechos de las personas con discapacidad y ella levantaron la voz: El sistema es el que está roto, nosotros no."
+      "logo": "https://image.tmdb.org/t/p/w500/sdIIS17AbNWYDOtmmSiOsSNvyDG.png",
+      "description": "La valiente Judy Heumann convierte su indignación en revolución. En 1977, manifestantes por los derechos de las personas con discapacidad y ella levantaron la voz: El sistema es el que está roto, nosotros no.",
+      "genres": [
+        "Drama",
+        "Historia"
+      ],
+      "runtime": "127 min",
+      "rating": 6.8,
+      "age_rating": "B-15"
     },
     {
       "id": "tt37675123",
@@ -342,7 +570,16 @@
       "tmdb_id": 1518204,
       "poster": "https://image.tmdb.org/t/p/w500/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/51fGmBW7WjyJouP9TjIcxRpCUNk.jpg",
-      "description": "Veinte años después de su increíble encuentro con un alienígena, Petey sigue estancado en el pasado. Hasta que, por alguna extraña razón, su viejo amigo vuelve..."
+      "logo": "https://image.tmdb.org/t/p/w500/nc5MVDGX2TOBRSYNYNhxUeULrQv.png",
+      "description": "Veinte años después de su increíble encuentro con un alienígena, Petey sigue estancado en el pasado. Hasta que, por alguna extraña razón, su viejo amigo vuelve...",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Comedia"
+      ],
+      "runtime": "107 min",
+      "rating": 6.3,
+      "age_rating": "PG-13"
     },
     {
       "id": "tt37202764",
@@ -354,7 +591,14 @@
         "Τελευταία Κλήση"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/cLgbupB4xCyBnGeiDOfYXepM632.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/al0jSjK6p44ayWX8z4K3YS3dbjF.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/al0jSjK6p44ayWX8z4K3YS3dbjF.jpg",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "runtime": "96 min",
+      "rating": 7.2,
+      "age_rating": "15"
     },
     {
       "id": "tt39313557",
@@ -363,12 +607,20 @@
       "year": 2026,
       "tmdb_id": 1757174,
       "alt_titles": [
-        "El Intercambio Navideño",
+        "El intercambio navideño",
         "Bara till jul"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/xKhsKS0VY21uHXTBk5Wyrx9VfPZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tNoB9ptCmp8bzdanndxswxrOfG6.jpg",
-      "description": "En Navidad, una joven citadina vuelve a su pueblo a encargarse de la tienda familiar para que su hermana trabaje en Estocolmo…, y a ambas les atrae la idea de empezar de cero."
+      "background": "https://image.tmdb.org/t/p/w1280/tiwSeVdbQSEb1FgjQbZvIGrYvLo.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/pkz9sk8HZxSZx9ftu8u4ix3lcLw.png",
+      "description": "En Navidad, una joven citadina vuelve a su pueblo a encargarse de la tienda familiar para que su hermana trabaje en Estocolmo…, y a ambas les atrae la idea de empezar de cero.",
+      "genres": [
+        "Romance",
+        "Comedia"
+      ],
+      "runtime": "103 min",
+      "rating": 6.6,
+      "age_rating": "C"
     },
     {
       "id": "tt38420997",
@@ -377,10 +629,20 @@
       "year": 2026,
       "tmdb_id": 1559980,
       "alt_titles": [
+        "Góspel de Navidad",
         "Tyler Perry's The Gospel of Christmas"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/kzTJg0zhWJRDHJPYEpSqxkFigTv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/6mRDZI1G1DtOB17SDEJDA3sfDQo.png",
+      "genres": [
+        "Música",
+        "Familia",
+        "Drama"
+      ],
+      "runtime": "103 min",
+      "rating": 6.9,
+      "age_rating": "PG"
     },
     {
       "id": "tt46082332",
@@ -389,7 +651,13 @@
       "year": 2026,
       "tmdb_id": 1772726,
       "poster": "https://image.tmdb.org/t/p/w500/kPId5qdaCPVOSeZYHaYXFYQmEFy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kLs8iYrujY0IhTSag1wkiiAFpKl.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/kLs8iYrujY0IhTSag1wkiiAFpKl.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/zcTwep9Y5MvJmN9N6EmnZ5DxmrV.png",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": "132 min",
+      "rating": 6.0
     },
     {
       "id": "tt7526136",
@@ -403,7 +671,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/kVDHPDggier9ciMc8Xglinq1jWv.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
-      "description": "Tras un terrible accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate, Odin, quedan varados en lo profundo de la naturaleza salvaje de Alaska. Juntos, se ven obligados a librar una brutal lucha por la supervivencia contra los elementos."
+      "logo": "https://image.tmdb.org/t/p/w500/uy3RZNEMpNK0T0oNn1s6JgOFntZ.png",
+      "description": "Tras un terrible accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate, Odin, quedan varados en lo profundo de la naturaleza salvaje de Alaska. Juntos, se ven obligados a librar una brutal lucha por la supervivencia contra los elementos.",
+      "genres": [
+        "Aventura",
+        "Suspense"
+      ],
+      "runtime": "101 min",
+      "rating": 7.9,
+      "age_rating": "B"
     },
     {
       "id": "tt36586020",
@@ -418,7 +694,14 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/vnQtwToGRWTuHdLltq3hNdbXkii.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
-      "description": "Bela, una niña de ocho años que vive en un hogar con problemas matrimoniales, enfrenta a una entidad siniestra que sale de su armario. La presencia, a quien llama «otra mamá», se vuelve cada vez más amenazante para ella y su familia."
+      "logo": "https://image.tmdb.org/t/p/w500/ucJJl3ddTi83DqXgGEoblci3uBg.png",
+      "description": "Bela, una niña de ocho años que vive en un hogar con problemas matrimoniales, enfrenta a una entidad siniestra que sale de su armario. La presencia, a quien llama «otra mamá», se vuelve cada vez más amenazante para ella y su familia.",
+      "genres": [
+        "Terror"
+      ],
+      "runtime": "93 min",
+      "rating": 6.6,
+      "age_rating": "B"
     },
     {
       "id": "tt32329539",
@@ -426,9 +709,17 @@
       "title": "Crawlers",
       "year": 2026,
       "tmdb_id": 1376400,
-      "poster": "https://image.tmdb.org/t/p/w500/lNXeEpg4yLSRwXwOeR5lbPgwbqL.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/lsSu0VlpdnQgNer3EYp81444awE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ayJsUQ4bEG6yY0UB6lMboiaDfYE.jpg",
-      "description": "Los inquilinos de los apartamentos Paradiso Palms luchan contra una invasión de arañas mortales, mientras que el astuto administrador del edificio podría ser su única esperanza de supervivencia."
+      "logo": "https://image.tmdb.org/t/p/w500/nigat5WK8GUWSQaZeyO9tbgC59Q.png",
+      "description": "Los inquilinos de los apartamentos Paradiso Palms luchan contra una invasión de arañas mortales, mientras que el astuto administrador del edificio podría ser su única esperanza de supervivencia.",
+      "genres": [
+        "Terror",
+        "Suspense"
+      ],
+      "runtime": "80 min",
+      "rating": 6.1,
+      "age_rating": "R"
     },
     {
       "id": "tt39453578",
@@ -442,7 +733,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/tVJITyPQXww6DypTDlpILM0Ppzi.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fzlch1j1aVGJKI0GB6IdgbG5gpJ.jpg",
-      "description": "Luego de terminar en rehabilitación por una sobredosis, un abogado tiene una semana para salvar su carrera y prepararse para su propio juicio con la ayuda de una tenaz pasante."
+      "logo": "https://image.tmdb.org/t/p/w500/i5wSrQu591sJr8GQ8NRU2SxRUnc.png",
+      "description": "Luego de terminar en rehabilitación por una sobredosis, un abogado tiene una semana para salvar su carrera y prepararse para su propio juicio con la ayuda de una tenaz pasante.",
+      "genres": [
+        "Suspense",
+        "Drama"
+      ],
+      "runtime": "121 min",
+      "rating": 6.6,
+      "age_rating": "R"
     },
     {
       "id": "tt34385184",
@@ -455,7 +754,15 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/dUFtfnSfUK5IUfC5XMlMEY36EAp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vb8ynrTs7xp7gaEIplf0zcjJZeh.jpg",
-      "description": "Misty Green, una talentosa actriz, lucha contra las adicciones que le impiden relanzar su carrera. Jordan, un director, le brinda una oportunidad de oro en forma de papel perfecto que, sin embargo, se ve complicada por su turbulenta historia en común."
+      "logo": "https://image.tmdb.org/t/p/w500/z3TILXYRqSDRHiuxToiyBqos8I1.png",
+      "description": "Misty Green, una talentosa actriz, lucha contra las adicciones que le impiden relanzar su carrera. Jordan, un director, le brinda una oportunidad de oro en forma de papel perfecto que, sin embargo, se ve complicada por su turbulenta historia en común.",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "runtime": "103 min",
+      "rating": 7.0,
+      "age_rating": "R"
     },
     {
       "id": "tt39602215",
@@ -467,7 +774,16 @@
         "黒牢城"
       ],
       "poster": "https://image.tmdb.org/t/p/w500/nx7cSoAKzEf0O6mqNbWhjjU9eRz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dk1EJbIBFKByf1ZyoAIm0GNRnl4.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/dk1EJbIBFKByf1ZyoAIm0GNRnl4.jpg",
+      "logo": "https://image.tmdb.org/t/p/w500/hBnFjtQLmGm62tGsNRQS0qPaNmW.png",
+      "genres": [
+        "Drama",
+        "Historia",
+        "Misterio"
+      ],
+      "runtime": "147 min",
+      "rating": 7.5,
+      "age_rating": "14"
     },
     {
       "id": "tt39400541",
@@ -481,7 +797,16 @@
       ],
       "poster": "https://image.tmdb.org/t/p/w500/4mdyjojUihFbw76GBl6ZO8E8bCh.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6vGH7JZFLzFawpwCcnNweF8j3KD.jpg",
-      "description": "Yui Katakura (Ko Shibasaki) tiene 40 años, está soltera y vive entregada a una afición muy particular: ahorrar. Poco a poco, ha ido reuniendo un buen colchón para disfrutar de una jubilación tranquila. Pero todos sus planes se desmoronan cuando, tras un chequeo gratuito, le diagnostican cáncer y le dan un año de vida. "
+      "logo": "https://image.tmdb.org/t/p/w500/uWuEAiobBEoYxkxUrdt4toKCX4d.png",
+      "description": "Yui Katakura (Ko Shibasaki) tiene 40 años, está soltera y vive entregada a una afición muy particular: ahorrar. Poco a poco, ha ido reuniendo un buen colchón para disfrutar de una jubilación tranquila. Pero todos sus planes se desmoronan cuando, tras un chequeo gratuito, le diagnostican cáncer y le dan un año de vida. ",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Comedia"
+      ],
+      "runtime": "109 min",
+      "rating": 7.1,
+      "age_rating": "PG-13"
     }
   ]
 }
