@@ -20,6 +20,11 @@
         "Familia",
         "Fantasía"
       ],
+      "genres_en": [
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
       "runtime": "97 min",
       "rating": 6.7,
       "age_rating": "PG"
@@ -43,9 +48,13 @@
         "Comedia",
         "Romance"
       ],
+      "genres_en": [
+        "Comedy",
+        "Romance"
+      ],
       "runtime": "108 min",
       "rating": 6.7,
-      "age_rating": "APTA"
+      "age_rating": "PG-13"
     },
     {
       "id": "tt1931533",
@@ -67,9 +76,14 @@
         "Comedia",
         "Crimen"
       ],
+      "genres_en": [
+        "Comedy",
+        "Crime"
+      ],
       "runtime": "110 min",
       "rating": 6.8,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0780536",
@@ -92,9 +106,15 @@
         "Drama",
         "Crimen"
       ],
+      "genres_en": [
+        "Comedy",
+        "Drama",
+        "Crime"
+      ],
       "runtime": "108 min",
       "rating": 7.5,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt2283362",
@@ -117,9 +137,15 @@
         "Comedia",
         "Fantasía"
       ],
+      "genres_en": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
       "runtime": "119 min",
       "rating": 6.8,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt14849194",
@@ -140,9 +166,14 @@
         "Drama",
         "Comedia"
       ],
+      "genres_en": [
+        "Drama",
+        "Comedy"
+      ],
       "runtime": "133 min",
       "rating": 7.6,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0208092",
@@ -164,9 +195,13 @@
         "Crimen",
         "Comedia"
       ],
+      "genres_en": [
+        "Crime",
+        "Comedy"
+      ],
       "runtime": "104 min",
       "rating": 7.8,
-      "age_rating": "18"
+      "age_rating": "R"
     },
     {
       "id": "tt15671028",
@@ -188,9 +223,14 @@
         "Comedia",
         "Romance"
       ],
+      "genres_en": [
+        "Comedy",
+        "Romance"
+      ],
       "runtime": "104 min",
       "rating": 6.7,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt1570728",
@@ -214,9 +254,14 @@
         "Drama",
         "Romance"
       ],
+      "genres_en": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
       "runtime": "118 min",
       "rating": 7.3,
-      "age_rating": "7"
+      "age_rating": "PG-13"
     },
     {
       "id": "tt1119646",
@@ -238,9 +283,13 @@
       "genres": [
         "Comedia"
       ],
+      "genres_en": [
+        "Comedy"
+      ],
       "runtime": "100 min",
       "rating": 7.3,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0425112",
@@ -263,9 +312,14 @@
         "Acción",
         "Comedia"
       ],
+      "genres_en": [
+        "Crime",
+        "Action",
+        "Comedy"
+      ],
       "runtime": "121 min",
       "rating": 7.6,
-      "age_rating": "16"
+      "age_rating": "R"
     },
     {
       "id": "tt0829482",
@@ -288,9 +342,12 @@
       "genres": [
         "Comedia"
       ],
+      "genres_en": [
+        "Comedy"
+      ],
       "runtime": "118 min",
       "rating": 7.3,
-      "age_rating": "18"
+      "age_rating": "R"
     },
     {
       "id": "tt4627382",
@@ -313,9 +370,15 @@
         "Comedia",
         "Drama"
       ],
+      "genres_en": [
+        "Crime",
+        "Comedy",
+        "Drama"
+      ],
       "runtime": "126 min",
       "rating": 7.0,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0381707",
@@ -337,6 +400,10 @@
       "genres": [
         "Comedia",
         "Crimen"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Crime"
       ],
       "runtime": "109 min",
       "rating": 7.0,
@@ -364,9 +431,14 @@
         "Comedia",
         "Crimen"
       ],
+      "genres_en": [
+        "Comedy",
+        "Crime"
+      ],
       "runtime": "118 min",
       "rating": 6.8,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt2005151",
@@ -389,9 +461,15 @@
         "Crimen",
         "Drama"
       ],
+      "genres_en": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
       "runtime": "114 min",
       "rating": 7.0,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "R"
     },
     {
       "id": "tt1386588",
@@ -414,9 +492,14 @@
         "Acción",
         "Crimen"
       ],
+      "genres_en": [
+        "Comedy",
+        "Action",
+        "Crime"
+      ],
       "runtime": "107 min",
       "rating": 6.3,
-      "age_rating": "7"
+      "age_rating": "PG-13"
     },
     {
       "id": "tt0088930",
@@ -439,9 +522,14 @@
         "Crimen",
         "Misterio"
       ],
+      "genres_en": [
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
       "runtime": "94 min",
       "rating": 7.2,
-      "age_rating": "12"
+      "age_rating": "PG"
     },
     {
       "id": "tt1232829",
@@ -465,9 +553,15 @@
         "Comedia",
         "Crimen"
       ],
+      "genres_en": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
       "runtime": "109 min",
       "rating": 6.9,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt1478338",
@@ -488,9 +582,14 @@
         "Comedia",
         "Romance"
       ],
+      "genres_en": [
+        "Comedy",
+        "Romance"
+      ],
       "runtime": "125 min",
       "rating": 6.5,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt2704998",
@@ -512,9 +611,14 @@
         "Comedia",
         "Crimen"
       ],
+      "genres_en": [
+        "Mystery",
+        "Comedy",
+        "Crime"
+      ],
       "runtime": "98 min",
       "rating": 6.8,
-      "age_rating": "12"
+      "age_rating": "R"
     },
     {
       "id": "tt0478311",
@@ -536,9 +640,15 @@
         "Romance",
         "Drama"
       ],
+      "genres_en": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
       "runtime": "129 min",
       "rating": 6.3,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0449059",
@@ -559,9 +669,14 @@
         "Comedia",
         "Drama"
       ],
+      "genres_en": [
+        "Comedy",
+        "Drama"
+      ],
       "runtime": "102 min",
       "rating": 7.7,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0838283",
@@ -581,9 +696,12 @@
       "genres": [
         "Comedia"
       ],
+      "genres_en": [
+        "Comedy"
+      ],
       "runtime": "98 min",
       "rating": 6.6,
-      "age_rating": "12"
+      "age_rating": "R"
     },
     {
       "id": "tt4698684",
@@ -605,9 +723,14 @@
         "Comedia",
         "Drama"
       ],
+      "genres_en": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
       "runtime": "101 min",
       "rating": 7.6,
-      "age_rating": "12"
+      "age_rating": "PG-13"
     },
     {
       "id": "tt0396269",
@@ -630,9 +753,14 @@
         "Comedia",
         "Romance"
       ],
+      "genres_en": [
+        "Comedy",
+        "Romance"
+      ],
       "runtime": "128 min",
       "rating": 6.5,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt0356150",
@@ -654,9 +782,12 @@
       "genres": [
         "Comedia"
       ],
+      "genres_en": [
+        "Comedy"
+      ],
       "runtime": "92 min",
       "rating": 6.6,
-      "age_rating": "18"
+      "age_rating": "R"
     },
     {
       "id": "tt1564367",
@@ -675,6 +806,10 @@
       "description_en": "While romancing Palmer, a much younger schoolteacher, plastic surgeon Danny Maccabee enlists his loyal assistant Katherine to pretend to be his soon to be ex-wife, in order to cover up a careless lie. When more lies backfire, Katherine's kids become involved, and everyone heads off for a weekend in Hawaii that will cha",
       "genres": [
         "Comedia",
+        "Romance"
+      ],
+      "genres_en": [
+        "Comedy",
         "Romance"
       ],
       "runtime": "117 min",
@@ -702,9 +837,15 @@
         "Comedia",
         "Fantasía"
       ],
+      "genres_en": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
       "runtime": "132 min",
       "rating": 7.0,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt1430607",
@@ -728,9 +869,16 @@
         "Familia",
         "Comedia"
       ],
+      "genres_en": [
+        "Drama",
+        "Animation",
+        "Family",
+        "Comedy"
+      ],
       "runtime": "97 min",
       "rating": 6.8,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "PG"
     },
     {
       "id": "tt0800039",
@@ -750,6 +898,11 @@
       "description_en": "When actress Sarah Marshall dumps aspiring musician Peter Bretter for rock star Aldous Snow, Peter's world comes crashing down. His best friend Brian suggests that Peter should get away from everything and to fly off to Hawaii to escape all his problems. After arriving in Hawaii and meeting the beautiful receptionist R",
       "genres": [
         "Comedia",
+        "Romance",
+        "Drama"
+      ],
+      "genres_en": [
+        "Comedy",
         "Romance",
         "Drama"
       ],
@@ -775,9 +928,13 @@
       "genres": [
         "Comedia"
       ],
+      "genres_en": [
+        "Comedy"
+      ],
       "runtime": "121 min",
       "rating": 7.2,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt0104952",
@@ -797,9 +954,13 @@
         "Comedia",
         "Drama"
       ],
+      "genres_en": [
+        "Comedy",
+        "Drama"
+      ],
       "runtime": "119 min",
       "rating": 7.5,
-      "age_rating": "A"
+      "age_rating": "R"
     },
     {
       "id": "tt1637725",
@@ -817,9 +978,14 @@
         "Comedia",
         "Fantasía"
       ],
+      "genres_en": [
+        "Comedy",
+        "Fantasy"
+      ],
       "runtime": "107 min",
       "rating": 6.5,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt1489887",
@@ -839,6 +1005,9 @@
       "description_en": "Two academic teenage superstars realize, on the eve of their high school graduation, that they should have worked less and played more. Determined to never fall short of their peers, the girls set out on a mission to cram four years of fun into one night.",
       "genres": [
         "Comedia"
+      ],
+      "genres_en": [
+        "Comedy"
       ],
       "runtime": "105 min",
       "rating": 7.0,
@@ -866,9 +1035,15 @@
         "Comedia",
         "Crimen"
       ],
+      "genres_en": [
+        "Drama",
+        "Comedy",
+        "Crime"
+      ],
       "runtime": "113 min",
       "rating": 6.7,
-      "age_rating": "B"
+      "age_rating": "B",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt0343660",
@@ -889,9 +1064,14 @@
         "Comedia",
         "Romance"
       ],
+      "genres_en": [
+        "Comedy",
+        "Romance"
+      ],
       "runtime": "100 min",
       "rating": 6.9,
-      "age_rating": "C"
+      "age_rating": "C",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt1282140",
@@ -912,9 +1092,12 @@
       "genres": [
         "Comedia"
       ],
+      "genres_en": [
+        "Comedy"
+      ],
       "runtime": "93 min",
       "rating": 6.8,
-      "age_rating": "12"
+      "age_rating": "PG-13"
     },
     {
       "id": "tt0454945",
@@ -937,9 +1120,13 @@
         "Comedia",
         "Romance"
       ],
+      "genres_en": [
+        "Comedy",
+        "Romance"
+      ],
       "runtime": "105 min",
       "rating": 6.8,
-      "age_rating": "A"
+      "age_rating": "PG-13"
     },
     {
       "id": "tt5104604",
@@ -962,9 +1149,15 @@
         "Comedia",
         "Animación"
       ],
+      "genres_en": [
+        "Adventure",
+        "Comedy",
+        "Animation"
+      ],
       "runtime": "101 min",
       "rating": 7.8,
-      "age_rating": "A"
+      "age_rating": "A",
+      "age_rating_us": "PG-13"
     },
     {
       "id": "tt1226229",
@@ -985,9 +1178,15 @@
         "Comedia",
         "Música"
       ],
+      "genres_en": [
+        "Adventure",
+        "Comedy",
+        "Music"
+      ],
       "runtime": "109 min",
       "rating": 6.0,
-      "age_rating": "B-15"
+      "age_rating": "B-15",
+      "age_rating_us": "R"
     },
     {
       "id": "tt3530002",
@@ -1008,6 +1207,11 @@
         "Comedia",
         "Aventura",
         "Fantasía"
+      ],
+      "genres_en": [
+        "Comedy",
+        "Adventure",
+        "Fantasy"
       ],
       "runtime": "101 min",
       "rating": 6.1,
