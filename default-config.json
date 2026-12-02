@@ -128,6 +128,7 @@
         "file": "default/rows/tmdb-series-8-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 25,
+        "list": "default/rows/tmdb-series-8-mx-any-any-default-y2026.json",
         "poolSize": 40,
         "provider": 8,
         "providerName": "Netflix",
@@ -139,12 +140,13 @@
         "titleEn": "Latest Netflix Shows",
         "type": "series",
         "updatedAt": "2026-12-02T17:50:38Z",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-series-8-mx-any-any-default-y2026.json"
+        "yearFrom": 2026
       },
       {
+        "file": "default/rows/tmdb-series-350-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 25,
+        "list": "default/rows/tmdb-series-350-mx-any-any-default-y2026.json",
         "poolSize": 40,
         "provider": 350,
         "providerName": "Apple TV",
@@ -155,14 +157,14 @@
         "title": "Últimas Series Apple TV+",
         "titleEn": "Latest Apple TV+ Shows",
         "type": "series",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-series-350-mx-any-any-default-y2026.json",
-        "file": "default/rows/tmdb-series-350-mx-any-any-default-y2026.json",
-        "updatedAt": "2026-12-02T17:50:38Z"
+        "updatedAt": "2026-12-02T17:50:38Z",
+        "yearFrom": 2026
       },
       {
+        "file": "default/rows/tmdb-series-1899-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 25,
+        "list": "default/rows/tmdb-series-1899-mx-any-any-default-y2026.json",
         "poolSize": 40,
         "provider": 1899,
         "providerName": "HBO Max",
@@ -173,14 +175,14 @@
         "title": "Últimas Series HBO Max",
         "titleEn": "Latest HBO Max Shows",
         "type": "series",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-series-1899-mx-any-any-default-y2026.json",
-        "file": "default/rows/tmdb-series-1899-mx-any-any-default-y2026.json",
-        "updatedAt": "2026-12-02T17:50:38Z"
+        "updatedAt": "2026-12-02T17:50:38Z",
+        "yearFrom": 2026
       },
       {
+        "file": "default/rows/tmdb-series-119-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 25,
+        "list": "default/rows/tmdb-series-119-mx-any-any-default-y2026.json",
         "poolSize": 40,
         "provider": 119,
         "providerName": "Amazon Prime Video",
@@ -191,14 +193,14 @@
         "title": "Últimas Series Amazon Prime",
         "titleEn": "Latest Amazon Prime Shows",
         "type": "series",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-series-119-mx-any-any-default-y2026.json",
-        "file": "default/rows/tmdb-series-119-mx-any-any-default-y2026.json",
-        "updatedAt": "2026-12-02T17:50:38Z"
+        "updatedAt": "2026-12-02T17:50:38Z",
+        "yearFrom": 2026
       },
       {
+        "file": "default/rows/tmdb-series-337-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 25,
+        "list": "default/rows/tmdb-series-337-mx-any-any-default-y2026.json",
         "poolSize": 40,
         "provider": 337,
         "providerName": "Disney Plus",
@@ -209,10 +211,8 @@
         "title": "Últimas Series Disney+",
         "titleEn": "Latest Disney+ Shows",
         "type": "series",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-series-337-mx-any-any-default-y2026.json",
-        "file": "default/rows/tmdb-series-337-mx-any-any-default-y2026.json",
-        "updatedAt": "2026-12-02T17:50:38Z"
+        "updatedAt": "2026-12-02T17:50:38Z",
+        "yearFrom": 2026
       }
     ]
   },
@@ -222,6 +222,7 @@
       "periodHours": 24,
       "rows": [
         {
+          "file": "default/rows/trakt-users-kingkearney-lists-action-sci-fi-fantasy__default.json",
           "itemRotation": "daily",
           "limit": 25,
           "list": "trakt:users/kingkearney/lists/action-sci-fi-fantasy",
@@ -230,10 +231,10 @@
           "sort": "default",
           "title": "Acción Sci-Fi & Fantasía",
           "titleEn": "Action Sci-Fi & Fantasy",
-          "file": "default/rows/trakt-users-kingkearney-lists-action-sci-fi-fantasy__default.json",
           "updatedAt": "2026-12-02T17:50:38Z"
         },
         {
+          "file": "default/rows/trakt-users-kayaaron13-lists-ranker-top-bank-robbery-movies__default.json",
           "itemRotation": "daily",
           "limit": 25,
           "list": "trakt:users/kayaaron13/lists/ranker-top-bank-robbery-movies",
@@ -242,10 +243,10 @@
           "sort": "default",
           "title": "Robo de Bancos",
           "titleEn": "Top Bank Robbery Movies",
-          "file": "default/rows/trakt-users-kayaaron13-lists-ranker-top-bank-robbery-movies__default.json",
           "updatedAt": "2026-12-02T17:50:38Z"
         },
         {
+          "file": "default/rows/trakt-users-marzipan-pie-lists-bingeworthy-tv__default.json",
           "itemRotation": "daily",
           "limit": 25,
           "list": "trakt:users/marzipan-pie/lists/bingeworthy-tv",
@@ -254,10 +255,10 @@
           "sort": "default",
           "title": "Series dignas de un maratón",
           "titleEn": "Binge worthy TV",
-          "file": "default/rows/trakt-users-marzipan-pie-lists-bingeworthy-tv__default.json",
           "updatedAt": "2026-12-02T17:50:38Z"
         },
         {
+          "file": "default/rows/trakt-users-hammers-lists-lists-romantic-comedies__default.json",
           "itemRotation": "daily",
           "limit": 25,
           "list": "trakt:users/hammers-lists/lists/romantic-comedies",
@@ -266,10 +267,10 @@
           "sort": "default",
           "title": "Comedias Romanticas",
           "titleEn": "Romantic Comedies",
-          "file": "default/rows/trakt-users-hammers-lists-lists-romantic-comedies__default.json",
           "updatedAt": "2026-12-02T17:50:38Z"
         },
         {
+          "file": "default/rows/trakt-users-kayaaron13-lists-survival-movies__default.json",
           "itemRotation": "daily",
           "limit": 25,
           "list": "trakt:users/kayaaron13/lists/survival-movies",
@@ -278,7 +279,6 @@
           "sort": "default",
           "title": "Películas de Supervivencia",
           "titleEn": "Survival Movies",
-          "file": "default/rows/trakt-users-kayaaron13-lists-survival-movies__default.json",
           "updatedAt": "2026-12-02T17:50:38Z"
         }
       ]
@@ -322,74 +322,13 @@
           "title": "Películas mejores valoradas",
           "titleEn": "Top Rated Movies",
           "updatedAt": "2026-12-02T16:23:07Z"
-        },
-        {
-          "itemRotation": "daily",
-          "limit": 25,
-          "list": "trakt:users/kingkearney/lists/action-sci-fi-fantasy",
-          "poolSize": 100,
-          "refresh": "manual",
-          "sort": "default",
-          "title": "Acción Sci-Fi & Fantasía",
-          "titleEn": "Action Sci-Fi & Fantasy",
-          "file": "default/rows/trakt-users-kingkearney-lists-action-sci-fi-fantasy__default.json",
-          "updatedAt": "2026-12-02T17:50:38Z"
-        },
-        {
-          "itemRotation": "daily",
-          "limit": 25,
-          "list": "trakt:users/kayaaron13/lists/ranker-top-bank-robbery-movies",
-          "poolSize": 100,
-          "refresh": "manual",
-          "sort": "default",
-          "title": "Robo de Bancos",
-          "titleEn": "Top Bank Robbery Movies",
-          "file": "default/rows/trakt-users-kayaaron13-lists-ranker-top-bank-robbery-movies__default.json",
-          "updatedAt": "2026-12-02T17:50:38Z"
-        },
-        {
-          "itemRotation": "daily",
-          "limit": 25,
-          "list": "trakt:users/hammers-lists/lists/romantic-comedies",
-          "poolSize": 100,
-          "refresh": "manual",
-          "sort": "default",
-          "title": "Comedias Romanticas",
-          "titleEn": "Romantic Comedies",
-          "file": "default/rows/trakt-users-hammers-lists-lists-romantic-comedies__default.json",
-          "updatedAt": "2026-12-02T17:50:38Z"
-        },
-        {
-          "itemRotation": "daily",
-          "limit": 25,
-          "list": "trakt:users/kayaaron13/lists/survival-movies",
-          "poolSize": 100,
-          "refresh": "manual",
-          "sort": "default",
-          "title": "Películas de Supervivencia",
-          "titleEn": "Survival Movies",
-          "file": "default/rows/trakt-users-kayaaron13-lists-survival-movies__default.json",
-          "updatedAt": "2026-12-02T17:50:38Z"
         }
       ]
     },
     "series": {
       "slots": 6,
       "periodHours": 24,
-      "rows": [
-        {
-          "itemRotation": "daily",
-          "limit": 25,
-          "list": "trakt:users/marzipan-pie/lists/bingeworthy-tv",
-          "poolSize": 100,
-          "refresh": "manual",
-          "sort": "default",
-          "title": "Series dignas de un maratón",
-          "titleEn": "Binge worthy TV",
-          "file": "default/rows/trakt-users-marzipan-pie-lists-bingeworthy-tv__default.json",
-          "updatedAt": "2026-12-02T17:50:38Z"
-        }
-      ]
+      "rows": []
     }
   },
   "categories": [
@@ -399,16 +338,16 @@
       "titleEn": "Action",
       "rows": [
         {
-          "file": "default/rows/trakt-users-dprice34-lists-one-person-army-action__default.json",
-          "itemRotation": "daily",
+          "itemRotation": "none",
           "limit": 25,
-          "list": "trakt:users/dprice34/lists/one-person-army-action",
-          "poolSize": 100,
+          "list": "snoak/latest-action-movies",
+          "poolSize": 30,
           "refresh": "manual",
           "sort": "default",
-          "title": "Acción al estilo ejército de un solo hombre",
-          "titleEn": "One-Person Army Action",
-          "updatedAt": "2026-12-02T17:17:28Z"
+          "title": "Últimas Películas de Acción",
+          "titleEn": "Latest Action Movies",
+          "file": "default/rows/snoak-latest-action-movies__default.json",
+          "updatedAt": "2026-12-02T18:51:04Z"
         }
       ],
       "pool": {
@@ -416,6 +355,7 @@
         "periodHours": 24,
         "rows": [
           {
+            "file": "default/rows/trakt-users-kingkearney-lists-action-sci-fi-fantasy__default.json",
             "itemRotation": "daily",
             "limit": 25,
             "list": "trakt:users/kingkearney/lists/action-sci-fi-fantasy",
@@ -424,8 +364,19 @@
             "sort": "default",
             "title": "Acción Sci-Fi & Fantasía",
             "titleEn": "Action Sci-Fi & Fantasy",
-            "file": "default/rows/trakt-users-kingkearney-lists-action-sci-fi-fantasy__default.json",
             "updatedAt": "2026-12-02T17:50:38Z"
+          },
+          {
+            "file": "default/rows/trakt-users-dprice34-lists-one-person-army-action__default.json",
+            "itemRotation": "daily",
+            "limit": 25,
+            "list": "trakt:users/dprice34/lists/one-person-army-action",
+            "poolSize": 100,
+            "refresh": "manual",
+            "sort": "default",
+            "title": "Acción al estilo ejército de un solo hombre",
+            "titleEn": "One-Person Army Action",
+            "updatedAt": "2026-12-02T17:17:28Z"
           }
         ]
       }
