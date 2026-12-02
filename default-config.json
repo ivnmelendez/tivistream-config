@@ -50,6 +50,11 @@
         "titleEn": "Trending Shows"
       },
       {
+        "list": "we_think_youll_like",
+        "source": "we_think_youll_like",
+        "title": "Creemos que te gustarán"
+      },
+      {
         "list": "because_you_watched_movie",
         "source": "because_you_watched_movie",
         "title": "Porque viste (Película)"
@@ -58,6 +63,16 @@
         "list": "because_you_watched_series",
         "source": "because_you_watched_series",
         "title": "Porque viste (Serie)"
+      },
+      {
+        "list": "because_you_loved_1",
+        "source": "because_you_loved_1",
+        "title": "Porque te encantó (1)"
+      },
+      {
+        "list": "because_you_loved_2",
+        "source": "because_you_loved_2",
+        "title": "Porque te encantó (2)"
       },
       {
         "file": "default/rows/snoak-trending-anime-movies__default.json",
@@ -108,16 +123,35 @@
         "updatedAt": "2026-12-02T16:23:07Z"
       }
     ],
-    "series": []
+    "series": [
+      {
+        "itemRotation": "none",
+        "limit": 25,
+        "poolSize": 40,
+        "provider": 8,
+        "providerName": "Netflix",
+        "refresh": "daily",
+        "region": "MX",
+        "sort": "default",
+        "source": "tmdb",
+        "title": "Ultimas Series Netflix",
+        "titleEn": "Latest Netflix Shows",
+        "type": "series",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-series-8-mx-any-any-default-y2026.json",
+        "file": "default/rows/tmdb-series-8-mx-any-any-default-y2026.json",
+        "updatedAt": "2026-12-02T17:17:28Z"
+      }
+    ]
   },
   "pool": {
     "home": {
-      "slots": 5,
+      "slots": 6,
       "periodHours": 24,
       "rows": []
     },
     "movies": {
-      "slots": 5,
+      "slots": 7,
       "periodHours": 24,
       "rows": [
         {
@@ -159,7 +193,7 @@
       ]
     },
     "series": {
-      "slots": 5,
+      "slots": 6,
       "periodHours": 24,
       "rows": []
     }
@@ -172,11 +206,15 @@
       "rows": [
         {
           "file": "default/rows/trakt-users-dprice34-lists-one-person-army-action__default.json",
-          "limit": 40,
+          "itemRotation": "daily",
+          "limit": 25,
           "list": "trakt:users/dprice34/lists/one-person-army-action",
+          "poolSize": 100,
+          "refresh": "manual",
           "sort": "default",
           "title": "Acción al estilo ejército de un solo hombre",
-          "titleEn": "One-Person Army Action"
+          "titleEn": "One-Person Army Action",
+          "updatedAt": "2026-12-02T17:17:28Z"
         }
       ]
     },
