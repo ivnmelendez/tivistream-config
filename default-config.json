@@ -3,28 +3,51 @@
   "tabs": {
     "home": [
       {
-        "limit": 40,
+        "file": "default/rows/snoak-latest-movies-digital-release__default.json",
+        "itemRotation": "none",
+        "limit": 30,
         "list": "snoak/latest-movies-digital-release",
+        "poolSize": 50,
+        "refresh": "daily",
         "sort": "default",
         "title": "Últimas Películas en Streaming",
         "titleEn": "Latest Movies",
-        "file": "default/rows/snoak-latest-movies-digital-release__default.json"
+        "updatedAt": "2026-12-02T16:23:07Z"
       },
       {
-        "limit": 40,
+        "file": "default/rows/snoak-latest-tv-shows__default.json",
+        "itemRotation": "none",
+        "limit": 30,
         "list": "snoak/latest-tv-shows",
+        "poolSize": 50,
+        "refresh": "daily",
         "sort": "default",
         "title": "Últimas Series",
         "titleEn": "Latest TV Shows",
-        "file": "default/rows/snoak-latest-tv-shows__default.json"
+        "updatedAt": "2026-12-02T16:23:07Z"
       },
       {
         "file": "default/rows/snoak-trending-movies__default.json",
-        "limit": 41,
+        "itemRotation": "none",
+        "limit": 30,
         "list": "snoak/trending-movies",
+        "poolSize": 40,
+        "refresh": "daily",
         "sort": "default",
         "title": "Películas en Tendencia",
-        "titleEn": "Trending Movies"
+        "titleEn": "Trending Movies",
+        "updatedAt": "2026-12-02T16:23:07Z"
+      },
+      {
+        "file": "default/rows/snoak-trakt-s-trending-shows__default.json",
+        "itemRotation": "none",
+        "limit": 30,
+        "list": "snoak/trakt-s-trending-shows",
+        "poolSize": 40,
+        "refresh": "daily",
+        "sort": "default",
+        "title": "Series en Tendencia",
+        "titleEn": "Trending Shows"
       },
       {
         "list": "because_you_watched_movie",
@@ -32,30 +55,28 @@
         "title": "Porque viste (Película)"
       },
       {
-        "file": "default/rows/snoak-trakt-s-trending-shows__default.json",
-        "limit": 40,
-        "list": "snoak/trakt-s-trending-shows",
-        "sort": "default",
-        "title": "Series en Tendencia",
-        "titleEn": "Trending Shows"
-      },
-      {
-        "file": "default/rows/snoak-trending-anime-movies__default.json",
-        "limit": 40,
-        "list": "snoak/trending-anime-movies",
-        "sort": "default",
-        "title": "Películas Anime en Tendencia",
-        "titleEn": "Trending Anime Movies"
-      },
-      {
         "list": "because_you_watched_series",
         "source": "because_you_watched_series",
         "title": "Porque viste (Serie)"
       },
       {
+        "file": "default/rows/snoak-trending-anime-movies__default.json",
+        "itemRotation": "none",
+        "limit": 30,
+        "list": "snoak/trending-anime-movies",
+        "poolSize": 40,
+        "refresh": "daily",
+        "sort": "default",
+        "title": "Películas Anime en Tendencia",
+        "titleEn": "Trending Anime Movies"
+      },
+      {
         "file": "default/rows/snoak-trending-anime-shows__default.json",
-        "limit": 40,
+        "itemRotation": "none",
+        "limit": 30,
         "list": "snoak/trending-anime-shows",
+        "poolSize": 40,
+        "refresh": "daily",
         "sort": "default",
         "title": "Series Anime en Tendencia",
         "titleEn": "Trending Anime Shows"
@@ -64,47 +85,84 @@
     "movies": [
       {
         "file": "default/rows/dhun-nuniden-marvel-cinematic-universe-mcu__default.json",
+        "itemRotation": "daily",
         "limit": 42,
         "list": "dhun_nuniden/marvel-cinematic-universe-mcu",
+        "poolSize": 100,
+        "refresh": "manual",
         "sort": "default",
         "title": "Prepárate para Avengers: Doomsday",
-        "titleEn": "MCU"
-      },
-      {
-        "file": "default/rows/rizreflects-funny__default.json",
-        "limit": 42,
-        "list": "rizreflects/funny",
-        "sort": "default",
-        "title": "Necesitas una buena risa?",
-        "titleEn": "Need a Good Laugh?"
-      },
-      {
-        "file": "default/rows/trakt-users-kayaaron13-lists-date-night-movies__default.json",
-        "limit": 40,
-        "list": "trakt:users/kayaaron13/lists/date-night-movies",
-        "sort": "default",
-        "title": "Para una cita",
-        "titleEn": "Date Night"
+        "titleEn": "MCU",
+        "updatedAt": "2026-12-02T16:23:07Z"
       },
       {
         "file": "default/rows/trakt-users-kayaaron13-lists-christmas-movies__default.json",
-        "limit": 40,
+        "itemRotation": "daily",
+        "limit": 30,
         "list": "trakt:users/kayaaron13/lists/christmas-movies",
+        "poolSize": 120,
+        "refresh": "manual",
         "sort": "default",
-        "title": "La Navidad se acerca",
-        "titleEn": "Christmas Movies"
-      },
-      {
-        "file": "default/rows/trakt-users-kayaaron13-lists-imdb-top-rated-movies-copy-18f7086e-8941-43ca-a440-fe2ca5b2b03c__default__shuf.json",
-        "limit": 40,
-        "list": "trakt:users/kayaaron13/lists/imdb-top-rated-movies-copy-18f7086e-8941-43ca-a440-fe2ca5b2b03c",
-        "shuffle": true,
-        "sort": "default",
-        "title": "Películas mejores valoradas",
-        "titleEn": "Top Rated Movies"
+        "title": "Películas Navideñas",
+        "titleEn": "Christmas Movies",
+        "updatedAt": "2026-12-02T16:23:07Z"
       }
     ],
     "series": []
+  },
+  "pool": {
+    "home": {
+      "slots": 5,
+      "periodHours": 24,
+      "rows": []
+    },
+    "movies": {
+      "slots": 5,
+      "periodHours": 24,
+      "rows": [
+        {
+          "file": "default/rows/rizreflects-funny__default.json",
+          "itemRotation": "daily",
+          "limit": 42,
+          "list": "rizreflects/funny",
+          "poolSize": 100,
+          "refresh": "manual",
+          "sort": "default",
+          "title": "Necesitas una buena risa?",
+          "titleEn": "Need a Good Laugh?",
+          "updatedAt": "2026-12-02T16:23:07Z"
+        },
+        {
+          "file": "default/rows/trakt-users-kayaaron13-lists-date-night-movies__default.json",
+          "itemRotation": "daily",
+          "limit": 30,
+          "list": "trakt:users/kayaaron13/lists/date-night-movies",
+          "poolSize": 120,
+          "refresh": "manual",
+          "sort": "default",
+          "title": "Para una cita",
+          "titleEn": "Date Night",
+          "updatedAt": "2026-12-02T16:23:07Z"
+        },
+        {
+          "file": "default/rows/trakt-users-kayaaron13-lists-imdb-top-rated-movies-copy-18f7086e-8941-43ca-a440-fe2ca5b2b03c__default.json",
+          "itemRotation": "daily",
+          "limit": 30,
+          "list": "trakt:users/kayaaron13/lists/imdb-top-rated-movies-copy-18f7086e-8941-43ca-a440-fe2ca5b2b03c",
+          "poolSize": 100,
+          "refresh": "manual",
+          "sort": "default",
+          "title": "Películas mejores valoradas",
+          "titleEn": "Top Rated Movies",
+          "updatedAt": "2026-12-02T16:23:07Z"
+        }
+      ]
+    },
+    "series": {
+      "slots": 5,
+      "periodHours": 24,
+      "rows": []
+    }
   },
   "categories": [
     {
