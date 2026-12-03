@@ -66,6 +66,7 @@
         "updatedAt": "2026-12-03T19:07:53Z"
       },
       {
+        "asian": true,
         "file": "default/rows/snoak-trending-anime-movies__default.json",
         "itemRotation": "none",
         "limit": 40,
@@ -91,6 +92,7 @@
         "updatedAt": "2026-12-03T19:07:53Z"
       },
       {
+        "asian": true,
         "file": "default/rows/snoak-trending-anime-shows__default.json",
         "itemRotation": "none",
         "limit": 40,
