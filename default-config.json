@@ -5,49 +5,50 @@
       {
         "file": "default/rows/snoak-latest-movies-digital-release__default.json",
         "itemRotation": "none",
-        "limit": 30,
+        "limit": 60,
         "list": "snoak/latest-movies-digital-release",
-        "poolSize": 50,
+        "poolSize": 60,
         "refresh": "daily",
         "sort": "default",
         "title": "Últimas Películas en Streaming",
         "titleEn": "Latest Movies",
-        "updatedAt": "2026-12-02T16:23:07Z"
+        "updatedAt": "2026-12-03T19:07:53Z"
       },
       {
         "file": "default/rows/snoak-latest-tv-shows__default.json",
         "itemRotation": "none",
-        "limit": 30,
+        "limit": 60,
         "list": "snoak/latest-tv-shows",
-        "poolSize": 50,
+        "poolSize": 60,
         "refresh": "daily",
         "sort": "default",
         "title": "Últimas Series",
         "titleEn": "Latest TV Shows",
-        "updatedAt": "2026-12-02T16:23:07Z"
+        "updatedAt": "2026-12-03T19:07:53Z"
       },
       {
         "file": "default/rows/snoak-trending-movies__default.json",
         "itemRotation": "none",
-        "limit": 30,
+        "limit": 50,
         "list": "snoak/trending-movies",
-        "poolSize": 40,
+        "poolSize": 50,
         "refresh": "daily",
         "sort": "default",
         "title": "Películas en Tendencia",
         "titleEn": "Trending Movies",
-        "updatedAt": "2026-12-02T16:23:07Z"
+        "updatedAt": "2026-12-03T19:07:53Z"
       },
       {
         "file": "default/rows/snoak-trakt-s-trending-shows__default.json",
         "itemRotation": "none",
-        "limit": 30,
+        "limit": 50,
         "list": "snoak/trakt-s-trending-shows",
-        "poolSize": 40,
+        "poolSize": 50,
         "refresh": "daily",
         "sort": "default",
         "title": "Series en Tendencia",
-        "titleEn": "Trending Shows"
+        "titleEn": "Trending Shows",
+        "updatedAt": "2026-12-03T19:07:53Z"
       },
       {
         "list": "we_think_youll_like",
@@ -77,7 +78,7 @@
       {
         "file": "default/rows/snoak-trending-anime-movies__default.json",
         "itemRotation": "none",
-        "limit": 30,
+        "limit": 40,
         "list": "snoak/trending-anime-movies",
         "poolSize": 40,
         "refresh": "daily",
@@ -88,7 +89,7 @@
       {
         "file": "default/rows/snoak-trending-anime-shows__default.json",
         "itemRotation": "none",
-        "limit": 30,
+        "limit": 40,
         "list": "snoak/trending-anime-shows",
         "poolSize": 40,
         "refresh": "daily",
@@ -99,37 +100,156 @@
     ],
     "movies": [
       {
-        "file": "default/rows/dhun-nuniden-marvel-cinematic-universe-mcu__default.json",
-        "itemRotation": "daily",
-        "limit": 42,
-        "list": "dhun_nuniden/marvel-cinematic-universe-mcu",
-        "poolSize": 100,
-        "refresh": "manual",
+        "itemRotation": "none",
+        "limit": 60,
+        "poolSize": 60,
+        "provider": 8,
+        "providerName": "Netflix",
+        "refresh": "daily",
+        "region": "MX",
         "sort": "default",
-        "title": "Prepárate para Avengers: Doomsday",
-        "titleEn": "MCU",
-        "updatedAt": "2026-12-02T16:23:07Z"
+        "source": "tmdb",
+        "title": "Últimas Películas Netflix",
+        "titleEn": "Latest Netflix Movies",
+        "type": "movie",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-movie-8-mx-any-any-default-y2026.json",
+        "file": "default/rows/tmdb-movie-8-mx-any-any-default-y2026.json",
+        "updatedAt": "2026-12-03T19:07:53Z"
       },
       {
-        "file": "default/rows/trakt-users-kayaaron13-lists-christmas-movies__default.json",
-        "itemRotation": "daily",
-        "limit": 30,
-        "list": "trakt:users/kayaaron13/lists/christmas-movies",
-        "poolSize": 120,
-        "refresh": "manual",
+        "itemRotation": "none",
+        "limit": 60,
+        "poolSize": 60,
+        "provider": 1899,
+        "providerName": "HBO Max",
+        "refresh": "daily",
+        "region": "MX",
         "sort": "default",
-        "title": "Películas Navideñas",
-        "titleEn": "Christmas Movies",
-        "updatedAt": "2026-12-02T16:23:07Z"
+        "source": "tmdb",
+        "title": "Últimas Películas HBO Max",
+        "titleEn": "Latest HBO Max Movies",
+        "type": "movie",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-movie-1899-mx-any-any-default-y2026.json",
+        "file": "default/rows/tmdb-movie-1899-mx-any-any-default-y2026.json",
+        "updatedAt": "2026-12-03T19:07:53Z"
+      },
+      {
+        "itemRotation": "none",
+        "limit": 60,
+        "poolSize": 60,
+        "provider": 119,
+        "providerName": "Amazon Prime Video",
+        "refresh": "daily",
+        "region": "MX",
+        "sort": "default",
+        "source": "tmdb",
+        "title": "Últimas Películas Amazon Prime",
+        "titleEn": "Latest Amazon Prime Movies",
+        "type": "movie",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-movie-119-mx-any-any-default-y2026.json",
+        "file": "default/rows/tmdb-movie-119-mx-any-any-default-y2026.json",
+        "updatedAt": "2026-12-03T19:07:53Z"
+      },
+      {
+        "itemRotation": "none",
+        "limit": 60,
+        "poolSize": 60,
+        "provider": 350,
+        "providerName": "Apple TV",
+        "refresh": "daily",
+        "region": "MX",
+        "sort": "default",
+        "source": "tmdb",
+        "title": "Últimas Películas Apple TV+",
+        "titleEn": "Latest Apple TV+ Movies",
+        "type": "movie",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-movie-350-mx-any-any-default-y2026.json",
+        "file": "default/rows/tmdb-movie-350-mx-any-any-default-y2026.json",
+        "updatedAt": "2026-12-03T19:07:53Z"
+      },
+      {
+        "itemRotation": "none",
+        "limit": 60,
+        "poolSize": 60,
+        "provider": 337,
+        "providerName": "Disney Plus",
+        "refresh": "daily",
+        "region": "MX",
+        "sort": "default",
+        "source": "tmdb",
+        "title": "Últimas Películas Disney+",
+        "titleEn": "Latest Disney+ Movies",
+        "type": "movie",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-movie-337-mx-any-any-default-y2026.json",
+        "file": "default/rows/tmdb-movie-337-mx-any-any-default-y2026.json",
+        "updatedAt": "2026-12-03T19:07:53Z"
+      },
+      {
+        "itemRotation": "none",
+        "limit": 60,
+        "poolSize": 60,
+        "provider": 531,
+        "providerName": "Paramount Plus",
+        "refresh": "daily",
+        "region": "MX",
+        "sort": "default",
+        "source": "tmdb",
+        "title": "Últimas Películas Paramount+",
+        "titleEn": "Latest Paramount+ Movies",
+        "type": "movie",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-movie-531-mx-any-any-default-y2026.json",
+        "file": "default/rows/tmdb-movie-531-mx-any-any-default-y2026.json",
+        "updatedAt": "2026-12-03T19:07:53Z"
+      },
+      {
+        "itemRotation": "none",
+        "limit": 60,
+        "poolSize": 60,
+        "provider": 386,
+        "providerName": "Peacock Premium",
+        "refresh": "daily",
+        "region": "US",
+        "sort": "default",
+        "source": "tmdb",
+        "title": "Últimas Películas Peacock",
+        "titleEn": "Latest Peacock Movies",
+        "type": "movie",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-movie-386-us-any-any-default-y2026.json",
+        "file": "default/rows/tmdb-movie-386-us-any-any-default-y2026.json",
+        "updatedAt": "2026-12-03T19:07:53Z"
+      },
+      {
+        "itemRotation": "none",
+        "limit": 60,
+        "poolSize": 60,
+        "provider": 457,
+        "providerName": "VIX ",
+        "refresh": "daily",
+        "region": "MX",
+        "sort": "default",
+        "source": "tmdb",
+        "title": "Últimas Películas VIX",
+        "titleEn": "Latest VIX Movies",
+        "type": "movie",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-movie-457-mx-any-any-default-y2026.json",
+        "file": "default/rows/tmdb-movie-457-mx-any-any-default-y2026.json",
+        "updatedAt": "2026-12-03T19:07:53Z"
       }
     ],
     "series": [
       {
         "file": "default/rows/tmdb-series-8-mx-any-any-default-y2026.json",
         "itemRotation": "none",
-        "limit": 25,
-        "list": "default/rows/tmdb-series-8-mx-any-any-default-y2026.json",
-        "poolSize": 40,
+        "limit": 60,
+        "poolSize": 60,
         "provider": 8,
         "providerName": "Netflix",
         "refresh": "daily",
@@ -139,33 +259,15 @@
         "title": "Últimas Series Netflix",
         "titleEn": "Latest Netflix Shows",
         "type": "series",
-        "updatedAt": "2026-12-02T17:50:38Z",
-        "yearFrom": 2026
-      },
-      {
-        "file": "default/rows/tmdb-series-350-mx-any-any-default-y2026.json",
-        "itemRotation": "none",
-        "limit": 25,
-        "list": "default/rows/tmdb-series-350-mx-any-any-default-y2026.json",
-        "poolSize": 40,
-        "provider": 350,
-        "providerName": "Apple TV",
-        "refresh": "daily",
-        "region": "MX",
-        "sort": "default",
-        "source": "tmdb",
-        "title": "Últimas Series Apple TV+",
-        "titleEn": "Latest Apple TV+ Shows",
-        "type": "series",
-        "updatedAt": "2026-12-02T17:50:38Z",
-        "yearFrom": 2026
+        "updatedAt": "2026-12-03T19:07:53Z",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-series-8-mx-any-any-default-y2026.json"
       },
       {
         "file": "default/rows/tmdb-series-1899-mx-any-any-default-y2026.json",
         "itemRotation": "none",
-        "limit": 25,
-        "list": "default/rows/tmdb-series-1899-mx-any-any-default-y2026.json",
-        "poolSize": 40,
+        "limit": 60,
+        "poolSize": 60,
         "provider": 1899,
         "providerName": "HBO Max",
         "refresh": "daily",
@@ -175,15 +277,15 @@
         "title": "Últimas Series HBO Max",
         "titleEn": "Latest HBO Max Shows",
         "type": "series",
-        "updatedAt": "2026-12-02T17:50:38Z",
-        "yearFrom": 2026
+        "updatedAt": "2026-12-03T19:07:53Z",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-series-1899-mx-any-any-default-y2026.json"
       },
       {
         "file": "default/rows/tmdb-series-119-mx-any-any-default-y2026.json",
         "itemRotation": "none",
-        "limit": 25,
-        "list": "default/rows/tmdb-series-119-mx-any-any-default-y2026.json",
-        "poolSize": 40,
+        "limit": 60,
+        "poolSize": 60,
         "provider": 119,
         "providerName": "Amazon Prime Video",
         "refresh": "daily",
@@ -193,15 +295,33 @@
         "title": "Últimas Series Amazon Prime",
         "titleEn": "Latest Amazon Prime Shows",
         "type": "series",
-        "updatedAt": "2026-12-02T17:50:38Z",
-        "yearFrom": 2026
+        "updatedAt": "2026-12-03T19:07:53Z",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-series-119-mx-any-any-default-y2026.json"
+      },
+      {
+        "file": "default/rows/tmdb-series-350-mx-any-any-default-y2026.json",
+        "itemRotation": "none",
+        "limit": 60,
+        "poolSize": 60,
+        "provider": 350,
+        "providerName": "Apple TV",
+        "refresh": "daily",
+        "region": "MX",
+        "sort": "default",
+        "source": "tmdb",
+        "title": "Últimas Series Apple TV+",
+        "titleEn": "Latest Apple TV+ Shows",
+        "type": "series",
+        "updatedAt": "2026-12-03T19:07:53Z",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-series-350-mx-any-any-default-y2026.json"
       },
       {
         "file": "default/rows/tmdb-series-337-mx-any-any-default-y2026.json",
         "itemRotation": "none",
-        "limit": 25,
-        "list": "default/rows/tmdb-series-337-mx-any-any-default-y2026.json",
-        "poolSize": 40,
+        "limit": 60,
+        "poolSize": 60,
         "provider": 337,
         "providerName": "Disney Plus",
         "refresh": "daily",
@@ -211,8 +331,63 @@
         "title": "Últimas Series Disney+",
         "titleEn": "Latest Disney+ Shows",
         "type": "series",
-        "updatedAt": "2026-12-02T17:50:38Z",
-        "yearFrom": 2026
+        "updatedAt": "2026-12-03T19:07:53Z",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-series-337-mx-any-any-default-y2026.json"
+      },
+      {
+        "itemRotation": "none",
+        "limit": 60,
+        "poolSize": 60,
+        "provider": 531,
+        "providerName": "Paramount Plus",
+        "refresh": "daily",
+        "region": "MX",
+        "sort": "default",
+        "source": "tmdb",
+        "title": "Últimas Series Paramount+",
+        "titleEn": "Latest Paramount+ Shows",
+        "type": "series",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-series-531-mx-any-any-default-y2026.json",
+        "file": "default/rows/tmdb-series-531-mx-any-any-default-y2026.json",
+        "updatedAt": "2026-12-03T19:07:53Z"
+      },
+      {
+        "itemRotation": "none",
+        "limit": 60,
+        "poolSize": 60,
+        "provider": 386,
+        "providerName": "Peacock Premium",
+        "refresh": "daily",
+        "region": "US",
+        "sort": "default",
+        "source": "tmdb",
+        "title": "Últimas Series Peacock",
+        "titleEn": "Latest Peacock Shows",
+        "type": "series",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-series-386-us-any-any-default-y2026.json",
+        "file": "default/rows/tmdb-series-386-us-any-any-default-y2026.json",
+        "updatedAt": "2026-12-03T19:07:53Z"
+      },
+      {
+        "itemRotation": "none",
+        "limit": 60,
+        "poolSize": 60,
+        "provider": 457,
+        "providerName": "VIX ",
+        "refresh": "daily",
+        "region": "MX",
+        "sort": "default",
+        "source": "tmdb",
+        "title": "Últimas Series VIX",
+        "titleEn": "Latest VIX Shows",
+        "type": "series",
+        "yearFrom": 2026,
+        "list": "default/rows/tmdb-series-457-mx-any-any-default-y2026.json",
+        "file": "default/rows/tmdb-series-457-mx-any-any-default-y2026.json",
+        "updatedAt": "2026-12-03T19:07:53Z"
       }
     ]
   },
@@ -280,13 +455,31 @@
           "title": "Películas de Supervivencia",
           "titleEn": "Survival Movies",
           "updatedAt": "2026-12-02T17:50:38Z"
-        }
-      ]
-    },
-    "movies": {
-      "slots": 7,
-      "periodHours": 24,
-      "rows": [
+        },
+        {
+          "file": "default/rows/dhun-nuniden-marvel-cinematic-universe-mcu__default.json",
+          "itemRotation": "daily",
+          "limit": 42,
+          "list": "dhun_nuniden/marvel-cinematic-universe-mcu",
+          "poolSize": 100,
+          "refresh": "manual",
+          "sort": "default",
+          "title": "Prepárate para Avengers: Doomsday",
+          "titleEn": "MCU",
+          "updatedAt": "2026-12-02T16:23:07Z"
+        },
+        {
+          "file": "default/rows/trakt-users-kayaaron13-lists-christmas-movies__default.json",
+          "itemRotation": "daily",
+          "limit": 30,
+          "list": "trakt:users/kayaaron13/lists/christmas-movies",
+          "poolSize": 120,
+          "refresh": "manual",
+          "sort": "default",
+          "title": "Películas Navideñas",
+          "titleEn": "Christmas Movies",
+          "updatedAt": "2026-12-02T16:23:07Z"
+        },
         {
           "file": "default/rows/rizreflects-funny__default.json",
           "itemRotation": "daily",
@@ -322,8 +515,37 @@
           "title": "Películas mejores valoradas",
           "titleEn": "Top Rated Movies",
           "updatedAt": "2026-12-02T16:23:07Z"
+        },
+        {
+          "itemRotation": "daily",
+          "limit": 40,
+          "list": "ackuario2020/action-80s-90s",
+          "poolSize": 80,
+          "refresh": "manual",
+          "sort": "default",
+          "title": "Acción 80s & 90s",
+          "titleEn": "Action 80s & 90s",
+          "file": "default/rows/ackuario2020-action-80s-90s__default.json",
+          "updatedAt": "2026-12-03T19:07:53Z"
+        },
+        {
+          "itemRotation": "daily",
+          "limit": 40,
+          "list": "ackuario2020/action-00s-10s",
+          "poolSize": 80,
+          "refresh": "manual",
+          "sort": "default",
+          "title": "Acción 00s & 10s",
+          "titleEn": "Action 00s & 10s",
+          "file": "default/rows/ackuario2020-action-00s-10s__default.json",
+          "updatedAt": "2026-12-03T19:07:53Z"
         }
       ]
+    },
+    "movies": {
+      "slots": 7,
+      "periodHours": 24,
+      "rows": []
     },
     "series": {
       "slots": 6,
@@ -333,20 +555,69 @@
   },
   "categories": [
     {
+      "id": "navidad",
+      "title": "Navidad",
+      "titleEn": "Christmas",
+      "rows": [
+        {
+          "itemRotation": "daily",
+          "limit": 40,
+          "list": "rickcushing/latest-christmas",
+          "poolSize": 80,
+          "refresh": "manual",
+          "sort": "default",
+          "title": "Últimas Películas de Navidad",
+          "titleEn": "Latest Christmas Movies",
+          "file": "default/rows/rickcushing-latest-christmas__default.json",
+          "updatedAt": "2026-12-03T19:07:53Z"
+        }
+      ],
+      "pool": {
+        "slots": 8,
+        "periodHours": 24,
+        "rows": [
+          {
+            "itemRotation": "daily",
+            "limit": 40,
+            "list": "paperarmour/christmas-kids-movies",
+            "poolSize": 80,
+            "refresh": "manual",
+            "sort": "default",
+            "title": "Navidad en Familia",
+            "titleEn": "Christmas Kids Movies",
+            "file": "default/rows/paperarmour-christmas-kids-movies__default.json",
+            "updatedAt": "2026-12-03T19:07:53Z"
+          },
+          {
+            "itemRotation": "daily",
+            "limit": 40,
+            "list": "jmurph116/christmas-romcom",
+            "poolSize": 80,
+            "refresh": "manual",
+            "sort": "default",
+            "title": "Romances Navideños",
+            "titleEn": "Christmas Romantic Comedy",
+            "file": "default/rows/jmurph116-christmas-romcom__default.json",
+            "updatedAt": "2026-12-03T19:07:53Z"
+          }
+        ]
+      }
+    },
+    {
       "id": "accion",
       "title": "Acción",
       "titleEn": "Action",
       "rows": [
         {
+          "file": "default/rows/snoak-latest-action-movies__default.json",
           "itemRotation": "none",
           "limit": 25,
           "list": "snoak/latest-action-movies",
           "poolSize": 30,
-          "refresh": "manual",
+          "refresh": "daily",
           "sort": "default",
           "title": "Últimas Películas de Acción",
           "titleEn": "Latest Action Movies",
-          "file": "default/rows/snoak-latest-action-movies__default.json",
           "updatedAt": "2026-12-02T18:51:04Z"
         }
       ],
@@ -377,6 +648,30 @@
             "title": "Acción al estilo ejército de un solo hombre",
             "titleEn": "One-Person Army Action",
             "updatedAt": "2026-12-02T17:17:28Z"
+          },
+          {
+            "itemRotation": "daily",
+            "limit": 40,
+            "list": "ackuario2020/action-80s-90s",
+            "poolSize": 80,
+            "refresh": "manual",
+            "sort": "default",
+            "title": "Acción 80s & 90s",
+            "titleEn": "Action 80s & 90s",
+            "file": "default/rows/ackuario2020-action-80s-90s__default.json",
+            "updatedAt": "2026-12-03T19:07:53Z"
+          },
+          {
+            "itemRotation": "daily",
+            "limit": 40,
+            "list": "ackuario2020/action-00s-10s",
+            "poolSize": 80,
+            "refresh": "manual",
+            "sort": "default",
+            "title": "Acción 00s & 10s",
+            "titleEn": "Action 00s & 10s",
+            "file": "default/rows/ackuario2020-action-00s-10s__default.json",
+            "updatedAt": "2026-12-03T19:07:53Z"
           }
         ]
       }
