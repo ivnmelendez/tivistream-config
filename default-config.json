@@ -100,8 +100,10 @@
     ],
     "movies": [
       {
+        "file": "default/rows/tmdb-movie-8-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 60,
+        "list": "default/rows/tmdb-movie-8-mx-any-any-default-y2026.json",
         "poolSize": 60,
         "provider": 8,
         "providerName": "Netflix",
@@ -112,14 +114,14 @@
         "title": "Últimas Películas Netflix",
         "titleEn": "Latest Netflix Movies",
         "type": "movie",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-movie-8-mx-any-any-default-y2026.json",
-        "file": "default/rows/tmdb-movie-8-mx-any-any-default-y2026.json",
-        "updatedAt": "2026-12-03T19:07:53Z"
+        "updatedAt": "2026-12-03T19:07:53Z",
+        "yearFrom": 2026
       },
       {
+        "file": "default/rows/tmdb-movie-1899-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 60,
+        "list": "default/rows/tmdb-movie-1899-mx-any-any-default-y2026.json",
         "poolSize": 60,
         "provider": 1899,
         "providerName": "HBO Max",
@@ -130,14 +132,14 @@
         "title": "Últimas Películas HBO Max",
         "titleEn": "Latest HBO Max Movies",
         "type": "movie",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-movie-1899-mx-any-any-default-y2026.json",
-        "file": "default/rows/tmdb-movie-1899-mx-any-any-default-y2026.json",
-        "updatedAt": "2026-12-03T19:07:53Z"
+        "updatedAt": "2026-12-03T19:07:53Z",
+        "yearFrom": 2026
       },
       {
+        "file": "default/rows/tmdb-movie-119-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 60,
+        "list": "default/rows/tmdb-movie-119-mx-any-any-default-y2026.json",
         "poolSize": 60,
         "provider": 119,
         "providerName": "Amazon Prime Video",
@@ -148,14 +150,14 @@
         "title": "Últimas Películas Amazon Prime",
         "titleEn": "Latest Amazon Prime Movies",
         "type": "movie",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-movie-119-mx-any-any-default-y2026.json",
-        "file": "default/rows/tmdb-movie-119-mx-any-any-default-y2026.json",
-        "updatedAt": "2026-12-03T19:07:53Z"
+        "updatedAt": "2026-12-03T19:07:53Z",
+        "yearFrom": 2026
       },
       {
+        "file": "default/rows/tmdb-movie-350-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 60,
+        "list": "default/rows/tmdb-movie-350-mx-any-any-default-y2026.json",
         "poolSize": 60,
         "provider": 350,
         "providerName": "Apple TV",
@@ -166,14 +168,14 @@
         "title": "Últimas Películas Apple TV+",
         "titleEn": "Latest Apple TV+ Movies",
         "type": "movie",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-movie-350-mx-any-any-default-y2026.json",
-        "file": "default/rows/tmdb-movie-350-mx-any-any-default-y2026.json",
-        "updatedAt": "2026-12-03T19:07:53Z"
+        "updatedAt": "2026-12-03T19:07:53Z",
+        "yearFrom": 2026
       },
       {
+        "file": "default/rows/tmdb-movie-337-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 60,
+        "list": "default/rows/tmdb-movie-337-mx-any-any-default-y2026.json",
         "poolSize": 60,
         "provider": 337,
         "providerName": "Disney Plus",
@@ -184,14 +186,14 @@
         "title": "Últimas Películas Disney+",
         "titleEn": "Latest Disney+ Movies",
         "type": "movie",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-movie-337-mx-any-any-default-y2026.json",
-        "file": "default/rows/tmdb-movie-337-mx-any-any-default-y2026.json",
-        "updatedAt": "2026-12-03T19:07:53Z"
+        "updatedAt": "2026-12-03T19:07:53Z",
+        "yearFrom": 2026
       },
       {
+        "file": "default/rows/tmdb-movie-531-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 60,
+        "list": "default/rows/tmdb-movie-531-mx-any-any-default-y2026.json",
         "poolSize": 60,
         "provider": 531,
         "providerName": "Paramount Plus",
@@ -202,14 +204,14 @@
         "title": "Últimas Películas Paramount+",
         "titleEn": "Latest Paramount+ Movies",
         "type": "movie",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-movie-531-mx-any-any-default-y2026.json",
-        "file": "default/rows/tmdb-movie-531-mx-any-any-default-y2026.json",
-        "updatedAt": "2026-12-03T19:07:53Z"
+        "updatedAt": "2026-12-03T19:07:53Z",
+        "yearFrom": 2026
       },
       {
+        "file": "default/rows/tmdb-movie-386-us-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 60,
+        "list": "default/rows/tmdb-movie-386-us-any-any-default-y2026.json",
         "poolSize": 60,
         "provider": 386,
         "providerName": "Peacock Premium",
@@ -220,14 +222,14 @@
         "title": "Últimas Películas Peacock",
         "titleEn": "Latest Peacock Movies",
         "type": "movie",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-movie-386-us-any-any-default-y2026.json",
-        "file": "default/rows/tmdb-movie-386-us-any-any-default-y2026.json",
-        "updatedAt": "2026-12-03T19:07:53Z"
+        "updatedAt": "2026-12-03T19:07:53Z",
+        "yearFrom": 2026
       },
       {
+        "file": "default/rows/tmdb-movie-457-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 60,
+        "list": "default/rows/tmdb-movie-457-mx-any-any-default-y2026.json",
         "poolSize": 60,
         "provider": 457,
         "providerName": "VIX ",
@@ -238,10 +240,8 @@
         "title": "Últimas Películas VIX",
         "titleEn": "Latest VIX Movies",
         "type": "movie",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-movie-457-mx-any-any-default-y2026.json",
-        "file": "default/rows/tmdb-movie-457-mx-any-any-default-y2026.json",
-        "updatedAt": "2026-12-03T19:07:53Z"
+        "updatedAt": "2026-12-03T19:07:53Z",
+        "yearFrom": 2026
       }
     ],
     "series": [
@@ -249,6 +249,7 @@
         "file": "default/rows/tmdb-series-8-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 60,
+        "list": "default/rows/tmdb-series-8-mx-any-any-default-y2026.json",
         "poolSize": 60,
         "provider": 8,
         "providerName": "Netflix",
@@ -260,13 +261,13 @@
         "titleEn": "Latest Netflix Shows",
         "type": "series",
         "updatedAt": "2026-12-03T19:07:53Z",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-series-8-mx-any-any-default-y2026.json"
+        "yearFrom": 2026
       },
       {
         "file": "default/rows/tmdb-series-1899-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 60,
+        "list": "default/rows/tmdb-series-1899-mx-any-any-default-y2026.json",
         "poolSize": 60,
         "provider": 1899,
         "providerName": "HBO Max",
@@ -278,13 +279,13 @@
         "titleEn": "Latest HBO Max Shows",
         "type": "series",
         "updatedAt": "2026-12-03T19:07:53Z",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-series-1899-mx-any-any-default-y2026.json"
+        "yearFrom": 2026
       },
       {
         "file": "default/rows/tmdb-series-119-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 60,
+        "list": "default/rows/tmdb-series-119-mx-any-any-default-y2026.json",
         "poolSize": 60,
         "provider": 119,
         "providerName": "Amazon Prime Video",
@@ -296,13 +297,13 @@
         "titleEn": "Latest Amazon Prime Shows",
         "type": "series",
         "updatedAt": "2026-12-03T19:07:53Z",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-series-119-mx-any-any-default-y2026.json"
+        "yearFrom": 2026
       },
       {
         "file": "default/rows/tmdb-series-350-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 60,
+        "list": "default/rows/tmdb-series-350-mx-any-any-default-y2026.json",
         "poolSize": 60,
         "provider": 350,
         "providerName": "Apple TV",
@@ -314,13 +315,13 @@
         "titleEn": "Latest Apple TV+ Shows",
         "type": "series",
         "updatedAt": "2026-12-03T19:07:53Z",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-series-350-mx-any-any-default-y2026.json"
+        "yearFrom": 2026
       },
       {
         "file": "default/rows/tmdb-series-337-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 60,
+        "list": "default/rows/tmdb-series-337-mx-any-any-default-y2026.json",
         "poolSize": 60,
         "provider": 337,
         "providerName": "Disney Plus",
@@ -332,12 +333,13 @@
         "titleEn": "Latest Disney+ Shows",
         "type": "series",
         "updatedAt": "2026-12-03T19:07:53Z",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-series-337-mx-any-any-default-y2026.json"
+        "yearFrom": 2026
       },
       {
+        "file": "default/rows/tmdb-series-531-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 60,
+        "list": "default/rows/tmdb-series-531-mx-any-any-default-y2026.json",
         "poolSize": 60,
         "provider": 531,
         "providerName": "Paramount Plus",
@@ -348,14 +350,14 @@
         "title": "Últimas Series Paramount+",
         "titleEn": "Latest Paramount+ Shows",
         "type": "series",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-series-531-mx-any-any-default-y2026.json",
-        "file": "default/rows/tmdb-series-531-mx-any-any-default-y2026.json",
-        "updatedAt": "2026-12-03T19:07:53Z"
+        "updatedAt": "2026-12-03T19:07:53Z",
+        "yearFrom": 2026
       },
       {
+        "file": "default/rows/tmdb-series-386-us-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 60,
+        "list": "default/rows/tmdb-series-386-us-any-any-default-y2026.json",
         "poolSize": 60,
         "provider": 386,
         "providerName": "Peacock Premium",
@@ -366,14 +368,14 @@
         "title": "Últimas Series Peacock",
         "titleEn": "Latest Peacock Shows",
         "type": "series",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-series-386-us-any-any-default-y2026.json",
-        "file": "default/rows/tmdb-series-386-us-any-any-default-y2026.json",
-        "updatedAt": "2026-12-03T19:07:53Z"
+        "updatedAt": "2026-12-03T19:07:53Z",
+        "yearFrom": 2026
       },
       {
+        "file": "default/rows/tmdb-series-457-mx-any-any-default-y2026.json",
         "itemRotation": "none",
         "limit": 60,
+        "list": "default/rows/tmdb-series-457-mx-any-any-default-y2026.json",
         "poolSize": 60,
         "provider": 457,
         "providerName": "VIX ",
@@ -384,10 +386,8 @@
         "title": "Últimas Series VIX",
         "titleEn": "Latest VIX Shows",
         "type": "series",
-        "yearFrom": 2026,
-        "list": "default/rows/tmdb-series-457-mx-any-any-default-y2026.json",
-        "file": "default/rows/tmdb-series-457-mx-any-any-default-y2026.json",
-        "updatedAt": "2026-12-03T19:07:53Z"
+        "updatedAt": "2026-12-03T19:07:53Z",
+        "yearFrom": 2026
       }
     ]
   },
@@ -396,30 +396,6 @@
       "slots": 6,
       "periodHours": 24,
       "rows": [
-        {
-          "file": "default/rows/trakt-users-kingkearney-lists-action-sci-fi-fantasy__default.json",
-          "itemRotation": "daily",
-          "limit": 25,
-          "list": "trakt:users/kingkearney/lists/action-sci-fi-fantasy",
-          "poolSize": 100,
-          "refresh": "manual",
-          "sort": "default",
-          "title": "Acción Sci-Fi & Fantasía",
-          "titleEn": "Action Sci-Fi & Fantasy",
-          "updatedAt": "2026-12-02T17:50:38Z"
-        },
-        {
-          "file": "default/rows/trakt-users-kayaaron13-lists-ranker-top-bank-robbery-movies__default.json",
-          "itemRotation": "daily",
-          "limit": 25,
-          "list": "trakt:users/kayaaron13/lists/ranker-top-bank-robbery-movies",
-          "poolSize": 100,
-          "refresh": "manual",
-          "sort": "default",
-          "title": "Robo de Bancos",
-          "titleEn": "Top Bank Robbery Movies",
-          "updatedAt": "2026-12-02T17:50:38Z"
-        },
         {
           "file": "default/rows/trakt-users-marzipan-pie-lists-bingeworthy-tv__default.json",
           "itemRotation": "daily",
@@ -430,30 +406,6 @@
           "sort": "default",
           "title": "Series dignas de un maratón",
           "titleEn": "Binge worthy TV",
-          "updatedAt": "2026-12-02T17:50:38Z"
-        },
-        {
-          "file": "default/rows/trakt-users-hammers-lists-lists-romantic-comedies__default.json",
-          "itemRotation": "daily",
-          "limit": 25,
-          "list": "trakt:users/hammers-lists/lists/romantic-comedies",
-          "poolSize": 100,
-          "refresh": "manual",
-          "sort": "default",
-          "title": "Comedias Romanticas",
-          "titleEn": "Romantic Comedies",
-          "updatedAt": "2026-12-02T17:50:38Z"
-        },
-        {
-          "file": "default/rows/trakt-users-kayaaron13-lists-survival-movies__default.json",
-          "itemRotation": "daily",
-          "limit": 25,
-          "list": "trakt:users/kayaaron13/lists/survival-movies",
-          "poolSize": 100,
-          "refresh": "manual",
-          "sort": "default",
-          "title": "Películas de Supervivencia",
-          "titleEn": "Survival Movies",
           "updatedAt": "2026-12-02T17:50:38Z"
         },
         {
@@ -481,30 +433,6 @@
           "updatedAt": "2026-12-02T16:23:07Z"
         },
         {
-          "file": "default/rows/rizreflects-funny__default.json",
-          "itemRotation": "daily",
-          "limit": 42,
-          "list": "rizreflects/funny",
-          "poolSize": 100,
-          "refresh": "manual",
-          "sort": "default",
-          "title": "Necesitas una buena risa?",
-          "titleEn": "Need a Good Laugh?",
-          "updatedAt": "2026-12-02T16:23:07Z"
-        },
-        {
-          "file": "default/rows/trakt-users-kayaaron13-lists-date-night-movies__default.json",
-          "itemRotation": "daily",
-          "limit": 30,
-          "list": "trakt:users/kayaaron13/lists/date-night-movies",
-          "poolSize": 120,
-          "refresh": "manual",
-          "sort": "default",
-          "title": "Para una cita",
-          "titleEn": "Date Night",
-          "updatedAt": "2026-12-02T16:23:07Z"
-        },
-        {
           "file": "default/rows/trakt-users-kayaaron13-lists-imdb-top-rated-movies-copy-18f7086e-8941-43ca-a440-fe2ca5b2b03c__default.json",
           "itemRotation": "daily",
           "limit": 30,
@@ -515,30 +443,6 @@
           "title": "Películas mejores valoradas",
           "titleEn": "Top Rated Movies",
           "updatedAt": "2026-12-02T16:23:07Z"
-        },
-        {
-          "itemRotation": "daily",
-          "limit": 40,
-          "list": "ackuario2020/action-80s-90s",
-          "poolSize": 80,
-          "refresh": "manual",
-          "sort": "default",
-          "title": "Acción 80s & 90s",
-          "titleEn": "Action 80s & 90s",
-          "file": "default/rows/ackuario2020-action-80s-90s__default.json",
-          "updatedAt": "2026-12-03T19:07:53Z"
-        },
-        {
-          "itemRotation": "daily",
-          "limit": 40,
-          "list": "ackuario2020/action-00s-10s",
-          "poolSize": 80,
-          "refresh": "manual",
-          "sort": "default",
-          "title": "Acción 00s & 10s",
-          "titleEn": "Action 00s & 10s",
-          "file": "default/rows/ackuario2020-action-00s-10s__default.json",
-          "updatedAt": "2026-12-03T19:07:53Z"
         }
       ]
     },
@@ -560,6 +464,7 @@
       "titleEn": "Christmas",
       "rows": [
         {
+          "file": "default/rows/rickcushing-latest-christmas__default.json",
           "itemRotation": "daily",
           "limit": 40,
           "list": "rickcushing/latest-christmas",
@@ -568,7 +473,6 @@
           "sort": "default",
           "title": "Últimas Películas de Navidad",
           "titleEn": "Latest Christmas Movies",
-          "file": "default/rows/rickcushing-latest-christmas__default.json",
           "updatedAt": "2026-12-03T19:07:53Z"
         }
       ],
@@ -577,6 +481,7 @@
         "periodHours": 24,
         "rows": [
           {
+            "file": "default/rows/paperarmour-christmas-kids-movies__default.json",
             "itemRotation": "daily",
             "limit": 40,
             "list": "paperarmour/christmas-kids-movies",
@@ -585,10 +490,10 @@
             "sort": "default",
             "title": "Navidad en Familia",
             "titleEn": "Christmas Kids Movies",
-            "file": "default/rows/paperarmour-christmas-kids-movies__default.json",
             "updatedAt": "2026-12-03T19:07:53Z"
           },
           {
+            "file": "default/rows/jmurph116-christmas-romcom__default.json",
             "itemRotation": "daily",
             "limit": 40,
             "list": "jmurph116/christmas-romcom",
@@ -597,7 +502,6 @@
             "sort": "default",
             "title": "Romances Navideños",
             "titleEn": "Christmas Romantic Comedy",
-            "file": "default/rows/jmurph116-christmas-romcom__default.json",
             "updatedAt": "2026-12-03T19:07:53Z"
           }
         ]
@@ -610,15 +514,39 @@
       "rows": [
         {
           "file": "default/rows/snoak-latest-action-movies__default.json",
-          "itemRotation": "none",
-          "limit": 25,
+          "itemRotation": "daily",
+          "limit": 40,
           "list": "snoak/latest-action-movies",
-          "poolSize": 30,
+          "poolSize": 100,
           "refresh": "daily",
           "sort": "default",
           "title": "Últimas Películas de Acción",
           "titleEn": "Latest Action Movies",
-          "updatedAt": "2026-12-02T18:51:04Z"
+          "updatedAt": "2026-12-03T19:48:22Z"
+        },
+        {
+          "itemRotation": "daily",
+          "limit": 40,
+          "list": "snoak/latest-action-tv-shows",
+          "poolSize": 100,
+          "refresh": "daily",
+          "sort": "default",
+          "title": "Últimas Series de Acción",
+          "titleEn": "Latest Action Shows",
+          "file": "default/rows/snoak-latest-action-tv-shows__default.json",
+          "updatedAt": "2026-12-03T19:48:22Z"
+        },
+        {
+          "itemRotation": "daily",
+          "limit": 40,
+          "list": "mo2525hamed/action-2025-2026",
+          "poolSize": 100,
+          "refresh": "manual",
+          "sort": "default",
+          "title": "Estrenos Acción",
+          "titleEn": "Action New Releases",
+          "file": "default/rows/mo2525hamed-action-2025-2026__default.json",
+          "updatedAt": "2026-12-03T19:48:22Z"
         }
       ],
       "pool": {
@@ -650,6 +578,7 @@
             "updatedAt": "2026-12-02T17:17:28Z"
           },
           {
+            "file": "default/rows/ackuario2020-action-80s-90s__default.json",
             "itemRotation": "daily",
             "limit": 40,
             "list": "ackuario2020/action-80s-90s",
@@ -658,10 +587,10 @@
             "sort": "default",
             "title": "Acción 80s & 90s",
             "titleEn": "Action 80s & 90s",
-            "file": "default/rows/ackuario2020-action-80s-90s__default.json",
             "updatedAt": "2026-12-03T19:07:53Z"
           },
           {
+            "file": "default/rows/ackuario2020-action-00s-10s__default.json",
             "itemRotation": "daily",
             "limit": 40,
             "list": "ackuario2020/action-00s-10s",
@@ -670,8 +599,31 @@
             "sort": "default",
             "title": "Acción 00s & 10s",
             "titleEn": "Action 00s & 10s",
-            "file": "default/rows/ackuario2020-action-00s-10s__default.json",
             "updatedAt": "2026-12-03T19:07:53Z"
+          },
+          {
+            "file": "default/rows/trakt-users-kayaaron13-lists-ranker-top-bank-robbery-movies__default.json",
+            "itemRotation": "daily",
+            "limit": 25,
+            "list": "trakt:users/kayaaron13/lists/ranker-top-bank-robbery-movies",
+            "poolSize": 100,
+            "refresh": "manual",
+            "sort": "default",
+            "title": "Robo de Bancos",
+            "titleEn": "Top Bank Robbery Movies",
+            "updatedAt": "2026-12-02T17:50:38Z"
+          },
+          {
+            "file": "default/rows/trakt-users-kayaaron13-lists-survival-movies__default.json",
+            "itemRotation": "daily",
+            "limit": 25,
+            "list": "trakt:users/kayaaron13/lists/survival-movies",
+            "poolSize": 100,
+            "refresh": "manual",
+            "sort": "default",
+            "title": "Películas de Supervivencia",
+            "titleEn": "Survival Movies",
+            "updatedAt": "2026-12-02T17:50:38Z"
           }
         ]
       }
@@ -693,7 +645,68 @@
       "pool": {
         "slots": 8,
         "periodHours": 24,
-        "rows": []
+        "rows": [
+          {
+            "file": "default/rows/rizreflects-funny__default.json",
+            "itemRotation": "daily",
+            "limit": 42,
+            "list": "rizreflects/funny",
+            "poolSize": 100,
+            "refresh": "manual",
+            "sort": "default",
+            "title": "Necesitas una buena risa?",
+            "titleEn": "Need a Good Laugh?",
+            "updatedAt": "2026-12-02T16:23:07Z"
+          },
+          {
+            "file": "default/rows/trakt-users-hammers-lists-lists-romantic-comedies__default.json",
+            "itemRotation": "daily",
+            "limit": 25,
+            "list": "trakt:users/hammers-lists/lists/romantic-comedies",
+            "poolSize": 100,
+            "refresh": "manual",
+            "sort": "default",
+            "title": "Comedias Romanticas",
+            "titleEn": "Romantic Comedies",
+            "updatedAt": "2026-12-02T17:50:38Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "romance",
+      "title": "Romance",
+      "titleEn": "Romance",
+      "rows": [],
+      "pool": {
+        "slots": 8,
+        "periodHours": 24,
+        "rows": [
+          {
+            "file": "default/rows/trakt-users-kayaaron13-lists-date-night-movies__default.json",
+            "itemRotation": "daily",
+            "limit": 30,
+            "list": "trakt:users/kayaaron13/lists/date-night-movies",
+            "poolSize": 120,
+            "refresh": "manual",
+            "sort": "default",
+            "title": "Para una cita",
+            "titleEn": "Date Night",
+            "updatedAt": "2026-12-02T16:23:07Z"
+          },
+          {
+            "file": "default/rows/trakt-users-hammers-lists-lists-romantic-comedies__default.json",
+            "itemRotation": "daily",
+            "limit": 25,
+            "list": "trakt:users/hammers-lists/lists/romantic-comedies",
+            "poolSize": 100,
+            "refresh": "manual",
+            "sort": "default",
+            "title": "Comedias Romanticas",
+            "titleEn": "Romantic Comedies",
+            "updatedAt": "2026-12-02T17:50:38Z"
+          }
+        ]
       }
     }
   ]
