@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "tabs": {
+    "home": [
+      {
+        "itemRotation": "daily",
+        "limit": 50,
+        "list": "snoak/trending-kids-movies",
+        "poolSize": 100,
+        "refresh": "daily",
+        "sort": "default",
+        "title": "Películas para niños en Tendencia",
+        "titleEn": "Trending Kids Movies",
+        "file": "default-kids/rows/snoak-trending-kids-movies__default.json",
+        "updatedAt": "2026-12-04T15:52:08Z"
+      },
+      {
+        "itemRotation": "daily",
+        "limit": 50,
+        "list": "tvgeniekodi/trending-kids-tv-shows",
+        "poolSize": 100,
+        "refresh": "daily",
+        "sort": "default",
+        "title": "Series para niños en Tendencia",
+        "titleEn": "Trending Kids Shows",
+        "file": "default-kids/rows/tvgeniekodi-trending-kids-tv-shows__default.json",
+        "updatedAt": "2026-12-04T15:52:08Z"
+      }
+    ]
+  },
+  "pool": {
+    "home": {
+      "slots": 5,
+      "periodHours": 24,
+      "rows": [
+        {
+          "itemRotation": "daily",
+          "limit": 50,
+          "list": "quick/all-animated-kids-movies",
+          "poolSize": 100,
+          "refresh": "manual",
+          "sort": "default",
+          "title": "Películas Animadas",
+          "titleEn": "Animated Kids Movies",
+          "file": "default-kids/rows/quick-all-animated-kids-movies__default.json",
+          "updatedAt": "2026-12-04T15:52:08Z"
+        },
+        {
+          "itemRotation": "daily",
+          "limit": 50,
+          "list": "unknown52/kids-tv-cartoon-network",
+          "poolSize": 100,
+          "refresh": "manual",
+          "sort": "default",
+          "title": "TV para Niñow",
+          "titleEn": "Kids TV",
+          "file": "default-kids/rows/unknown52-kids-tv-cartoon-network__default.json",
+          "updatedAt": "2026-12-04T15:52:08Z"
+        }
+      ]
+    }
+  }
+}
