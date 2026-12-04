@@ -59,5 +59,31 @@
         }
       ]
     }
-  }
+  },
+  "categories": [
+    {
+      "id": "animacion",
+      "title": "Animación",
+      "titleEn": "Animation",
+      "rows": [
+        {
+          "itemRotation": "daily",
+          "limit": 30,
+          "list": "keithbarber/animated-christmas-movies",
+          "poolSize": 100,
+          "refresh": "manual",
+          "sort": "default",
+          "title": "Películas Animadas Navidad",
+          "titleEn": "Animated Christmas Movies",
+          "file": "default-kids/rows/keithbarber-animated-christmas-movies__default.json",
+          "updatedAt": "2026-12-04T16:07:11Z"
+        }
+      ],
+      "pool": {
+        "slots": 8,
+        "periodHours": 24,
+        "rows": []
+      }
+    }
+  ]
 }
