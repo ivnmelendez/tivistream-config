@@ -111,40 +111,29 @@
       "periodHours": 24,
       "rows": [
         {
-          "file": "default/rows/trakt-users-marzipan-pie-lists-bingeworthy-tv__default.json",
+          "excludeGenres": [
+            16
+          ],
+          "genre": 28,
+          "genreName": "Acción",
+          "genres": [
+            28
+          ],
           "itemRotation": "daily",
-          "limit": 25,
-          "list": "trakt:users/marzipan-pie/lists/bingeworthy-tv",
-          "poolSize": 100,
+          "limit": 50,
+          "minRating": 6.0,
+          "poolSize": 150,
+          "recentDays": 365,
           "refresh": "manual",
+          "region": "MX",
           "sort": "default",
-          "title": "Series dignas de un maratón",
-          "titleEn": "Binge worthy TV",
-          "updatedAt": "2026-12-02T17:50:38Z"
-        },
-        {
-          "file": "default/rows/trakt-users-kayaaron13-lists-christmas-movies__default.json",
-          "itemRotation": "daily",
-          "limit": 30,
-          "list": "trakt:users/kayaaron13/lists/christmas-movies",
-          "poolSize": 120,
-          "refresh": "manual",
-          "sort": "default",
-          "title": "Películas Navideñas",
-          "titleEn": "Christmas Movies",
-          "updatedAt": "2026-12-02T16:23:07Z"
-        },
-        {
-          "file": "default/rows/trakt-users-kayaaron13-lists-imdb-top-rated-movies-copy-18f7086e-8941-43ca-a440-fe2ca5b2b03c__default.json",
-          "itemRotation": "daily",
-          "limit": 30,
-          "list": "trakt:users/kayaaron13/lists/imdb-top-rated-movies-copy-18f7086e-8941-43ca-a440-fe2ca5b2b03c",
-          "poolSize": 100,
-          "refresh": "manual",
-          "sort": "default",
-          "title": "Películas mejores valoradas",
-          "titleEn": "Top Rated Movies",
-          "updatedAt": "2026-12-02T16:23:07Z"
+          "source": "tmdb",
+          "title": "Acción",
+          "titleEn": "New Action",
+          "type": "movie",
+          "list": "default/rows/tmdb-movie-any-mx-28-any-default-d365-r6-0-f98546b.json",
+          "file": "default/rows/tmdb-movie-any-mx-28-any-default-d365-r6-0-f98546b.json",
+          "updatedAt": "2026-12-06T01:15:48Z"
         }
       ]
     },
