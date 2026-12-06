@@ -12,7 +12,7 @@
         "sort": "default",
         "title": "Últimas Películas en Streaming",
         "titleEn": "Latest Movies",
-        "updatedAt": "2026-12-03T19:07:53Z"
+        "updatedAt": "2026-12-06T23:04:55Z"
       },
       {
         "file": "default/rows/snoak-latest-tv-shows__default.json",
@@ -24,7 +24,7 @@
         "sort": "default",
         "title": "Últimas Series",
         "titleEn": "Latest TV Shows",
-        "updatedAt": "2026-12-03T19:07:53Z"
+        "updatedAt": "2026-12-06T23:04:55Z"
       },
       {
         "list": "we_think_youll_like",
@@ -63,7 +63,7 @@
         "sort": "default",
         "title": "Películas en Tendencia",
         "titleEn": "Trending Movies",
-        "updatedAt": "2026-12-03T19:07:53Z"
+        "updatedAt": "2026-12-06T23:04:55Z"
       },
       {
         "asian": true,
@@ -75,7 +75,8 @@
         "refresh": "daily",
         "sort": "default",
         "title": "Películas Anime en Tendencia",
-        "titleEn": "Trending Anime Movies"
+        "titleEn": "Trending Anime Movies",
+        "updatedAt": "2026-12-06T23:04:55Z"
       }
     ],
     "series": [
@@ -89,7 +90,7 @@
         "sort": "default",
         "title": "Series en Tendencia",
         "titleEn": "Trending Shows",
-        "updatedAt": "2026-12-03T19:07:53Z"
+        "updatedAt": "2026-12-06T23:04:55Z"
       },
       {
         "asian": true,
@@ -101,7 +102,8 @@
         "refresh": "daily",
         "sort": "default",
         "title": "Series Anime en Tendencia",
-        "titleEn": "Trending Anime Shows"
+        "titleEn": "Trending Anime Shows",
+        "updatedAt": "2026-12-06T23:04:55Z"
       }
     ]
   },
@@ -114,6 +116,7 @@
           "excludeGenres": [
             16
           ],
+          "file": "default/rows/tmdb-movie-any-mx-28-any-default-d365-r6-0-f98546b.json",
           "genre": 28,
           "genreName": "Acción",
           "genres": [
@@ -121,6 +124,7 @@
           ],
           "itemRotation": "daily",
           "limit": 50,
+          "list": "default/rows/tmdb-movie-any-mx-28-any-default-d365-r6-0-f98546b.json",
           "minRating": 6.0,
           "poolSize": 150,
           "recentDays": 365,
@@ -131,8 +135,6 @@
           "title": "Acción",
           "titleEn": "New Action",
           "type": "movie",
-          "list": "default/rows/tmdb-movie-any-mx-28-any-default-d365-r6-0-f98546b.json",
-          "file": "default/rows/tmdb-movie-any-mx-28-any-default-d365-r6-0-f98546b.json",
           "updatedAt": "2026-12-06T01:15:48Z"
         }
       ]
@@ -213,7 +215,7 @@
           "sort": "default",
           "title": "Últimas Películas de Acción",
           "titleEn": "Latest Action Movies",
-          "updatedAt": "2026-12-03T19:48:22Z"
+          "updatedAt": "2026-12-06T23:04:55Z"
         },
         {
           "file": "default/rows/snoak-latest-action-tv-shows__default.json",
@@ -225,7 +227,7 @@
           "sort": "default",
           "title": "Últimas Series de Acción",
           "titleEn": "Latest Action Shows",
-          "updatedAt": "2026-12-03T19:48:22Z"
+          "updatedAt": "2026-12-06T23:04:55Z"
         },
         {
           "file": "default/rows/mo2525hamed-action-2025-2026__default.json",
