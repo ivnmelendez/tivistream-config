@@ -4,5 +4,54 @@
     "home": [],
     "movies": [],
     "series": []
+  },
+  "pool": {
+    "home": [
+      {
+        "pos": 0,
+        "row": {
+          "file": "default/rows/trakt-users-marzipan-pie-lists-bingeworthy-tv__default.json",
+          "itemRotation": "daily",
+          "limit": 25,
+          "list": "trakt:users/marzipan-pie/lists/bingeworthy-tv",
+          "poolSize": 100,
+          "refresh": "manual",
+          "sort": "default",
+          "title": "Series dignas de un maratón",
+          "titleEn": "Binge worthy TV",
+          "updatedAt": "2026-12-02T17:50:38Z"
+        }
+      },
+      {
+        "pos": 1,
+        "row": {
+          "file": "default/rows/trakt-users-kayaaron13-lists-christmas-movies__default.json",
+          "itemRotation": "daily",
+          "limit": 30,
+          "list": "trakt:users/kayaaron13/lists/christmas-movies",
+          "poolSize": 120,
+          "refresh": "manual",
+          "sort": "default",
+          "title": "Películas Navideñas",
+          "titleEn": "Christmas Movies",
+          "updatedAt": "2026-12-02T16:23:07Z"
+        }
+      },
+      {
+        "pos": 2,
+        "row": {
+          "file": "default/rows/trakt-users-kayaaron13-lists-imdb-top-rated-movies-copy-18f7086e-8941-43ca-a440-fe2ca5b2b03c__default.json",
+          "itemRotation": "daily",
+          "limit": 30,
+          "list": "trakt:users/kayaaron13/lists/imdb-top-rated-movies-copy-18f7086e-8941-43ca-a440-fe2ca5b2b03c",
+          "poolSize": 100,
+          "refresh": "manual",
+          "sort": "default",
+          "title": "Películas mejores valoradas",
+          "titleEn": "Top Rated Movies",
+          "updatedAt": "2026-12-02T16:23:07Z"
+        }
+      }
+    ]
   }
 }
