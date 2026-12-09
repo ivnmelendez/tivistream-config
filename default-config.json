@@ -12,7 +12,7 @@
         "sort": "default",
         "title": "Últimas Películas en Streaming",
         "titleEn": "Latest Movies",
-        "updatedAt": "2026-12-06T23:04:55Z"
+        "updatedAt": "2026-12-09T01:11:53Z"
       },
       {
         "file": "default/rows/snoak-latest-tv-shows__default.json",
@@ -24,7 +24,7 @@
         "sort": "default",
         "title": "Últimas Series",
         "titleEn": "Latest TV Shows",
-        "updatedAt": "2026-12-06T23:04:55Z"
+        "updatedAt": "2026-12-09T01:11:53Z"
       },
       {
         "list": "we_think_youll_like",
@@ -63,7 +63,7 @@
         "sort": "default",
         "title": "Películas en Tendencia",
         "titleEn": "Trending Movies",
-        "updatedAt": "2026-12-06T23:04:55Z"
+        "updatedAt": "2026-12-09T01:11:53Z"
       },
       {
         "asian": true,
@@ -76,7 +76,7 @@
         "sort": "default",
         "title": "Películas Anime en Tendencia",
         "titleEn": "Trending Anime Movies",
-        "updatedAt": "2026-12-06T23:04:55Z"
+        "updatedAt": "2026-12-09T01:11:53Z"
       }
     ],
     "series": [
@@ -90,7 +90,7 @@
         "sort": "default",
         "title": "Series en Tendencia",
         "titleEn": "Trending Shows",
-        "updatedAt": "2026-12-06T23:04:55Z"
+        "updatedAt": "2026-12-09T01:11:53Z"
       },
       {
         "asian": true,
@@ -103,7 +103,7 @@
         "sort": "default",
         "title": "Series Anime en Tendencia",
         "titleEn": "Trending Anime Shows",
-        "updatedAt": "2026-12-06T23:04:55Z"
+        "updatedAt": "2026-12-09T01:11:53Z"
       }
     ]
   },
@@ -215,7 +215,7 @@
           "sort": "default",
           "title": "Últimas Películas de Acción",
           "titleEn": "Latest Action Movies",
-          "updatedAt": "2026-12-06T23:04:55Z"
+          "updatedAt": "2026-12-09T01:11:53Z"
         },
         {
           "file": "default/rows/snoak-latest-action-tv-shows__default.json",
@@ -227,7 +227,7 @@
           "sort": "default",
           "title": "Últimas Series de Acción",
           "titleEn": "Latest Action Shows",
-          "updatedAt": "2026-12-06T23:04:55Z"
+          "updatedAt": "2026-12-09T01:11:53Z"
         },
         {
           "file": "default/rows/mo2525hamed-action-2025-2026__default.json",
